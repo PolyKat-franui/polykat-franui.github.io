@@ -2,7 +2,7 @@ id	texto	ipa	estado	fuente
 en0001	un, una		borrador	ia
 en0002	alcuni		borrador	ia
 en0003	un po'		borrador	ia
-en0004	molto / molto / un sacco		borrador	ia
+en0004	molto / un sacco		borrador	ia
 en0005	molto, molta		borrador	ia
 en0006	Un biglietto di andata e ritorno, per favore.		borrador	ia
 en0007	Una camera singola per due notti, per favore.		borrador	ia
@@ -306,7 +306,7 @@ en0304	la pallacanestro		borrador	ia
 en0305	il basco		borrador	ia
 en0306	il basso		borrador	ia
 en0307	il fagotto		borrador	ia
-en0308	il pipistrello		borrador	ia
+en0308	il pipistrello, la mazza		borrador	ia
 en0309	il bagno / fare il bagno		borrador	ia
 en0310	il costume da bagno		borrador	ia
 en0311	il tappetino da bagno		borrador	ia
@@ -908,7 +908,7 @@ en0906	cotto		borrador	ia
 en0907	il fornello		borrador	ia
 en0908	il biscotto		borrador	ia
 en0909	la cucina		borrador	ia
-en0910	figo / figo! / raffreddare		borrador	ia
+en0910	figo, fresco / figo! / raffreddare		borrador	ia
 en0911	defaticarsi		borrador	ia
 en0912	il rame		borrador	ia
 en0913	la copia / copiare		borrador	ia
@@ -1213,7 +1213,7 @@ en1211	Hai fratelli o sorelle?		borrador	ia
 en1212	Hai un po' di tempo libero martedì?		borrador	ia
 en1213	Avete domande?		borrador	ia
 en1214	Avete camere disponibili?		borrador	ia
-en1215	Hai l'ora?		borrador	ia
+en1215	Sai che ore sono?		borrador	ia
 en1216	Ce l'ha in una taglia più grande?		borrador	ia
 en1217	Ce l'ha in una taglia più piccola?		borrador	ia
 en1218	Ce l'ha in blu?		borrador	ia
@@ -1268,7 +1268,7 @@ en1266	i cassetti		borrador	ia
 en1267	il disegno		borrador	ia
 en1268	il sogno / sognare		borrador	ia
 en1269	il vestito / vestirsi		borrador	ia
-en1270	travestirsi		borrador	ia
+en1270	mascherarsi, travestirsi		borrador	ia
 en1271	vestito		borrador	ia
 en1272	il condimento		borrador	ia
 en1273	la vestaglia		borrador	ia
@@ -1681,7 +1681,7 @@ en1679	le patatine fritte		borrador	ia
 en1680	frequente		borrador	ia
 en1681	fresco		borrador	ia
 en1682	il latte fresco		borrador	ia
-en1683	venerdì		borrador	ia
+en1683	il venerdì		borrador	ia
 en1684	il frigorifero		borrador	ia
 en1685	fritto		borrador	ia
 en1686	l'uovo fritto		borrador	ia
@@ -1831,11 +1831,11 @@ en1829	il nonno		borrador	ia
 en1830	la nonna		borrador	ia
 en1831	la nonna		borrador	ia
 en1832	il nonno		borrador	ia
-en1833	il nonno		borrador	ia
+en1833	il nonno o la nonna		borrador	ia
 en1834	i nonni		borrador	ia
 en1835	il nipote		borrador	ia
 en1836	la nonnina		borrador	ia
-en1837	l'acino d'uva		borrador	ia
+en1837	l'uva, l'acino d'uva		borrador	ia
 en1838	il pompelmo		borrador	ia
 en1839	l'uva		borrador	ia
 en1840	la grafica		borrador	ia
@@ -2076,7 +2076,7 @@ en2075	Quanto ci vuole?		borrador	ia
 en2076	Da quanto tempo ha questi sintomi?		borrador	ia
 en2077	Quanto ci vuole perché arrivi?		borrador	ia
 en2078	Quanto tempo ci vorrà?		borrador	ia
-en2079	quanti		borrador	ia
+en2079	quanti, quante		borrador	ia
 en2080	Quante camere da letto ci sono?		borrador	ia
 en2081	quanto		borrador	ia
 en2082	Quanto costano questi?		borrador	ia
@@ -2114,7 +2114,7 @@ en2113	la fame		borrador	ia
 en2114	affamato		borrador	ia
 en2115	la caccia		borrador	ia
 en2116	sbrigarsi		borrador	ia
-en2117	fare male		borrador	ia
+en2117	fare male, ferire		borrador	ia
 en2118	il marito		borrador	ia
 en2119	io		borrador	ia
 en2120	Non ti sento.		borrador	ia
@@ -2452,7 +2452,7 @@ en2451	Fa caldo.		borrador	ia
 en2452	C'è vento.		borrador	ia
 en2453	italiano / l'italiano		borrador	ia
 en2454	l'Italia		borrador	ia
-en2455	suo		borrador	ia
+en2455	suo, sua		borrador	ia
 en2456	sé stesso		borrador	ia
 en2457	la giacca		borrador	ia
 en2458	il giaguaro		borrador	ia
@@ -3115,8 +3115,8 @@ en3116	lo struzzo		borrador	ia
 en3117	altro		borrador	ia
 en3118	altrimenti		borrador	ia
 en3119	dovere		borrador	ia
-en3120	nostro		borrador	ia
-en3121	nostro		borrador	ia
+en3120	nostro, nostra		borrador	ia
+en3121	nostro, nostra		borrador	ia
 en3122	noi stessi		borrador	ia
 en3123	fuori		borrador	ia
 en3124	fuori da / rimanere senza		borrador	ia
@@ -3155,7 +3155,7 @@ en3156	doloroso		borrador	ia
 en3157	la vernice / dipingere		borrador	ia
 en3158	il pennello		borrador	ia
 en3159	il pittore		borrador	ia
-en3160	la pittura		borrador	ia
+en3160	il quadro, la pittura		borrador	ia
 en3161	il paio		borrador	ia
 en3162	il paio di scarpe		borrador	ia
 en3163	il pigiama		borrador	ia
@@ -3276,7 +3276,7 @@ en3277	la frase		borrador	ia
 en3278	la fisica		borrador	ia
 en3279	il pianoforte		borrador	ia
 en3280	scegliere		borrador	ia
-en3281	rispondere		borrador	ia
+en3281	raccogliere, rispondere		borrador	ia
 en3282	schizzinoso		borrador	ia
 en3283	il picnic		borrador	ia
 en3284	l'immagine, il quadro / immaginare		borrador	ia
@@ -3718,7 +3718,7 @@ en3719	sabbioso		borrador	ia
 en3720	la sardina		borrador	ia
 en3721	soddisfacente		borrador	ia
 en3722	soddisfatto		borrador	ia
-en3723	sabato		borrador	ia
+en3723	il sabato		borrador	ia
 en3724	la salsa		borrador	ia
 en3725	la casseruola		borrador	ia
 en3726	il piattino		borrador	ia
@@ -4189,7 +4189,7 @@ en4190	la somma		borrador	ia
 en4191	l'estate		borrador	ia
 en4192	il sole		borrador	ia
 en4193	prendere il sole		borrador	ia
-en4194	domenica		borrador	ia
+en4194	la domenica		borrador	ia
 en4195	gli occhiali da sole		borrador	ia
 en4196	il cappello da sole		borrador	ia
 en4197	soleggiato		borrador	ia
@@ -4413,7 +4413,7 @@ en4414	buttare via		borrador	ia
 en4415	il pollice		borrador	ia
 en4416	il tuono		borrador	ia
 en4417	il temporale		borrador	ia
-en4418	giovedì		borrador	ia
+en4418	il giovedì		borrador	ia
 en4419	così		borrador	ia
 en4420	la spunta / spuntare		borrador	ia
 en4421	il biglietto		borrador	ia
@@ -4529,7 +4529,7 @@ en4530	Riprova.		borrador	ia
 en4531	provare		borrador	ia
 en4532	la tuba		borrador	ia
 en4533	il tubo		borrador	ia
-en4534	martedì		borrador	ia
+en4534	il martedì		borrador	ia
 en4535	il tonno		borrador	ia
 en4536	il motivo		borrador	ia
 en4537	la galleria		borrador	ia
@@ -4750,7 +4750,7 @@ en4751	la pagina web		borrador	ia
 en4752	la webcam		borrador	ia
 en4753	il sito web		borrador	ia
 en4754	il matrimonio		borrador	ia
-en4755	mercoledì		borrador	ia
+en4755	il mercoledì		borrador	ia
 en4756	la settimana		borrador	ia
 en4757	il giorno feriale		borrador	ia
 en4758	il fine settimana		borrador	ia

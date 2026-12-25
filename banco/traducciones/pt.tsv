@@ -2,7 +2,7 @@ id	texto	ipa	estado	fuente
 en0001	um, uma		borrador	ia
 en0002	alguns		borrador	ia
 en0003	um pouco		borrador	ia
-en0004	muito / muito / um monte		borrador	ia
+en0004	muito / um monte		borrador	ia
 en0005	muito, muita		borrador	ia
 en0006	Uma passagem de ida e volta, por favor.		borrador	ia
 en0007	Um quarto de solteiro por duas noites, por favor.		borrador	ia
@@ -85,7 +85,7 @@ en0083	o alienígena		borrador	ia
 en0084	igualmente		borrador	ia
 en0085	vivo		borrador	ia
 en0086	todo, todos / completamente / tudo		borrador	ia
-en0087	bem / bem / tudo bem!		borrador	ia
+en0087	bem / tudo bem!		borrador	ia
 en0088	alérgico		borrador	ia
 en0089	a alergia		borrador	ia
 en0090	permitir		borrador	ia
@@ -306,7 +306,7 @@ en0304	o basquete		borrador	ia
 en0305	o basco		borrador	ia
 en0306	o baixo		borrador	ia
 en0307	o fagote		borrador	ia
-en0308	o morcego		borrador	ia
+en0308	o morcego, o taco		borrador	ia
 en0309	o banho / tomar banho		borrador	ia
 en0310	o maiô		borrador	ia
 en0311	o tapete de banheiro		borrador	ia
@@ -908,7 +908,7 @@ en0906	cozinhado		borrador	ia
 en0907	o fogão		borrador	ia
 en0908	o biscoito		borrador	ia
 en0909	a culinária		borrador	ia
-en0910	legal / legal! / esfriar		borrador	ia
+en0910	legal, fresco / legal! / esfriar		borrador	ia
 en0911	desaquecer		borrador	ia
 en0912	o cobre		borrador	ia
 en0913	a cópia / copiar		borrador	ia
@@ -1681,7 +1681,7 @@ en1679	as batatas fritas		borrador	ia
 en1680	frequente		borrador	ia
 en1681	fresco		borrador	ia
 en1682	o leite fresco		borrador	ia
-en1683	sexta-feira		borrador	ia
+en1683	a sexta-feira		borrador	ia
 en1684	a geladeira		borrador	ia
 en1685	frito		borrador	ia
 en1686	o ovo frito		borrador	ia
@@ -1693,7 +1693,7 @@ en1691	assustar		borrador	ia
 en1692	assustado		borrador	ia
 en1693	assustador		borrador	ia
 en1694	a franja		borrador	ia
-en1695	o sapo		borrador	ia
+en1695	a rã, o sapo		borrador	ia
 en1696	de, desde		borrador	ia
 en1697	da frente / a frente		borrador	ia
 en1698	a porta da frente		borrador	ia
@@ -1831,7 +1831,7 @@ en1829	o avô		borrador	ia
 en1830	a vovó		borrador	ia
 en1831	a avó		borrador	ia
 en1832	o vovô		borrador	ia
-en1833	o avô		borrador	ia
+en1833	o avô ou a avó		borrador	ia
 en1834	os avós		borrador	ia
 en1835	o neto		borrador	ia
 en1836	a vovó		borrador	ia
@@ -1880,7 +1880,7 @@ en1878	o guia / guiar		borrador	ia
 en1879	o guia de viagem		borrador	ia
 en1880	culpado		borrador	ia
 en1881	o porquinho-da-índia		borrador	ia
-en1882	o violão		borrador	ia
+en1882	o violão, a guitarra		borrador	ia
 en1883	o guitarrista		borrador	ia
 en1884	o chiclete / a gengiva		borrador	ia
 en1885	a arma		borrador	ia
@@ -2076,7 +2076,7 @@ en2075	Quanto tempo leva?		borrador	ia
 en2076	Há quanto tempo o senhor tem esses sintomas?		borrador	ia
 en2077	Quanto tempo demora para chegar?		borrador	ia
 en2078	Quanto tempo vai demorar?		borrador	ia
-en2079	quantos		borrador	ia
+en2079	quantos, quantas		borrador	ia
 en2080	Quantos quartos tem?		borrador	ia
 en2081	quanto		borrador	ia
 en2082	Quanto custam estes?		borrador	ia
@@ -2114,7 +2114,7 @@ en2113	a fome		borrador	ia
 en2114	faminto		borrador	ia
 en2115	a caça		borrador	ia
 en2116	apressar-se		borrador	ia
-en2117	doer		borrador	ia
+en2117	doer, machucar		borrador	ia
 en2118	o marido		borrador	ia
 en2119	eu		borrador	ia
 en2120	Não estou te ouvindo.		borrador	ia
@@ -2452,7 +2452,7 @@ en2451	Está quente.		borrador	ia
 en2452	Está ventando.		borrador	ia
 en2453	italiano / o italiano		borrador	ia
 en2454	a Itália		borrador	ia
-en2455	seu		borrador	ia
+en2455	seu, sua		borrador	ia
 en2456	si mesmo		borrador	ia
 en2457	a jaqueta		borrador	ia
 en2458	a onça-pintada		borrador	ia
@@ -3115,8 +3115,8 @@ en3116	o avestruz		borrador	ia
 en3117	outro		borrador	ia
 en3118	caso contrário		borrador	ia
 en3119	dever		borrador	ia
-en3120	nosso		borrador	ia
-en3121	nosso		borrador	ia
+en3120	nosso, nossa		borrador	ia
+en3121	nosso, nossa		borrador	ia
 en3122	nós mesmos		borrador	ia
 en3123	fora		borrador	ia
 en3124	fora de / ficar sem		borrador	ia
@@ -3155,7 +3155,7 @@ en3156	doloroso		borrador	ia
 en3157	a tinta / pintar		borrador	ia
 en3158	o pincel		borrador	ia
 en3159	o pintor		borrador	ia
-en3160	a pintura		borrador	ia
+en3160	a pintura, o quadro		borrador	ia
 en3161	o par		borrador	ia
 en3162	o par de sapatos		borrador	ia
 en3163	o pijama		borrador	ia
@@ -3276,7 +3276,7 @@ en3277	a frase		borrador	ia
 en3278	a física		borrador	ia
 en3279	o piano		borrador	ia
 en3280	escolher		borrador	ia
-en3281	atender		borrador	ia
+en3281	pegar, atender		borrador	ia
 en3282	exigente		borrador	ia
 en3283	o piquenique		borrador	ia
 en3284	a imagem, o quadro / imaginar		borrador	ia
@@ -3718,7 +3718,7 @@ en3719	arenoso		borrador	ia
 en3720	a sardinha		borrador	ia
 en3721	satisfatório		borrador	ia
 en3722	satisfeito		borrador	ia
-en3723	sábado		borrador	ia
+en3723	o sábado		borrador	ia
 en3724	o molho		borrador	ia
 en3725	a panela		borrador	ia
 en3726	o pires		borrador	ia
@@ -4189,7 +4189,7 @@ en4190	a soma		borrador	ia
 en4191	o verão		borrador	ia
 en4192	o sol		borrador	ia
 en4193	tomar sol		borrador	ia
-en4194	domingo		borrador	ia
+en4194	o domingo		borrador	ia
 en4195	os óculos de sol		borrador	ia
 en4196	o chapéu de sol		borrador	ia
 en4197	ensolarado		borrador	ia
@@ -4413,7 +4413,7 @@ en4414	jogar fora		borrador	ia
 en4415	o polegar		borrador	ia
 en4416	o trovão		borrador	ia
 en4417	a tempestade com trovões		borrador	ia
-en4418	quinta-feira		borrador	ia
+en4418	a quinta-feira		borrador	ia
 en4419	assim		borrador	ia
 en4420	o visto / marcar		borrador	ia
 en4421	o bilhete		borrador	ia
@@ -4436,7 +4436,7 @@ en4437	cansado		borrador	ia
 en4438	cansativo		borrador	ia
 en4439	o lenço de papel		borrador	ia
 en4440	o título		borrador	ia
-en4441	para		borrador	ia
+en4441	para, a		borrador	ia
 en4442	para viagem		borrador	ia
 en4443	a torrada		borrador	ia
 en4444	a torradeira		borrador	ia
@@ -4529,7 +4529,7 @@ en4530	Tente de novo.		borrador	ia
 en4531	experimentar		borrador	ia
 en4532	a tuba		borrador	ia
 en4533	o tubo		borrador	ia
-en4534	terça-feira		borrador	ia
+en4534	a terça-feira		borrador	ia
 en4535	o atum		borrador	ia
 en4536	a melodia		borrador	ia
 en4537	o túnel		borrador	ia
@@ -4750,7 +4750,7 @@ en4751	a página da web		borrador	ia
 en4752	a webcam		borrador	ia
 en4753	o site		borrador	ia
 en4754	o casamento		borrador	ia
-en4755	quarta-feira		borrador	ia
+en4755	a quarta-feira		borrador	ia
 en4756	a semana		borrador	ia
 en4757	o dia útil		borrador	ia
 en4758	o fim de semana		borrador	ia
