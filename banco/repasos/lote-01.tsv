@@ -1,0 +1,339 @@
+id	palabra	idioma	antes	despues	motivo
+en0086	all	es	todo / completamente / todos / todo	todo, todos / completamente	corrección
+en0086	all	pt	todo / completamente / todos / tudo	todo, todos / completamente / tudo	corrección
+en0086	all	fr	tout / complètement / tous / tout	tout, tous / complètement	corrección
+en0086	all	it	tutto / completamente / tutti / tutto	tutto, tutti / completamente	corrección
+en0086	all	de	ganz / völlig / alle / alles	alle, alles / ganz	corrección
+en2035	home	fr	le foyer / à la maison	la maison, le foyer / à la maison	corrección
+en2407	it	es	lo, eso	lo, la, eso	corrección
+en2407	it	pt	isso, o	o, a, isso	corrección
+en2407	it	fr	il, ça	il, elle, ça	corrección
+en2407	it	it	esso, lo	lo, la, esso	corrección
+en3086	one	es	uno	uno, una	corrección
+en3086	one	pt	um	um, uma	corrección
+en3086	one	fr	un	un, une	corrección
+en3086	one	it	uno	uno, una	corrección
+en3086	one	de	eins	eins, ein, eine	corrección
+en4345	the	fr	le, la, les	le, la, l', les	corrección
+en4345	the	it	il, lo, la, i, gli, le	il, lo, la, l', i, gli, le	corrección
+en4399	this	es	este / esto	este, esta / esto	corrección
+en4399	this	pt	este / isto	este, esta / isto	corrección
+en4399	this	fr	ce / ceci	ce, cette / ceci	corrección
+en4399	this	it	questo / questo	questo, questa	corrección
+en4399	this	de	dieser / das	dieser, diese / das	corrección
+en4978	you	es	tú, usted	tú, usted, ustedes	corrección
+en4978	you	pt	você	você, vocês	corrección
+en4978	you	it	tu, Lei	tu, Lei, voi	corrección
+en4978	you	de	du, Sie	du, ihr, Sie	corrección
+en1587	first	es	primero / primero / primero	primero	corrección
+en1587	first	pt	primeiro / primeiro / primeiro	primeiro	corrección
+en1587	first	fr	premier / d'abord / premier	premier / d'abord	corrección
+en1587	first	it	primo / prima / primo	primo / prima	corrección
+en1587	first	de	erster / zuerst / erste	erster / zuerst	corrección
+en3314	play	it	giocare / lo spettacolo	giocare / l'opera teatrale	corrección
+en3660	room	fr	la chambre	la pièce, la chambre	corrección
+en3660	room	it	la camera	la stanza, la camera	corrección
+en0208	at	es	en	en, a	corrección
+en0208	at	pt	em	em, a	corrección
+en0208	at	it	a	a, in	corrección
+en0208	at	de	an	an, um, bei	corrección
+en2542	know	es	saber	saber, conocer	corrección
+en2542	know	pt	saber	saber, conhecer	corrección
+en2542	know	fr	savoir	savoir, connaître	corrección
+en2542	know	it	sapere	sapere, conoscere	corrección
+en2542	know	de	wissen	wissen, kennen	corrección
+en2917	my	pt	meu	meu, minha	corrección
+en2917	my	fr	mon, ma	mon, ma, mes	corrección
+en2917	my	it	mio	mio, mia	corrección
+en2917	my	de	mein	mein, meine	corrección
+en3320	please	fr	s'il te plaît	s'il te plaît, s'il vous plaît	corrección
+en4385	they	es	ellos	ellos, ellas	corrección
+en4385	they	pt	eles	eles, elas	corrección
+en4385	they	fr	ils	ils, elles	corrección
+en4777	what	es	qué / qué / lo que	qué / lo que	repetida
+en4777	what	pt	o que / que / o que	o que / que	repetida
+en4777	what	it	che cosa / quale / ciò che	che cosa / quale, che / ciò che	corrección
+en4777	what	de	was / welcher / was	was / welcher	repetida
+en0318	be	es	ser, estar / ser, estar	ser, estar	repetida
+en0318	be	pt	ser, estar / ser, estar	ser, estar	repetida
+en0318	be	fr	être / être	être	repetida
+en0318	be	it	essere / essere	essere	repetida
+en0318	be	de	sein / sein	sein	repetida
+en1983	her	es	su / su / la / su	su / la, ella	corrección
+en1983	her	pt	seu / dela / a / dela	seu, dela / a, ela	corrección
+en1983	her	fr	son, sa / son, sa / la / son, sa	son, sa, ses / la, elle	corrección
+en1983	her	it	suo / suo / la / suo	suo, sua / la, lei	corrección
+en1983	her	de	ihr / ihr / sie / ihr	ihr, ihre / sie, ihr	corrección
+en2286	if	de	wenn	wenn, ob	corrección
+en2755	many	es	muchos / muchos	muchos	repetida
+en2755	many	pt	muitos / muitos	muitos	repetida
+en2755	many	it	molti / molti	molti	repetida
+en2755	many	de	viele / viele	viele	repetida
+en2994	no	es	no	no / ningún	corrección
+en2994	no	pt	não	não / nenhum	corrección
+en2994	no	fr	non	non / aucun	corrección
+en2994	no	it	no	no / nessuno	corrección
+en2994	no	de	nein	nein / kein	corrección
+en3230	pen	es	el lápiz pasta	el bolígrafo (lápiz pasta)	corrección
+en4835	where	es	dónde / donde / donde / donde	dónde / donde	repetida
+en4835	where	pt	onde / onde / onde / onde	onde	repetida
+en4835	where	fr	où / où / où / où	où	repetida
+en4835	where	it	dove / dove / dove / dove	dove	repetida
+en4835	where	de	wo / wo / wo / wo	wo	repetida
+en1198	do	de	tun / (Hilfsverb)	tun, machen / (Hilfsverb)	corrección
+en1310	each	de	jeder / jeder	jeder	repetida
+en2017	his	es	su / su / suyo / su	su / suyo	repetida
+en2017	his	pt	seu / dele / dele / dele	seu, dele	corrección
+en2017	his	fr	son, sa / son, sa / le sien / son, sa	son, sa, ses / le sien	corrección
+en2017	his	it	suo / suo / suo / suo	suo, sua	corrección
+en2017	his	de	sein / sein / seiner / sein	sein, seine / seiner	corrección
+en3773	second	es	segundo / en segundo lugar / segundo / el segundo / segundo	segundo / en segundo lugar / el segundo	repetida
+en3773	second	pt	segundo / em segundo lugar / segundo / o segundo / segundo	segundo / em segundo lugar / o segundo	repetida
+en3773	second	fr	deuxième / deuxièmement / deuxième / la seconde / deuxième	deuxième / deuxièmement / la seconde	repetida
+en3773	second	it	secondo / in secondo luogo / secondo / il secondo / secondo	secondo / in secondo luogo / il secondo	repetida
+en3773	second	de	zweiter / zweitens / zweiter / die Sekunde / zweite	zweiter / zweitens / die Sekunde	corrección
+en4884	why	es	por qué / por qué	por qué	repetida
+en4884	why	pt	por que / por que	por que	repetida
+en4884	why	fr	pourquoi / pourquoi	pourquoi	repetida
+en4884	why	it	perché / perché	perché	repetida
+en4884	why	de	warum / warum	warum	repetida
+en0344	before	fr	avant / avant / avant que	avant / avant que	repetida
+en1641	for	es	para	para, por	corrección
+en1641	for	pt	para	para, por	corrección
+en2347	inside	it	dentro / l'interno / dentro	dentro / l'interno	repetida
+en3284	picture	es	el cuadro / imaginar	la imagen, el cuadro / imaginar	corrección
+en3284	picture	pt	o quadro / imaginar	a imagem, o quadro / imaginar	corrección
+en3284	picture	fr	le tableau / imaginer	l'image, le tableau / imaginer	corrección
+en3284	picture	it	il quadro / immaginare	l'immagine, il quadro / immaginare	corrección
+en1696	from	es	de / (desde)	de, desde	corrección
+en1696	from	pt	de / (desde)	de, desde	corrección
+en1696	from	fr	de / (depuis)	de, depuis	corrección
+en1696	from	it	da / (da)	da, di	corrección
+en1696	from	de	von / (aus)	von, aus	corrección
+en0137	any	es	algún / alguno	algún, cualquier / alguno	corrección
+en0137	any	pt	algum / algum	algum, qualquer	corrección
+en0137	any	fr	du, des / en	du, de la, des / en	corrección
+en0198	as	es	tan / como / como	tan / como	repetida
+en0198	as	pt	tão / como / como	tão / como	repetida
+en0198	as	it	così / come / come	così / come	repetida
+en2669	live	pt	morar / ao vivo	viver, morar / ao vivo	corrección
+en3630	right	es	derecha	bien / correcto / la derecha	corrección
+en3630	right	pt	direita	certo / a direita	corrección
+en3630	right	fr	à droite	bien / juste / la droite	corrección
+en3630	right	it	a destra	bene / giusto / la destra	corrección
+en3630	right	de	rechts	na gut / richtig / rechts	corrección
+en3981	so	pt	então / tão / então	então / tão	repetida
+en4005	some	es	algunos / algunos	algunos	repetida
+en4005	some	pt	alguns / alguns	alguns	repetida
+en4005	some	it	alcuni / alcuni	alcuni	repetida
+en4005	some	de	einige / einige	einige	repetida
+en0705	chance	fr	la chance	l'occasion, la possibilité	corrección
+en0705	chance	it	la possibilità	l'occasione, la possibilità	corrección
+en2338	information	fr	les renseignements	les informations, les renseignements	corrección
+en2338	information	de	die Auskunft	die Information, die Auskunft	corrección
+en2782	may	es	mayo / poder / poder	mayo / poder	repetida
+en2782	may	pt	maio / poder / poder	maio / poder	repetida
+en2782	may	fr	mai / pouvoir / pouvoir	mai / pouvoir	repetida
+en2782	may	it	maggio / potere / potere	maggio / potere	repetida
+en3473	put	pt	pôr	pôr, colocar	corrección
+en3473	put	de	stellen	stellen, legen	corrección
+en0365	best	de	beste / am besten	der beste / am besten	corrección
+en0570	call	pt	ligar / a ligação	chamar, ligar / a ligação	corrección
+en0570	call	de	anrufen / der Anruf	rufen, anrufen / der Anruf	corrección
+en2690	long	pt	longo	longo, comprido	corrección
+en2890	move	es	mudarse	mudarse, mover	corrección
+en2890	move	pt	mudar-se	mudar-se, mover	corrección
+en2890	move	fr	déménager	déménager, bouger	corrección
+en2890	move	it	trasferirsi	trasferirsi, muovere	corrección
+en2890	move	de	umziehen	umziehen, bewegen	corrección
+en3609	rest	es	el descanso / descansar	el descanso, el resto / descansar	corrección
+en3609	rest	pt	o descanso / descansar	o descanso, o resto / descansar	corrección
+en3609	rest	fr	le repos / se reposer	le repos, le reste / se reposer	corrección
+en3609	rest	it	il riposo / riposare	il riposo, il resto / riposare	corrección
+en3609	rest	de	die Ruhe / sich ausruhen	die Ruhe, der Rest / sich ausruhen	corrección
+en3810	set	es	poner / la serie	poner / la serie, el conjunto	corrección
+en3810	set	pt	colocar / a série	colocar / a série, o conjunto	corrección
+en3810	set	fr	mettre / la série	mettre / la série, l'ensemble	corrección
+en3810	set	it	mettere / la serie	mettere / la serie, l'insieme	corrección
+en3873	should	es	deber	debería	corrección
+en3873	should	pt	dever	deveria	corrección
+en3873	should	fr	devoir	devrait	corrección
+en3873	should	it	dovere	dovrebbe	corrección
+en3873	should	de	sollen	sollte	corrección
+en4430	time	es	el tiempo / cronometrar	el tiempo, la hora / cronometrar	corrección
+en4430	time	pt	o tempo / cronometrar	o tempo, a hora / cronometrar	corrección
+en4430	time	fr	le temps / chronométrer	le temps, l'heure / chronométrer	corrección
+en4430	time	it	il tempo / cronometrare	il tempo, l'ora / cronometrare	corrección
+en1426	evening	es	la tarde	la noche, la tarde	corrección
+en1938	have	pt	ter / ter	ter	repetida
+en1938	have	fr	avoir / avoir	avoir	repetida
+en1938	have	it	avere / avere	avere	repetida
+en1938	have	de	haben / haben	haben	repetida
+en4165	study	de	lernen / das Studium	lernen, studieren / das Studium	corrección
+en4726	water	es	el agua	el agua / regar	corrección
+en4726	water	pt	a água	a água / regar	corrección
+en4726	water	fr	l'eau	l'eau / arroser	corrección
+en4726	water	it	l'acqua	l'acqua / annaffiare	corrección
+en4726	water	de	das Wasser	das Wasser / gießen	corrección
+en0785	class	pt	a aula	a aula, a turma	corrección
+en0785	class	fr	le cours	le cours, la classe	corrección
+en0785	class	it	la lezione	la lezione, la classe	corrección
+en0785	class	de	der Kurs	die Klasse, der Kurs	corrección
+en0706	change	pt	trocar / o troco	trocar, mudar / o troco, a mudança	corrección
+en0706	change	fr	changer / la monnaie	changer / la monnaie, le changement	corrección
+en0706	change	it	cambiare / il resto	cambiare / il resto, il cambiamento	corrección
+en0706	change	de	wechseln / das Wechselgeld	wechseln, ändern / das Wechselgeld, die Änderung	corrección
+en2801	meet	es	juntarse	reunirse, conocer	corrección
+en2801	meet	pt	encontrar-se	encontrar-se, conhecer	corrección
+en2801	meet	fr	se retrouver	se retrouver, rencontrer	corrección
+en2801	meet	it	incontrarsi	incontrarsi, conoscere	corrección
+en2801	meet	de	sich treffen	sich treffen, kennenlernen	corrección
+en0032	action	de	die Action	die Action, die Handlung	corrección
+en0899	continue	de	fortsetzen	fortsetzen, weitermachen	corrección
+en1398	enjoy	fr	profiter	profiter de	corrección
+en4300	tell	es	decir	decir, contar	corrección
+en4300	tell	pt	contar	dizer, contar	corrección
+en4300	tell	fr	dire	dire, raconter	corrección
+en4300	tell	it	dire	dire, raccontare	corrección
+en4300	tell	de	erzählen	erzählen, sagen	corrección
+en2593	leave	es	salir	salir, dejar	corrección
+en2593	leave	pt	sair	sair, deixar	corrección
+en2593	leave	fr	partir	partir, quitter	corrección
+en2593	leave	it	partire	partire, lasciare	corrección
+en2593	leave	de	abfahren	abfahren, verlassen	corrección
+en3074	on	es	sobre / encendido	en, sobre / encendido	corrección
+en3074	on	pt	em / ligado	em, sobre / ligado	corrección
+en3616	return	es	la devolución / devolver	la devolución, el regreso / devolver, volver	corrección
+en3616	return	pt	a devolução / devolver	a devolução, o retorno / devolver, voltar	corrección
+en3616	return	fr	le retour / rendre	le retour / rendre, revenir	corrección
+en3616	return	it	il reso / restituire	il reso, il ritorno / restituire, tornare	corrección
+en3616	return	de	die Rückgabe / zurückgeben	die Rückgabe, die Rückkehr / zurückgeben, zurückkehren	corrección
+en3730	save	es	ahorrar	ahorrar, salvar	corrección
+en3730	save	pt	economizar	economizar, salvar	corrección
+en3730	save	fr	économiser	économiser, sauver	corrección
+en3730	save	it	risparmiare	risparmiare, salvare	corrección
+en3730	save	de	sparen	sparen, retten	corrección
+en1533	feel	es	sentir	sentir, sentirse	corrección
+en1533	feel	pt	sentir	sentir, sentir-se	corrección
+en1533	feel	fr	sentir	sentir, se sentir	corrección
+en1533	feel	it	sentire	sentire, sentirsi	corrección
+en1533	feel	de	fühlen	fühlen, sich fühlen	corrección
+en2065	how	es	cómo / cómo	cómo	repetida
+en2065	how	pt	como / como	como	repetida
+en2065	how	fr	comment / comment	comment	repetida
+en2065	how	it	come / come	come	repetida
+en2065	how	de	wie / wie	wie	repetida
+en0061	after	fr	après / après / après que	après / après que	repetida
+en0061	after	it	dopo / dopo / dopo che	dopo / dopo che	repetida
+en0665	catch	es	tomar	tomar, atrapar	corrección
+en0665	catch	fr	prendre	prendre, attraper	corrección
+en0665	catch	it	prendere	prendere, afferrare	corrección
+en0665	catch	de	nehmen	nehmen, fangen	corrección
+en1517	fast	es	rápido / rápido	rápido	repetida
+en1517	fast	pt	rápido / rápido	rápido	repetida
+en1517	fast	de	schnell / schnell	schnell	repetida
+en3821	several	es	varios / varios	varios	repetida
+en3821	several	pt	vários / vários	vários	repetida
+en3821	several	fr	plusieurs / plusieurs	plusieurs	repetida
+en3821	several	it	diversi / diversi	diversi	repetida
+en3821	several	de	mehrere / mehrere	mehrere	repetida
+en4140	story	es	el cuento	la historia, el cuento	corrección
+en1082	dear	es	caro / ¡vaya!	caro, querido / ¡vaya!	corrección
+en1082	dear	pt	caro / nossa!	caro, querido / nossa!	corrección
+en1082	dear	de	teuer / ach je!	teuer, lieb / ach je!	corrección
+en1545	few	es	pocos / pocos / pocos	pocos	repetida
+en1545	few	pt	poucos / poucos / poucos	poucos	repetida
+en1545	few	fr	peu de / peu de / peu	peu de / peu	repetida
+en1545	few	it	pochi / pochi / pochi	pochi	repetida
+en1545	few	de	wenige / wenige / wenige	wenige	repetida
+en0749	chief	it	capo	principale, capo	corrección
+en2566	late	de	spät / spät	spät	repetida
+en2875	most	de	am meisten / die meisten / die meisten	am meisten / die meisten	repetida
+en4017	sorry	es	arrepentido	lo siento	corrección
+en4017	sorry	pt	arrependido	sinto muito	corrección
+en4017	sorry	de	traurig	tut mir leid	corrección
+en4737	way	es	el camino	el camino, la manera	corrección
+en4737	way	pt	o caminho	o caminho, o jeito	corrección
+en4737	way	fr	le chemin	le chemin, la façon	corrección
+en4737	way	it	la strada	la strada, il modo	corrección
+en4737	way	de	der Weg	der Weg, die Art	corrección
+en4372	their	pt	seu	seu, sua, deles	corrección
+en4372	their	fr	leur	leur, leurs	corrección
+en4372	their	de	ihr	ihr, ihre	corrección
+en0248	away	es	lejos	lejos, fuera	corrección
+en0248	away	pt	longe	longe, embora	corrección
+en1092	deep	de	tief / tief	tief	repetida
+en1401	enough	es	suficiente / suficiente / bastante / suficiente	suficiente / bastante	corrección
+en1401	enough	pt	suficiente / o suficiente / bastante / suficiente	suficiente / bastante	corrección
+en1401	enough	fr	suffisant / assez / assez / assez de	suffisant / assez	corrección
+en1401	enough	it	sufficiente / abbastanza / abbastanza / abbastanza	sufficiente / abbastanza	repetida
+en1401	enough	de	genug / genug / genug / genug	genug	repetida
+en2508	keep	es	guardar	guardar, mantener	corrección
+en2508	keep	pt	guardar	guardar, manter	corrección
+en2508	keep	it	tenere	tenere, mantenere	corrección
+en2847	miss	es	perder / la señorita	perder, extrañar / la señorita	corrección
+en2847	miss	pt	perder / a senhorita	perder, sentir falta de / a senhorita	corrección
+en2847	miss	fr	rater / mademoiselle	rater, manquer / mademoiselle	corrección
+en2847	miss	de	verpassen / das Fräulein	verpassen, vermissen / das Fräulein (veraltet)	corrección
+en3117	other	es	otro / otro / otro	otro	repetida
+en3117	other	pt	outro / outro / outro	outro	repetida
+en3117	other	fr	autre / autre / autre	autre	repetida
+en3117	other	it	altro / altro / altro	altro	repetida
+en3117	other	de	andere / andere / anders	andere	corrección
+en4880	who	fr	qui / qui	qui	repetida
+en1929	hard	es	duro / mucho	duro, difícil / mucho	corrección
+en1929	hard	pt	duro / muito	duro, difícil / muito	corrección
+en1929	hard	fr	dur / dur	dur, difficile	corrección
+en1929	hard	it	duro / duramente	duro, difficile / duramente	corrección
+en1929	hard	de	hart / hart	hart, schwierig	corrección
+en2319	include	de	einschließen	enthalten, einschließen	corrección
+en3594	report	es	denunciar / el informe	denunciar, informar / el informe	corrección
+en3594	report	pt	denunciar / o relatório	denunciar, relatar / o relatório	corrección
+en3594	report	it	denunciare / il rapporto	denunciare, riferire / il rapporto	corrección
+en3594	report	de	melden / der Bericht	melden, berichten / der Bericht	corrección
+en4865	which	pt	qual / que / qual	qual / que	repetida
+en4865	which	it	quale / che / quale	quale / che	repetida
+en4865	which	de	welcher / der / welcher	welcher / der	repetida
+en1144	different	de	anders	verschieden, anders	corrección
+en2500	just	es	justo	solo, justo	corrección
+en2500	just	pt	apenas	só, apenas	corrección
+en2500	just	fr	juste	juste, seulement	corrección
+en2500	just	it	appena	solo, appena	corrección
+en2500	just	de	gerade	nur, gerade	corrección
+en3035	number	fr	le nombre	le numéro, le nombre	corrección
+en3035	number	de	die Zahl	die Nummer, die Zahl	corrección
+en1312	ear	es	la oreja	la oreja, el oído	corrección
+en1312	ear	pt	a orelha	a orelha, o ouvido	corrección
+en1591	fish	es	el pescado / pescar	el pescado, el pez / pescar	corrección
+en3184	parent	es	el padre	el padre o la madre	corrección
+en3184	parent	pt	o pai	o pai ou a mãe	corrección
+en0251	baby	it	il bambino piccolo	il bebè, il neonato	corrección
+en0639	card	it	la carta	il biglietto, la carta	corrección
+en4421	ticket	de	die Fahrkarte	die Fahrkarte, das Ticket	corrección
+en4766	well	pt	bem / saudável / bem / nossa!	bem / saudável / nossa!	repetida
+en0528	business	fr	l'entreprise	les affaires, l'entreprise	corrección
+en0528	business	it	l'azienda	gli affari, l'azienda	corrección
+en0528	business	de	das Geschäft	das Geschäft, das Unternehmen	corrección
+en2668	little	es	pequeño / poco / poco	pequeño / poco	repetida
+en2668	little	pt	pequeno / pouco / pouco	pequeno / pouco	repetida
+en2668	little	it	piccolo / poco / poco	piccolo / poco	repetida
+en2668	little	de	klein / wenig / wenig	klein / wenig	repetida
+en3110	order	es	el pedido / pedir	el pedido, el orden / pedir, ordenar	corrección
+en3110	order	pt	o pedido / pedir	o pedido, a ordem / pedir	corrección
+en3110	order	fr	la commande / commander	la commande, l'ordre / commander	corrección
+en3110	order	it	l'ordinazione / ordinare	l'ordinazione, l'ordine / ordinare	corrección
+en3110	order	de	die Bestellung / bestellen	die Bestellung, die Ordnung / bestellen	corrección
+en0130	another	es	otro / otro	otro	repetida
+en0130	another	pt	outro / outro	outro	repetida
+en0130	another	fr	un autre / un autre	un autre	repetida
+en0130	another	it	un altro / un altro	un altro	repetida
+en0449	both	de	beide / beide	beide	repetida
+en2654	line	de	die Leitung	die Linie	corrección
+en3138	over	it	sopra / sopra	sopra	repetida
+en3632	ring	es	el timbre / sonar	el anillo, el timbre / sonar	corrección
+en3632	ring	pt	o toque / tocar	o anel, o toque / tocar	corrección
+en3632	ring	fr	la sonnerie / sonner	la bague, la sonnerie / sonner	corrección
+en3632	ring	it	lo squillo / squillare	l'anello, lo squillo / squillare	corrección
+en3632	ring	de	das Klingeln / klingeln	der Ring, das Klingeln / klingeln	corrección
+en4990	your	pt	seu	seu, sua	corrección
+en4990	your	it	tuo	tuo, tua, Suo	corrección
