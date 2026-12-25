@@ -23,7 +23,7 @@ mejor evaluadas», al 31 de enero de 2027).
 | # | Mejora | Por qué | Peso | Modelo |
 |---|---|---|---|---|
 | 1 | ✅ **Hecho:** medición anónima de uso con un código al azar guardado en el celular: retorno al día 1, 7 y 30 y sesiones terminadas. Sin datos personales, con una línea en Ajustes para apagarla (Ley 21.719). | Sin esto no se puede validar nada. Es el objetivo 3. | Media | Opus |
-| 2 | **Revisión de las 24.980 traducciones** (lote 1 de 10 repasado el 2026-12-25), en lotes de 500 palabras: detectar errores, género, registro y falsos amigos. Todo sigue como `borrador` hasta que una persona nativa lo confirme. | La confianza en el contenido es la base. | **Pesada** | **Fable 5.2** |
+| 2 | **Revisión de las 24.980 traducciones** (lotes 1 y 2 de 10 repasados el 2026-12-25), en lotes de 500 palabras: detectar errores, género, registro y falsos amigos. Todo sigue como `borrador` hasta que una persona nativa lo confirme. | La confianza en el contenido es la base. | **Pesada** | **Fable 5.2** |
 | 3 | **Ejemplos para las ~4.000 palabras que faltan**, en los 6 idiomas (unas 24.000 oraciones), cortos y naturales. | Las personas piden saber *cuándo* usar una palabra (hallazgo H2). | **Pesada** | **Fable 5.2** |
 | 4 | ✅ **Hecho:** `main.js` dividido en un módulo por pantalla, sin cambiar lo que ve la persona (Fable 5.2, revisado y con todas las pruebas en verde). | Hace más rápido y seguro todo lo que venga. | **Pesada** | **Fable 5.2** |
 | 5 | 🟡 **En curso:** lista de 10 puntos en `docs/SEGURIDAD.md` (8 cumplidos, 2 parciales) y reglas probadas en el emulador (`npm run test:reglas`). Falta App Check y restringir la clave. | Antes de sumar personas y datos. | Media | **Fable 5.2** |

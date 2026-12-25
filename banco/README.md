@@ -53,6 +53,7 @@ el repaso no reemplaza a una persona nativa.
 | Lote | Palabras | Cambios (antes → después) |
 |---|---|---|
 | 1 (2026-12-25) | `rango_1000` 1 a 500 | `repasos/lote-01.tsv` |
+| 2 (2026-12-25) | `rango_1000` 501 a 1.000 (498 palabras) | `repasos/lote-02.tsv` |
 
 - Una misma traducción no se repite por cada tipo gramatical (`dónde / donde`, no 4 veces).
 - «,» separa opciones del mismo uso; « / » separa usos distintos.

@@ -1,0 +1,229 @@
+id	palabra	idioma	antes	despues	motivo
+en0014	above	it	sopra / soprastante / sopra	sopra / soprastante	repetida
+en0891	consider	de	berücksichtigen	erwägen, berücksichtigen	corrección
+en2946	near	it	vicino / vicino a / vicino	vicino / vicino a	repetida
+en3206	past	es	el pasado / pasado / pasado	el pasado / después de / pasado	corrección
+en4299	television	de	der Fernseher	das Fernsehen, der Fernseher	corrección
+en4828	when	es	cuando / cuando / cuándo	cuando / cuándo	repetida
+en4828	when	pt	quando / quando / quando	quando	repetida
+en4828	when	fr	quand / quand / quand	quand	repetida
+en4828	when	it	quando / quando / quando	quando	repetida
+en4828	when	de	wann / wenn / wann	wenn, als / wann	corrección
+en0350	behind	fr	derrière / derrière	derrière	repetida
+en0350	behind	it	dietro / dietro	dietro	repetida
+en0656	case	es	la maleta	la maleta, el caso	corrección
+en0656	case	pt	a mala	a mala, o caso	corrección
+en0656	case	fr	la valise	la valise, le cas	corrección
+en0656	case	it	la valigia	la valigia, il caso	corrección
+en0656	case	de	der Koffer	der Koffer, der Fall	corrección
+en3200	pass	es	pasar / el pase	pasar, aprobar / el pase	corrección
+en3200	pass	fr	passer / le laissez-passer	passer, réussir / le laissez-passer	corrección
+en3200	pass	it	passare / il pass	passare, superare / il pass	corrección
+en3200	pass	de	vorbeigehen / der Ausweis	vorbeigehen, reichen, bestehen / der Ausweis	corrección
+en0878	condition	de	die Bedingung	der Zustand, die Bedingung	corrección
+en1899	half	es	medio / la mitad / a medias / medio / la mitad	medio / la mitad / a medias	repetida
+en1899	half	pt	meio / a metade / pela metade / meio / a metade	meio / a metade / pela metade	repetida
+en1899	half	fr	demi / la moitié / à moitié / la moitié de / la moitié	demi / la moitié / à moitié / la moitié de	repetida
+en1899	half	it	mezzo / la metà / a metà / mezzo / la metà	mezzo / la metà / a metà	repetida
+en1899	half	de	halb / die Hälfte / halb / halb / die Hälfte	halb / die Hälfte	repetida
+en2322	increase	de	erhöhen	steigen, erhöhen	corrección
+en4944	would	es	querer / (condicional)	querría / (condicional)	corrección
+en4944	would	pt	querer / (condicional)	gostaria / (condicional)	corrección
+en4944	would	fr	vouloir / (conditionnel)	voudrait / (conditionnel)	corrección
+en4944	would	it	volere / (condizionale)	vorrebbe / (condizionale)	corrección
+en4944	would	de	wollen / würde	würde, möchte	corrección
+en1314	early	es	temprano / temprano	temprano	repetida
+en1314	early	pt	cedo / cedo	cedo	repetida
+en1314	early	it	presto / presto	presto	repetida
+en1314	early	de	früh / früh	früh	repetida
+en1923	happen	es	pasar	pasar, ocurrir	corrección
+en3868	short	es	corto	corto, bajo	corrección
+en3868	short	pt	curto	curto, baixo	corrección
+en3868	short	fr	court	court, petit	corrección
+en3868	short	it	corto	corto, basso	corrección
+en3868	short	de	kurz	kurz, klein	corrección
+en4540	turn	de	drehen	drehen, abbiegen	corrección
+en4893	will	de	wollen / werden	werden, wollen	corrección
+en0031	act	fr	jouer / l'acte	jouer, agir / l'acte	corrección
+en0031	act	it	recitare / l'atto	recitare, agire / l'atto	corrección
+en0031	act	de	spielen / der Akt	spielen, handeln / der Akt	corrección
+en1179	discuss	es	discutir	hablar de, debatir	corrección
+en1179	discuss	fr	discuter	discuter de	corrección
+en1654	form	es	la forma	la forma, el formulario	corrección
+en1654	form	pt	a forma	a forma, o formulário	corrección
+en1654	form	fr	la forme	la forme, le formulaire	corrección
+en1654	form	it	la forma	la forma, il modulo	corrección
+en1654	form	de	die Form	die Form, das Formular	corrección
+en3627	ride	es	andar / el paseo	andar en, montar / el paseo	corrección
+en3627	ride	pt	andar / o passeio	andar de, montar / o passeio	corrección
+en3627	ride	fr	faire du vélo / la balade	monter, faire du vélo / la balade	corrección
+en3627	ride	it	andare / il giro	andare in, cavalcare / il giro	corrección
+en3627	ride	de	fahren / die Fahrt	fahren, reiten / die Fahrt	corrección
+en0531	busy	it	impegnato	impegnato, occupato	corrección
+en0531	busy	de	beschäftigt	beschäftigt, besetzt	corrección
+en2031	holiday	es	el feriado	el feriado, las vacaciones	corrección
+en2031	holiday	pt	o feriado	o feriado, as férias	corrección
+en2031	holiday	fr	le jour férié	le jour férié, les vacances	corrección
+en2031	holiday	it	la festa	la festa, la vacanza	corrección
+en2031	holiday	de	der Feiertag	der Feiertag, der Urlaub	corrección
+en3768	season	es	la estación	la estación, la temporada	corrección
+en3768	season	pt	a estação	a estação, a temporada	corrección
+en3768	season	de	die Jahreszeit	die Jahreszeit, die Saison	corrección
+en4764	welcome	fr	l'accueil / accueillir	la bienvenue / accueillir	corrección
+en4764	welcome	de	der Empfang / begrüßen	das Willkommen / begrüßen	corrección
+en0566	cake	es	la torta	el pastel, la torta	corrección
+en1403	enter	de	eingeben	eintreten, eingeben	corrección
+en3930	size	es	la talla	la talla, el tamaño	corrección
+en3960	smart	pt	esperto	inteligente, esperto	corrección
+en4748	weather	es	el tiempo	el tiempo, el clima	corrección
+en4748	weather	pt	o tempo	o tempo, o clima	corrección
+en4748	weather	fr	la météo	la météo, le temps	corrección
+en0809	cloth	es	la tela	la tela, el paño	corrección
+en0809	cloth	pt	o pano	o tecido, o pano	corrección
+en0809	cloth	fr	le tissu	le tissu, le chiffon	corrección
+en0809	cloth	it	la stoffa	la stoffa, il panno	corrección
+en0809	cloth	de	der Stoff	der Stoff, das Tuch	corrección
+en4055	special	de	besonders	besonderer, speziell	corrección
+en0121	angry	pt	bravo	zangado, bravo	corrección
+en2366	interview	it	il colloquio / intervistare	il colloquio, l'intervista / intervistare	corrección
+en2366	interview	de	das Interview / interviewen	das Interview, das Vorstellungsgespräch / interviewen	corrección
+en2975	nice	es	simpático	simpático, agradable	corrección
+en4495	train	es	el tren	el tren / entrenar	corrección
+en4495	train	pt	o trem	o trem / treinar	corrección
+en4495	train	fr	le train	le train / s'entraîner	corrección
+en4495	train	it	il treno	il treno / allenarsi	corrección
+en4495	train	de	der Zug	der Zug / trainieren	corrección
+en0026	account	it	l'account	il conto, l'account	corrección
+en0498	brown	es	café / el café	marrón, café / el marrón	corrección
+en2598	left	es	izquierda	izquierdo / la izquierda	corrección
+en2598	left	pt	esquerda	esquerdo / a esquerda	corrección
+en2598	left	fr	à gauche	gauche / la gauche / à gauche	corrección
+en2598	left	it	a sinistra	sinistro / la sinistra / a sinistra	corrección
+en2598	left	de	links	linker / die linke Seite / links	corrección
+en3064	oil	es	el aceite	el aceite, el petróleo	corrección
+en3064	oil	pt	o óleo	o óleo, o petróleo	corrección
+en3064	oil	fr	l'huile	l'huile, le pétrole	corrección
+en3064	oil	it	l'olio	l'olio, il petrolio	corrección
+en4115	step	es	el escalón	el escalón, el paso	corrección
+en4115	step	pt	o degrau	o degrau, o passo	corrección
+en4115	step	fr	la marche	la marche, le pas	corrección
+en4115	step	it	il gradino	il gradino, il passo	corrección
+en4115	step	de	die Stufe	die Stufe, der Schritt	corrección
+en0264	bag	es	la bolsa	la bolsa, el bolso	corrección
+en4228	swim	pt	nadar / o mergulho	nadar / o nado	corrección
+en0985	cream	it	color crema / la panna	color crema / la panna, la crema	corrección
+en0985	cream	de	cremefarben / die Sahne	cremefarben / die Sahne, die Creme	corrección
+en0816	club	de	der Verein	der Verein, der Club	corrección
+en3492	quiet	es	tranquilo	silencioso, tranquilo	corrección
+en3492	quiet	fr	calme	calme, silencieux	corrección
+en3492	quiet	it	tranquillo	silenzioso, tranquillo	corrección
+en3492	quiet	de	ruhig	ruhig, leise	corrección
+en3564	refuse	es	negarse	rechazar, negarse	corrección
+en4170	subject	es	el asunto	el asunto, la asignatura	corrección
+en4170	subject	pt	o assunto	o assunto, a matéria	corrección
+en4170	subject	fr	l'objet	l'objet, le sujet, la matière	corrección
+en4170	subject	it	l'oggetto	l'oggetto, l'argomento, la materia	corrección
+en4170	subject	de	der Betreff	der Betreff, das Thema, das Fach	corrección
+en4203	supply	fr	l'offre	l'approvisionnement, l'offre	corrección
+en4203	supply	de	das Angebot	die Versorgung, das Angebot	corrección
+en0186	arrange	de	arrangieren	arrangieren, vereinbaren	corrección
+en0358	below	it	sotto / sotto	sotto	repetida
+en1112	department	es	el departamento	el departamento, la sección	corrección
+en1112	department	fr	le rayon	le service, le rayon	corrección
+en1739	gentle	es	suave	suave, delicado	corrección
+en1739	gentle	pt	gentil	delicado, gentil	corrección
+en1739	gentle	it	gentile	delicato, gentile	corrección
+en1797	goal	es	el gol	el gol, la meta	corrección
+en1797	goal	pt	o gol	o gol, a meta	corrección
+en1797	goal	it	il gol	il gol, l'obiettivo	corrección
+en1797	goal	de	das Tor	das Tor, das Ziel	corrección
+en2565	last	es	último / por última vez / último / durar	último / por última vez / durar	repetida
+en2565	last	pt	último / por último / último / durar	último / por último / durar	repetida
+en2565	last	fr	dernier / en dernier / dernier / durer	dernier / en dernier / durer	repetida
+en2565	last	it	ultimo / per ultimo / ultimo / durare	ultimo / per ultimo / durare	repetida
+en2565	last	de	letzter / zuletzt / letzter / dauern	letzter / zuletzt / dauern	repetida
+en3572	regular	es	regular	regular, habitual	corrección
+en4041	space	de	der Weltraum	der Weltraum, der Platz	corrección
+en4384	these	es	estos / estos	estos, estas	corrección
+en4384	these	pt	estes / estes	estes, estas	corrección
+en4384	these	it	questi / questi	questi, queste	corrección
+en4384	these	de	diese / diese	diese	repetida
+en1183	dish	de	das Gericht	das Gericht, der Teller	corrección
+en1647	foreign	de	ausländisch	ausländisch, fremd	corrección
+en2838	mine	es	mío	mío, mía	corrección
+en2838	mine	pt	meu	meu, minha	corrección
+en2838	mine	fr	le mien	le mien, la mienne	corrección
+en2838	mine	it	mio	mio, mia	corrección
+en2838	mine	de	meiner	meiner, meins	corrección
+en3201	passenger	de	der Fahrgast	der Passagier, der Fahrgast	corrección
+en3891	sign	pt	o sinal / assinar	a placa, o sinal / assinar	corrección
+en4403	those	es	esos / esos	esos, esas	corrección
+en4403	those	pt	esses / esses	esses, essas	corrección
+en4403	those	de	jene / jene	jene	repetida
+en0059	afraid	es	asustado	con miedo, asustado	corrección
+en1713	funny	es	divertido	gracioso, divertido	corrección
+en1875	guest	es	el huésped	el huésped, el invitado	corrección
+en1875	guest	pt	o hóspede	o hóspede, o convidado	corrección
+en1875	guest	fr	le client	le client, l'invité	corrección
+en3558	reduce	es	rebajar	reducir, rebajar	corrección
+en3539	recent	de	neu	neu, aktuell	corrección
+en3995	soft	es	suave	suave, blando	corrección
+en4392	third	es	tercero / en tercer lugar / tercero	tercero / en tercer lugar	repetida
+en4392	third	pt	terceiro / em terceiro lugar / terceiro	terceiro / em terceiro lugar	repetida
+en4392	third	fr	troisième / troisièmement / troisième	troisième / troisièmement	repetida
+en4392	third	it	terzo / in terzo luogo / terzo	terzo / in terzo luogo	repetida
+en4392	third	de	dritter / drittens / dritte	dritter / drittens	corrección
+en4616	until	de	bis / bis	bis	repetida
+en4890	wild	it	selvatico	selvatico, selvaggio	corrección
+en0710	character	es	el carácter	el carácter, el personaje	corrección
+en0710	character	pt	o caráter	o caráter, o personagem	corrección
+en0710	character	fr	le caractère	le caractère, le personnage	corrección
+en0710	character	it	il carattere	il carattere, il personaggio	corrección
+en0710	character	de	der Charakter	der Charakter, die Figur	corrección
+en4923	wood	es	la madera	la madera, el bosque	corrección
+en4923	wood	pt	a madeira	a madeira, o bosque	corrección
+en4923	wood	it	il legno	il legno, il bosco	corrección
+en4923	wood	de	das Holz	das Holz, der Wald	corrección
+en0646	careless	fr	négligent	négligent, imprudent	corrección
+en0646	careless	it	distratto	imprudente, distratto	corrección
+en0646	careless	de	nachlässig	unvorsichtig, nachlässig	corrección
+en3301	pity	fr	la pitié	le dommage, la pitié	corrección
+en3301	pity	it	il peccato	il peccato, la pietà	corrección
+en3301	pity	de	das Mitleid	das Mitleid (schade!)	corrección
+en4142	straight	it	dritto / dritto	dritto	repetida
+en4490	trade	es	el oficio	el oficio, el comercio	corrección
+en4490	trade	pt	o ofício	o ofício, o comércio	corrección
+en4490	trade	fr	le métier	le métier, le commerce	corrección
+en4490	trade	it	il mestiere	il mestiere, il commercio	corrección
+en4490	trade	de	das Handwerk	das Handwerk, der Handel	corrección
+en0226	attend	es	asistir	asistir a	corrección
+en0226	attend	pt	comparecer	frequentar, comparecer a	corrección
+en3103	opposite	de	gegenüber / entgegengesetzt / das Gegenteil / gegenüber	gegenüber / entgegengesetzt / das Gegenteil	repetida
+en3860	shoot	pt	chutar	atirar, chutar	corrección
+en4450	toilet	es	el inodoro	el inodoro, el baño	corrección
+en4450	toilet	pt	o vaso sanitário	o vaso sanitário, o banheiro	corrección
+en4450	toilet	it	il water	il water, il bagno	corrección
+en4883	whose	es	de quién / cuyo / de quién	de quién / cuyo	repetida
+en4883	whose	pt	de quem / cujo / de quem	de quem / cujo	repetida
+en4883	whose	fr	à qui / dont / à qui	à qui / dont	repetida
+en4883	whose	it	di chi / il cui / di chi	di chi / il cui	repetida
+en4883	whose	de	wessen / dessen / wessen	wessen / dessen	repetida
+en0711	charge	es	la carga / cargar	la carga / cargar, cobrar	corrección
+en0711	charge	pt	a carga / carregar	a carga / carregar, cobrar	corrección
+en0711	charge	fr	la charge / charger	la charge / charger, facturer	corrección
+en0711	charge	it	la carica / caricare	la carica / caricare, addebitare	corrección
+en0711	charge	de	die Ladung / aufladen	die Ladung / aufladen, berechnen	corrección
+en2382	iron	es	la plancha / planchar	la plancha, el hierro / planchar	corrección
+en2382	iron	pt	o ferro de passar / passar	o ferro de passar, o ferro / passar roupa	corrección
+en2382	iron	fr	le fer à repasser / repasser	le fer à repasser, le fer / repasser	corrección
+en2382	iron	it	il ferro da stiro / stirare	il ferro da stiro, il ferro / stirare	corrección
+en2382	iron	de	das Bügeleisen / bügeln	das Bügeleisen, das Eisen / bügeln	corrección
+en1497	fail	es	fallar	fallar, reprobar	corrección
+en1497	fail	pt	falhar	falhar, reprovar	corrección
+en1497	fail	it	fallire	fallire, essere bocciato	corrección
+en1497	fail	de	scheitern	scheitern, durchfallen	corrección
+en4081	spot	es	el lunar	el lunar, la mancha	corrección
+en4081	spot	pt	a bolinha	a bolinha, a mancha	corrección
+en4081	spot	fr	le pois	le pois, la tache	corrección
+en4081	spot	it	il pois	il pois, la macchia	corrección
+en4081	spot	de	der Punkt	der Punkt, der Fleck	corrección
