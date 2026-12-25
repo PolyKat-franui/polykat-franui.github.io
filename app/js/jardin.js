@@ -169,6 +169,15 @@ const lugarCaquita = (r1, r2) => {
   const x = Math.round(4 + r1 * 80);
   return [x > 36 && x < 52 ? x + 18 : x, Math.round(76 + r2 * 10)];
 };
+const SEPARACION = 15; // el botón mide 44 px: 15 pixeles lógicos con la escena a ×3 (celular)
+/** Si cae muy cerca de otra, la mueve al lugar libre más alejado (así todas se pueden tocar). */
+function sinTapar([x, y], otras) {
+  const dist = (px) => Math.min(...otras.map(([ox]) => Math.abs(ox - px)));
+  if (!otras.length || dist(x) >= SEPARACION) return [x, y];
+  let mejor = x;
+  for (let px = 4; px <= 84; px++) if ((px <= 36 || px >= 52) && dist(px) > dist(mejor)) mejor = px;
+  return [mejor, y];
+}
 /** Agrega las caquitas que tocan desde la última (una cada 3 h, máximo 3 a la vez). Devuelve cuántas nuevas. */
 export function aparecerCaquitas(j, ahora = Date.now(), azar = Math.random) {
   j.caquitas ??= [];
@@ -177,7 +186,7 @@ export function aparecerCaquitas(j, ahora = Date.now(), azar = Math.random) {
   if (n <= 0) return 0;
   j.ultimaCaquita += n * CAQUITA.cadaHoras * 3.6e6;
   let nuevas = 0;
-  for (let i = 0; i < n && j.caquitas.length < CAQUITA.max; i++) { j.caquitas.push(lugarCaquita(azar(), azar())); nuevas++; }
+  for (let i = 0; i < n && j.caquitas.length < CAQUITA.max; i++) { j.caquitas.push(sinTapar(lugarCaquita(azar(), azar()), j.caquitas)); nuevas++; }
   return nuevas;
 }
 /** Limpia la caquita i: suma tokens y crecimiento. Devuelve { tokens, antes, despues } o null. */
