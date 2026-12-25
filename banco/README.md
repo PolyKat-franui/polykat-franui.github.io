@@ -44,6 +44,20 @@ conserva los `id` existentes (misma palabra + tipo), así no se pierden traducci
 
 `npm run build` crea `app/data/banco/ej-<código>.json`.
 
+## Repaso de traducciones por lotes
+
+Un segundo repaso con IA, de 500 en 500, empezando por las palabras más usadas (`rango_1000`).
+Busca sentidos que faltan, falsos amigos, género y registro. **Todo sigue como `borrador`**:
+el repaso no reemplaza a una persona nativa.
+
+| Lote | Palabras | Cambios (antes → después) |
+|---|---|---|
+| 1 (2026-12-25) | `rango_1000` 1 a 500 | `repasos/lote-01.tsv` |
+
+- Una misma traducción no se repite por cada tipo gramatical (`dónde / donde`, no 4 veces).
+- «,» separa opciones del mismo uso; « / » separa usos distintos.
+- Primero va el sentido del **tema** de la palabra (p. ej. *set*, en ejercicio: `la serie, el conjunto`).
+
 ## Estado (2026-10-14)
 
 - Inglés, español, portugués, francés, italiano y alemán: 4.996 / 4.996 (traducciones en `borrador`).
