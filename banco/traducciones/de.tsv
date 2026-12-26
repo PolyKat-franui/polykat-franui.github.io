@@ -8,7 +8,7 @@ en0006	Eine Rückfahrkarte, bitte.		borrador	ia
 en0007	Ein Einzelzimmer für zwei Nächte, bitte.		borrador	ia
 en0008	Einen Tisch für zwei, bitte.		borrador	ia
 en0009	Eine Fahrkarte ins Stadtzentrum, bitte.		borrador	ia
-en0010	vormittags		borrador	ia
+en0010	morgens, vormittags		borrador	ia
 en0011	die Fähigkeit		borrador	ia
 en0012	fähig		borrador	ia
 en0013	über / ungefähr		borrador	ia
@@ -142,7 +142,7 @@ en0140	irgendjemand		borrador	ia
 en0141	irgendetwas		borrador	ia
 en0142	Sonst noch etwas?		borrador	ia
 en0143	jedenfalls		borrador	ia
-en0144	irgendwo		borrador	ia
+en0144	irgendwo, überall		borrador	ia
 en0145	auseinander		borrador	ia
 en0146	abgesehen von		borrador	ia
 en0147	die Wohnung		borrador	ia
@@ -385,7 +385,7 @@ en0383	die Geburtsurkunde		borrador	ia
 en0384	der Geburtstag		borrador	ia
 en0385	die Geburtstagstorte		borrador	ia
 en0386	der Keks		borrador	ia
-en0387	das bisschen		borrador	ia
+en0387	das Stückchen, das bisschen		borrador	ia
 en0388	beißen		borrador	ia
 en0389	bitter		borrador	ia
 en0390	schwarz / das Schwarz		borrador	ia
@@ -591,7 +591,7 @@ en0589	Kann ich etwas mitbringen?		borrador	ia
 en0590	Kann ich es in einer anderen Größe umtauschen?		borrador	ia
 en0591	Kann ich mein Geld zurückbekommen?		borrador	ia
 en0592	Kann ich ein Glas Wasser haben?		borrador	ia
-en0593	Kann ich ein Schließfach bekommen?		borrador	ia
+en0593	Kann ich einen Spind bekommen?		borrador	ia
 en0594	Kannst du mir deine E-Mail-Adresse geben?		borrador	ia
 en0595	Kann ich dir dabei helfen?		borrador	ia
 en0596	Kann ich Ihnen helfen?		borrador	ia
@@ -659,7 +659,7 @@ en0657	das Bargeld		borrador	ia
 en0658	der Geldautomat		borrador	ia
 en0659	der Kassierer		borrador	ia
 en0660	der Bankautomat		borrador	ia
-en0661	die Burg		borrador	ia
+en0661	die Burg, das Schloss		borrador	ia
 en0662	lässig		borrador	ia
 en0663	die Katze		borrador	ia
 en0664	das Katalanisch		borrador	ia
@@ -737,7 +737,7 @@ en0735	der Käse		borrador	ia
 en0736	das Käsebrot		borrador	ia
 en0737	der Gepard		borrador	ia
 en0738	der Chefkoch		borrador	ia
-en0739	der Apotheker		borrador	ia
+en0739	der Apotheker, die Apotheke		borrador	ia
 en0740	die Chemie		borrador	ia
 en0741	der Scheck		borrador	ia
 en0742	die Kirsche		borrador	ia
@@ -906,7 +906,7 @@ en0904	überzeugen		borrador	ia
 en0905	der Koch / kochen		borrador	ia
 en0906	gegart		borrador	ia
 en0907	der Herd		borrador	ia
-en0908	das Plätzchen		borrador	ia
+en0908	der Keks, das Plätzchen		borrador	ia
 en0909	das Kochen		borrador	ia
 en0910	cool, kühl / cool! / abkühlen		borrador	ia
 en0911	abwärmen		borrador	ia
@@ -1136,7 +1136,7 @@ en1134	wählen		borrador	ia
 en1135	wählen		borrador	ia
 en1136	der Dialekt		borrador	ia
 en1137	die Raute		borrador	ia
-en1138	der Terminkalender		borrador	ia
+en1138	das Tagebuch, der Terminkalender		borrador	ia
 en1139	das Wörterbuch		borrador	ia
 en1140	nicht (Vergangenheit)		borrador	ia
 en1141	sterben		borrador	ia
@@ -1507,7 +1507,7 @@ en1505	berühmt		borrador	ia
 en1506	der Ventilator / der Fan		borrador	ia
 en1507	Lust haben auf		borrador	ia
 en1508	fantastisch / fantastisch!		borrador	ia
-en1509	weit / weit		borrador	ia
+en1509	weit		borrador	ia
 en1510	der Fahrpreis		borrador	ia
 en1511	der Bauernhof		borrador	ia
 en1512	der Bauer		borrador	ia
@@ -1554,7 +1554,7 @@ en1552	fünfzig		borrador	ia
 en1553	die Feige		borrador	ia
 en1554	der Kampf / kämpfen		borrador	ia
 en1555	die Zahl		borrador	ia
-en1556	die Akte		borrador	ia
+en1556	die Datei, die Akte		borrador	ia
 en1557	philippinisch / der Philippiner		borrador	ia
 en1558	füllen		borrador	ia
 en1559	ausfüllen		borrador	ia
@@ -1789,7 +1789,7 @@ en1787	joggen gehen		borrador	ia
 en1788	losgehen		borrador	ia
 en1789	weitermachen		borrador	ia
 en1790	ausgehen		borrador	ia
-en1791	Fahren Sie an der Ampel vorbei.		borrador	ia
+en1791	Gehen Sie an der Ampel vorbei.		borrador	ia
 en1792	einkaufen gehen		borrador	ia
 en1793	Gehen Sie geradeaus.		borrador	ia
 en1794	Gehen Sie zwei Blocks geradeaus.		borrador	ia
@@ -2123,7 +2123,7 @@ en2122	Ich komme aus Chile.		borrador	ia
 en2123	Ich fühle mich nicht gut.		borrador	ia
 en2124	Die Farbe gefällt mir nicht.		borrador	ia
 en2125	Ich verstehe die Frage nicht.		borrador	ia
-en2126	ich verstehe nicht		borrador	ia
+en2126	Ich verstehe nicht.		borrador	ia
 en2127	Ich bin durch die Prüfung gefallen.		borrador	ia
 en2128	Heute geht es mir besser.		borrador	ia
 en2129	Mir ist schwindlig.		borrador	ia
@@ -2565,7 +2565,7 @@ en2564	groß		borrador	ia
 en2565	letzter / zuletzt / dauern		borrador	ia
 en2566	spät		borrador	ia
 en2567	in letzter Zeit		borrador	ia
-en2568	später / später		borrador	ia
+en2568	später		borrador	ia
 en2569	neueste		borrador	ia
 en2570	das Latein		borrador	ia
 en2571	Lateinamerika		borrador	ia
@@ -2714,10 +2714,10 @@ en2713	die Lotterie		borrador	ia
 en2714	laut		borrador	ia
 en2715	laut		borrador	ia
 en2716	lieben / die Liebe		borrador	ia
-en2717	reizend		borrador	ia
+en2717	schön, reizend		borrador	ia
 en2718	niedrig		borrador	ia
 en2719	das Glück		borrador	ia
-en2720	glücklich		borrador	ia
+en2720	glücklich (Glück haben)		borrador	ia
 en2721	das Gepäck		borrador	ia
 en2722	das Mittagessen		borrador	ia
 en2723	die Mittagszeit		borrador	ia
@@ -4782,7 +4782,7 @@ en4783	Was sind deine Hobbys?		borrador	ia
 en4784	Was hast du am Wochenende vor?		borrador	ia
 en4785	Welcher Tag ist heute?		borrador	ia
 en4786	Was machst du beruflich?		borrador	ia
-en4787	Was machst du?		borrador	ia
+en4787	Was arbeitest du?		borrador	ia
 en4788	Was machst du gern?		borrador	ia
 en4789	Was empfehlen Sie?		borrador	ia
 en4790	Welche Unterlagen brauche ich?		borrador	ia
@@ -4801,7 +4801,7 @@ en4802	Wann geht der Flug?		borrador	ia
 en4803	Wann fährt der Zug ab?		borrador	ia
 en4804	Wann ist der Check-out?		borrador	ia
 en4805	Welche Uhrzeit passt dir?		borrador	ia
-en4806	wie spät ist es?		borrador	ia
+en4806	Wie spät ist es?		borrador	ia
 en4807	Wann fährt der letzte Bus?		borrador	ia
 en4808	Wann ist die Vorlesung?		borrador	ia
 en4809	Wann ist die Besprechung?		borrador	ia
