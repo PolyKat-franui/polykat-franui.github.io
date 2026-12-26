@@ -105,3 +105,18 @@ test('caquitas: una cada 3 h (máx. 3), limpiarlas da tokens y abono', async () 
   assert.ok(r);
   assert.equal(J.limpiarCaquita(e, 5), null);
 });
+
+test('caquitas: nunca caen una encima de otra (todas se pueden tocar)', async () => {
+  const J = await import('../app/js/jardin.js');
+  const h = 3.6e6, t0 = 1_000_000_000_000;
+  const pasos = Array.from({ length: 21 }, (_, i) => i / 20);
+  for (const a of pasos) for (const b of pasos) for (const c of pasos) {
+    const j = { caquitas: [], ultimaCaquita: t0 };
+    const azar = [a, 0.5, b, 0.5, c, 0.5];
+    assert.equal(J.aparecerCaquitas(j, t0 + 9 * h, () => azar.shift()), 3);
+    const xs = j.caquitas.map(([x]) => x).sort((m, n) => m - n);
+    for (const x of xs) assert.ok(x >= 4 && x <= 84 && (x <= 36 || x >= 52), `fuera del pasto: ${x}`);
+    // Botón de 44 px con la escena a ×3 (celular): 15 pixeles lógicos.
+    assert.ok(xs[1] - xs[0] >= 15 && xs[2] - xs[1] >= 15, `muy juntas: ${xs}`);
+  }
+});

@@ -2,7 +2,7 @@ id	texto	ipa	estado	fuente
 en0001	un, une		borrador	ia
 en0002	quelques		borrador	ia
 en0003	un peu		borrador	ia
-en0004	beaucoup / beaucoup / plein		borrador	ia
+en0004	beaucoup / plein		borrador	ia
 en0005	beaucoup de		borrador	ia
 en0006	Un aller-retour, s'il vous plaît.		borrador	ia
 en0007	Une chambre simple pour deux nuits, s'il vous plaît.		borrador	ia
@@ -85,7 +85,7 @@ en0083	l'extraterrestre		borrador	ia
 en0084	de la même façon		borrador	ia
 en0085	vivant		borrador	ia
 en0086	tout, tous / complètement		borrador	ia
-en0087	bien / bien / d'accord !		borrador	ia
+en0087	bien / d'accord !		borrador	ia
 en0088	allergique		borrador	ia
 en0089	l'allergie		borrador	ia
 en0090	permettre		borrador	ia
@@ -306,7 +306,7 @@ en0304	le basket		borrador	ia
 en0305	le basque		borrador	ia
 en0306	la basse		borrador	ia
 en0307	le basson		borrador	ia
-en0308	la chauve-souris		borrador	ia
+en0308	la chauve-souris, la batte		borrador	ia
 en0309	le bain / prendre un bain		borrador	ia
 en0310	le maillot de bain		borrador	ia
 en0311	le tapis de bain		borrador	ia
@@ -908,7 +908,7 @@ en0906	cuit		borrador	ia
 en0907	la cuisinière		borrador	ia
 en0908	le cookie		borrador	ia
 en0909	la cuisine		borrador	ia
-en0910	cool / cool ! / refroidir		borrador	ia
+en0910	cool, frais / cool ! / refroidir		borrador	ia
 en0911	récupérer		borrador	ia
 en0912	le cuivre		borrador	ia
 en0913	la copie / copier		borrador	ia
@@ -1681,7 +1681,7 @@ en1679	les frites		borrador	ia
 en1680	fréquent		borrador	ia
 en1681	frais		borrador	ia
 en1682	le lait frais		borrador	ia
-en1683	vendredi		borrador	ia
+en1683	le vendredi		borrador	ia
 en1684	le frigo		borrador	ia
 en1685	frit		borrador	ia
 en1686	l'œuf au plat		borrador	ia
@@ -1808,7 +1808,7 @@ en1806	le poisson rouge		borrador	ia
 en1807	le golf		borrador	ia
 en1808	bon		borrador	ia
 en1809	bon après-midi		borrador	ia
-en1810	Bon après-midi.		borrador	ia
+en1810	Bonjour.		borrador	ia
 en1811	Bonsoir.		borrador	ia
 en1812	Beau travail !		borrador	ia
 en1813	Bonne chance !		borrador	ia
@@ -2114,7 +2114,7 @@ en2113	la faim		borrador	ia
 en2114	affamé		borrador	ia
 en2115	la chasse		borrador	ia
 en2116	se dépêcher		borrador	ia
-en2117	faire mal		borrador	ia
+en2117	faire mal, blesser		borrador	ia
 en2118	le mari		borrador	ia
 en2119	je		borrador	ia
 en2120	Je ne t'entends pas.		borrador	ia
@@ -2418,7 +2418,7 @@ en2417	Il est trois heures et quart.		borrador	ia
 en2418	Il est neuf heures moins le quart.		borrador	ia
 en2419	C'est au bout de la rue.		borrador	ia
 en2420	C'est derrière l'église.		borrador	ia
-en2421	Il fait moins que zéro.		borrador	ia
+en2421	Il fait en dessous de zéro.		borrador	ia
 en2422	C'est entre le café et l'école.		borrador	ia
 en2423	Le temps est nuageux.		borrador	ia
 en2424	Il fait froid aujourd'hui.		borrador	ia
@@ -2441,7 +2441,7 @@ en2440	C'est en face du parc.		borrador	ia
 en2441	Il a plu toute la journée.		borrador	ia
 en2442	Il pleut.		borrador	ia
 en2443	Il neige.		borrador	ia
-en2444	Il fait beau.		borrador	ia
+en2444	Il y a du soleil.		borrador	ia
 en2445	Il est deux heures dix.		borrador	ia
 en2446	C'est le trois mai.		borrador	ia
 en2447	C'est trop cher.		borrador	ia
@@ -2708,7 +2708,7 @@ en2707	perdre du poids		borrador	ia
 en2708	perdu		borrador	ia
 en2709	le tas		borrador	ia
 en2710	la lotion		borrador	ia
-en2711	beaucoup / beaucoup / des tas		borrador	ia
+en2711	beaucoup / des tas		borrador	ia
 en2712	beaucoup de		borrador	ia
 en2713	la loterie		borrador	ia
 en2714	fort		borrador	ia
@@ -3115,8 +3115,8 @@ en3116	l'autruche		borrador	ia
 en3117	autre		borrador	ia
 en3118	sinon		borrador	ia
 en3119	devoir		borrador	ia
-en3120	notre		borrador	ia
-en3121	le nôtre		borrador	ia
+en3120	notre, nos		borrador	ia
+en3121	le nôtre, la nôtre		borrador	ia
 en3122	nous-mêmes		borrador	ia
 en3123	dehors		borrador	ia
 en3124	hors de / être à court de		borrador	ia
@@ -3155,7 +3155,7 @@ en3156	douloureux		borrador	ia
 en3157	la peinture / peindre		borrador	ia
 en3158	le pinceau		borrador	ia
 en3159	le peintre		borrador	ia
-en3160	la peinture		borrador	ia
+en3160	la peinture, le tableau		borrador	ia
 en3161	la paire		borrador	ia
 en3162	la paire de chaussures		borrador	ia
 en3163	le pyjama		borrador	ia
@@ -3276,7 +3276,7 @@ en3277	l'expression		borrador	ia
 en3278	la physique		borrador	ia
 en3279	le piano		borrador	ia
 en3280	choisir		borrador	ia
-en3281	décrocher		borrador	ia
+en3281	ramasser, décrocher		borrador	ia
 en3282	difficile		borrador	ia
 en3283	le pique-nique		borrador	ia
 en3284	l'image, le tableau / imaginer		borrador	ia
@@ -3718,7 +3718,7 @@ en3719	sablonneux		borrador	ia
 en3720	la sardine		borrador	ia
 en3721	satisfaisant		borrador	ia
 en3722	satisfait		borrador	ia
-en3723	samedi		borrador	ia
+en3723	le samedi		borrador	ia
 en3724	la sauce		borrador	ia
 en3725	la casserole		borrador	ia
 en3726	la soucoupe		borrador	ia
@@ -3778,7 +3778,7 @@ en3779	la sécurité		borrador	ia
 en3780	l'agent de sécurité		borrador	ia
 en3781	voir		borrador	ia
 en3782	à plus		borrador	ia
-en3783	À six heures.		borrador	ia
+en3783	On se voit à six heures.		borrador	ia
 en3784	À tout à l'heure en cours.		borrador	ia
 en3785	À plus tard.		borrador	ia
 en3786	À bientôt.		borrador	ia
@@ -4189,7 +4189,7 @@ en4190	la somme		borrador	ia
 en4191	l'été		borrador	ia
 en4192	le soleil		borrador	ia
 en4193	bronzer		borrador	ia
-en4194	dimanche		borrador	ia
+en4194	le dimanche		borrador	ia
 en4195	les lunettes de soleil		borrador	ia
 en4196	le chapeau de soleil		borrador	ia
 en4197	ensoleillé		borrador	ia
@@ -4413,7 +4413,7 @@ en4414	jeter		borrador	ia
 en4415	le pouce		borrador	ia
 en4416	le tonnerre		borrador	ia
 en4417	l'orage		borrador	ia
-en4418	jeudi		borrador	ia
+en4418	le jeudi		borrador	ia
 en4419	ainsi		borrador	ia
 en4420	la coche / cocher		borrador	ia
 en4421	le billet		borrador	ia
@@ -4529,7 +4529,7 @@ en4530	Essaie encore.		borrador	ia
 en4531	essayer		borrador	ia
 en4532	le tuba		borrador	ia
 en4533	le tube		borrador	ia
-en4534	mardi		borrador	ia
+en4534	le mardi		borrador	ia
 en4535	le thon		borrador	ia
 en4536	l'air		borrador	ia
 en4537	le tunnel		borrador	ia
@@ -4750,7 +4750,7 @@ en4751	la page web		borrador	ia
 en4752	la webcam		borrador	ia
 en4753	le site web		borrador	ia
 en4754	le mariage		borrador	ia
-en4755	mercredi		borrador	ia
+en4755	le mercredi		borrador	ia
 en4756	la semaine		borrador	ia
 en4757	le jour de semaine		borrador	ia
 en4758	le week-end		borrador	ia

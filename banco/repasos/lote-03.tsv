@@ -1,0 +1,112 @@
+id	palabra	idioma	antes	despues	motivo
+en0004	a lot	es	mucho / mucho / un montón	mucho / un montón	repetida
+en0004	a lot	pt	muito / muito / um monte	muito / um monte	repetida
+en0004	a lot	fr	beaucoup / beaucoup / plein	beaucoup / plein	repetida
+en0004	a lot	it	molto / molto / un sacco	molto / un sacco	repetida
+en0004	a lot	de	viel / viel / eine Menge	viel / eine Menge	repetida
+en0304	basketball	es	el básquetbol	el baloncesto, el básquetbol	corrección
+en0308	bat	es	el murciélago	el murciélago, el bate	corrección
+en0308	bat	pt	o morcego	o morcego, o taco	corrección
+en0308	bat	fr	la chauve-souris	la chauve-souris, la batte	corrección
+en0308	bat	it	il pipistrello	il pipistrello, la mazza	corrección
+en0308	bat	de	die Fledermaus	die Fledermaus, der Schläger	corrección
+en0434	bookcase	es	el librero	la estantería, el librero	corrección
+en0456	bounce	de	springen	abprallen, hüpfen	corrección
+en0790	classroom	es	la sala de clases	el aula, la sala de clases	corrección
+en0910	cool	es	genial / ¡genial! / enfriar	genial, fresco / ¡genial! / enfriar	corrección
+en0910	cool	pt	legal / legal! / esfriar	legal, fresco / legal! / esfriar	corrección
+en0910	cool	fr	cool / cool ! / refroidir	cool, frais / cool ! / refroidir	corrección
+en0910	cool	it	figo / figo! / raffreddare	figo, fresco / figo! / raffreddare	corrección
+en0910	cool	de	cool / cool! / abkühlen	cool, kühl / cool! / abkühlen	corrección
+en1695	frog	pt	o sapo	a rã, o sapo	corrección
+en1777	glasses	es	los lentes	los lentes, las gafas	corrección
+en1837	grape	it	l'acino d'uva	l'uva, l'acino d'uva	corrección
+en1882	guitar	pt	o violão	o violão, a guitarra	corrección
+en1912	handbag	es	la cartera	el bolso, la cartera	corrección
+en2079	how many	es	cuántos	cuántos, cuántas	corrección
+en2079	how many	pt	quantos	quantos, quantas	corrección
+en2079	how many	it	quanti	quanti, quante	corrección
+en2455	its	pt	seu	seu, sua	corrección
+en2455	its	it	suo	suo, sua	corrección
+en2455	its	de	sein	sein, ihr	corrección
+en2521	keyboard	de	die Tastatur	die Tastatur, das Keyboard	corrección
+en2534	kite	es	el volantín	la cometa, el volantín	corrección
+en2711	lots	fr	beaucoup / beaucoup / des tas	beaucoup / des tas	repetida
+en2770	mat	es	el tapete	la alfombrilla, el tapete	corrección
+en3120	our	es	nuestro	nuestro, nuestra	corrección
+en3120	our	pt	nosso	nosso, nossa	corrección
+en3120	our	fr	notre	notre, nos	corrección
+en3120	our	it	nostro	nostro, nostra	corrección
+en3120	our	de	unser	unser, unsere	corrección
+en3121	ours	es	nuestro	nuestro, nuestra	corrección
+en3121	ours	pt	nosso	nosso, nossa	corrección
+en3121	ours	fr	le nôtre	le nôtre, la nôtre	corrección
+en3121	ours	it	nostro	nostro, nostra	corrección
+en3160	painting	es	la pintura	la pintura, el cuadro	corrección
+en3160	painting	pt	a pintura	a pintura, o quadro	corrección
+en3160	painting	fr	la peinture	la peinture, le tableau	corrección
+en3160	painting	it	la pittura	il quadro, la pittura	corrección
+en3160	painting	de	die Malerei	das Gemälde, die Malerei	corrección
+en3218	pea	es	la arveja	el guisante, la arveja	corrección
+en3281	pick up	es	contestar (el teléfono)	recoger, contestar (el teléfono)	corrección
+en3281	pick up	pt	atender	pegar, atender	corrección
+en3281	pick up	fr	décrocher	ramasser, décrocher	corrección
+en3281	pick up	it	rispondere	raccogliere, rispondere	corrección
+en3281	pick up	de	abheben	aufheben, abheben	corrección
+en3681	rug	es	el tapete	la alfombra, el tapete	corrección
+en4441	to	pt	para	para, a	corrección
+en4441	to	de	zu	zu, nach	corrección
+en0087	all right	es	bien / bien / ¡está bien!	bien / ¡está bien!	repetida
+en0087	all right	pt	bem / bem / tudo bem!	bem / tudo bem!	repetida
+en0087	all right	fr	bien / bien / d'accord !	bien / d'accord !	repetida
+en1215	Do you have the time?	it	Hai l'ora?	Sai che ore sono?	corrección
+en1215	Do you have the time?	de	Hast du die Uhrzeit?	Weißt du, wie spät es ist?	corrección
+en1270	dress up	it	travestirsi	mascherarsi, travestirsi	corrección
+en1683	Friday	es	viernes	el viernes	corrección
+en1683	Friday	pt	sexta-feira	a sexta-feira	corrección
+en1683	Friday	fr	vendredi	le vendredi	corrección
+en1683	Friday	it	venerdì	il venerdì	corrección
+en1683	Friday	de	Freitag	der Freitag	corrección
+en1810	Good afternoon.	fr	Bon après-midi.	Bonjour.	corrección
+en1833	grandparent	es	el abuelo	el abuelo o la abuela	corrección
+en1833	grandparent	pt	o avô	o avô ou a avó	corrección
+en1833	grandparent	it	il nonno	il nonno o la nonna	corrección
+en1841	grass	es	el pasto	el pasto, la hierba	corrección
+en2117	hurt	es	doler	doler, herir	corrección
+en2117	hurt	pt	doer	doer, machucar	corrección
+en2117	hurt	fr	faire mal	faire mal, blesser	corrección
+en2117	hurt	it	fare male	fare male, ferire	corrección
+en2117	hurt	de	wehtun	wehtun, verletzen	corrección
+en2412	It takes ten minutes.	es	Se demora diez minutos.	Se tarda diez minutos.	corrección
+en2418	It's a quarter to nine.	es	Son las nueve menos cuarto.	Falta un cuarto para las nueve.	corrección
+en2421	It's below zero.	fr	Il fait moins que zéro.	Il fait en dessous de zéro.	corrección
+en2444	It's sunny.	fr	Il fait beau.	Il y a du soleil.	corrección
+en2450	It's twenty to eight.	es	Son veinte para las ocho.	Faltan veinte para las ocho.	corrección
+en3362	pool	es	el pool	el billar, el pool	corrección
+en3659	roof	es	el techo	el techo, el tejado	corrección
+en3723	Saturday	es	sábado	el sábado	corrección
+en3723	Saturday	pt	sábado	o sábado	corrección
+en3723	Saturday	fr	samedi	le samedi	corrección
+en3723	Saturday	it	sabato	il sabato	corrección
+en3723	Saturday	de	Samstag	der Samstag	corrección
+en3783	See you at six.	fr	À six heures.	On se voit à six heures.	corrección
+en4194	Sunday	es	domingo	el domingo	corrección
+en4194	Sunday	pt	domingo	o domingo	corrección
+en4194	Sunday	fr	dimanche	le dimanche	corrección
+en4194	Sunday	it	domenica	la domenica	corrección
+en4194	Sunday	de	Sonntag	der Sonntag	corrección
+en4418	Thursday	es	jueves	el jueves	corrección
+en4418	Thursday	pt	quinta-feira	a quinta-feira	corrección
+en4418	Thursday	fr	jeudi	le jeudi	corrección
+en4418	Thursday	it	giovedì	il giovedì	corrección
+en4418	Thursday	de	Donnerstag	der Donnerstag	corrección
+en4534	Tuesday	es	martes	el martes	corrección
+en4534	Tuesday	pt	terça-feira	a terça-feira	corrección
+en4534	Tuesday	fr	mardi	le mardi	corrección
+en4534	Tuesday	it	martedì	il martedì	corrección
+en4534	Tuesday	de	Dienstag	der Dienstag	corrección
+en4755	Wednesday	es	miércoles	el miércoles	corrección
+en4755	Wednesday	pt	quarta-feira	a quarta-feira	corrección
+en4755	Wednesday	fr	mercredi	le mercredi	corrección
+en4755	Wednesday	it	mercoledì	il mercoledì	corrección
+en4755	Wednesday	de	Mittwoch	der Mittwoch	corrección

@@ -2,7 +2,7 @@ id	texto	ipa	estado	fuente
 en0001	ein, eine		borrador	ia
 en0002	ein paar		borrador	ia
 en0003	ein bisschen		borrador	ia
-en0004	viel / viel / eine Menge		borrador	ia
+en0004	viel / eine Menge		borrador	ia
 en0005	viel, viele		borrador	ia
 en0006	Eine Rückfahrkarte, bitte.		borrador	ia
 en0007	Ein Einzelzimmer für zwei Nächte, bitte.		borrador	ia
@@ -306,7 +306,7 @@ en0304	der Basketball		borrador	ia
 en0305	das Baskisch		borrador	ia
 en0306	der E-Bass		borrador	ia
 en0307	das Fagott		borrador	ia
-en0308	die Fledermaus		borrador	ia
+en0308	die Fledermaus, der Schläger		borrador	ia
 en0309	das Bad / baden		borrador	ia
 en0310	der Badeanzug		borrador	ia
 en0311	die Badematte		borrador	ia
@@ -454,7 +454,7 @@ en0452	der Glascontainer		borrador	ia
 en0453	die Flasche Milch		borrador	ia
 en0454	der Flaschenöffner		borrador	ia
 en0455	unterster / der Boden		borrador	ia
-en0456	springen		borrador	ia
+en0456	abprallen, hüpfen		borrador	ia
 en0457	der Bogen		borrador	ia
 en0458	die Fliege		borrador	ia
 en0459	die Schüssel		borrador	ia
@@ -908,7 +908,7 @@ en0906	gegart		borrador	ia
 en0907	der Herd		borrador	ia
 en0908	das Plätzchen		borrador	ia
 en0909	das Kochen		borrador	ia
-en0910	cool / cool! / abkühlen		borrador	ia
+en0910	cool, kühl / cool! / abkühlen		borrador	ia
 en0911	abwärmen		borrador	ia
 en0912	das Kupfer		borrador	ia
 en0913	die Kopie / kopieren		borrador	ia
@@ -1213,7 +1213,7 @@ en1211	Hast du Geschwister?		borrador	ia
 en1212	Hast du am Dienstag etwas Zeit?		borrador	ia
 en1213	Habt ihr Fragen?		borrador	ia
 en1214	Haben Sie freie Zimmer?		borrador	ia
-en1215	Hast du die Uhrzeit?		borrador	ia
+en1215	Weißt du, wie spät es ist?		borrador	ia
 en1216	Haben Sie das eine Nummer größer?		borrador	ia
 en1217	Haben Sie das eine Nummer kleiner?		borrador	ia
 en1218	Haben Sie das in Blau?		borrador	ia
@@ -1681,7 +1681,7 @@ en1679	die Pommes frites		borrador	ia
 en1680	häufig		borrador	ia
 en1681	frisch		borrador	ia
 en1682	die Frischmilch		borrador	ia
-en1683	Freitag		borrador	ia
+en1683	der Freitag		borrador	ia
 en1684	der Kühlschrank		borrador	ia
 en1685	gebraten		borrador	ia
 en1686	das Spiegelei		borrador	ia
@@ -2114,7 +2114,7 @@ en2113	der Hunger		borrador	ia
 en2114	hungrig		borrador	ia
 en2115	die Jagd		borrador	ia
 en2116	sich beeilen		borrador	ia
-en2117	wehtun		borrador	ia
+en2117	wehtun, verletzen		borrador	ia
 en2118	der Ehemann		borrador	ia
 en2119	ich		borrador	ia
 en2120	Ich kann dich nicht hören.		borrador	ia
@@ -2452,7 +2452,7 @@ en2451	Es ist warm.		borrador	ia
 en2452	Es ist windig.		borrador	ia
 en2453	italienisch / das Italienisch		borrador	ia
 en2454	Italien		borrador	ia
-en2455	sein		borrador	ia
+en2455	sein, ihr		borrador	ia
 en2456	sich selbst		borrador	ia
 en2457	die Jacke		borrador	ia
 en2458	der Jaguar		borrador	ia
@@ -2518,7 +2518,7 @@ en2517	der Ketchup		borrador	ia
 en2518	der Wasserkocher		borrador	ia
 en2519	der Schlüssel		borrador	ia
 en2520	die Schlüsselkarte		borrador	ia
-en2521	die Tastatur		borrador	ia
+en2521	die Tastatur, das Keyboard		borrador	ia
 en2522	der Schlüsselanhänger		borrador	ia
 en2523	treten / der Tritt		borrador	ia
 en2524	das Kind		borrador	ia
@@ -3115,7 +3115,7 @@ en3116	der Strauß		borrador	ia
 en3117	andere		borrador	ia
 en3118	sonst		borrador	ia
 en3119	sollen		borrador	ia
-en3120	unser		borrador	ia
+en3120	unser, unsere		borrador	ia
 en3121	unserer		borrador	ia
 en3122	uns selbst		borrador	ia
 en3123	draußen		borrador	ia
@@ -3155,7 +3155,7 @@ en3156	schmerzhaft		borrador	ia
 en3157	die Farbe / malen		borrador	ia
 en3158	der Pinsel		borrador	ia
 en3159	der Maler		borrador	ia
-en3160	die Malerei		borrador	ia
+en3160	das Gemälde, die Malerei		borrador	ia
 en3161	das Paar		borrador	ia
 en3162	das Paar Schuhe		borrador	ia
 en3163	der Schlafanzug		borrador	ia
@@ -3276,7 +3276,7 @@ en3277	der Ausdruck		borrador	ia
 en3278	die Physik		borrador	ia
 en3279	das Klavier		borrador	ia
 en3280	auswählen		borrador	ia
-en3281	abheben		borrador	ia
+en3281	aufheben, abheben		borrador	ia
 en3282	wählerisch		borrador	ia
 en3283	das Picknick		borrador	ia
 en3284	das Bild / sich vorstellen		borrador	ia
@@ -3718,7 +3718,7 @@ en3719	sandig		borrador	ia
 en3720	die Sardine		borrador	ia
 en3721	zufriedenstellend		borrador	ia
 en3722	zufrieden		borrador	ia
-en3723	Samstag		borrador	ia
+en3723	der Samstag		borrador	ia
 en3724	die Soße		borrador	ia
 en3725	der Kochtopf		borrador	ia
 en3726	die Untertasse		borrador	ia
@@ -4189,7 +4189,7 @@ en4190	die Summe		borrador	ia
 en4191	der Sommer		borrador	ia
 en4192	die Sonne		borrador	ia
 en4193	sich sonnen		borrador	ia
-en4194	Sonntag		borrador	ia
+en4194	der Sonntag		borrador	ia
 en4195	die Sonnenbrille		borrador	ia
 en4196	der Sonnenhut		borrador	ia
 en4197	sonnig		borrador	ia
@@ -4413,7 +4413,7 @@ en4414	wegwerfen		borrador	ia
 en4415	der Daumen		borrador	ia
 en4416	der Donner		borrador	ia
 en4417	das Gewitter		borrador	ia
-en4418	Donnerstag		borrador	ia
+en4418	der Donnerstag		borrador	ia
 en4419	somit		borrador	ia
 en4420	das Häkchen / abhaken		borrador	ia
 en4421	die Fahrkarte, das Ticket		borrador	ia
@@ -4436,7 +4436,7 @@ en4437	müde		borrador	ia
 en4438	ermüdend		borrador	ia
 en4439	das Taschentuch		borrador	ia
 en4440	der Titel		borrador	ia
-en4441	zu		borrador	ia
+en4441	zu, nach		borrador	ia
 en4442	zum Mitnehmen		borrador	ia
 en4443	der Toast		borrador	ia
 en4444	der Toaster		borrador	ia
@@ -4529,7 +4529,7 @@ en4530	Versuch es noch einmal.		borrador	ia
 en4531	anprobieren		borrador	ia
 en4532	die Tuba		borrador	ia
 en4533	die Tube		borrador	ia
-en4534	Dienstag		borrador	ia
+en4534	der Dienstag		borrador	ia
 en4535	der Thunfisch		borrador	ia
 en4536	die Melodie		borrador	ia
 en4537	der Tunnel		borrador	ia
@@ -4750,7 +4750,7 @@ en4751	die Webseite		borrador	ia
 en4752	die Webcam		borrador	ia
 en4753	die Website		borrador	ia
 en4754	die Hochzeit		borrador	ia
-en4755	Mittwoch		borrador	ia
+en4755	der Mittwoch		borrador	ia
 en4756	die Woche		borrador	ia
 en4757	der Wochentag		borrador	ia
 en4758	das Wochenende		borrador	ia

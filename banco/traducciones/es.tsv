@@ -2,7 +2,7 @@ id	texto	ipa	estado	fuente
 en0001	un, una		borrador	ia
 en0002	unos pocos		borrador	ia
 en0003	un poco		borrador	ia
-en0004	mucho / mucho / un montón		borrador	ia
+en0004	mucho / un montón		borrador	ia
 en0005	mucho, mucha		borrador	ia
 en0006	Un boleto de ida y vuelta, por favor.		borrador	ia
 en0007	Una habitación individual por dos noches, por favor.		borrador	ia
@@ -85,7 +85,7 @@ en0083	el extraterrestre		borrador	ia
 en0084	igual		borrador	ia
 en0085	vivo		borrador	ia
 en0086	todo, todos / completamente		borrador	ia
-en0087	bien / bien / ¡está bien!		borrador	ia
+en0087	bien / ¡está bien!		borrador	ia
 en0088	alérgico		borrador	ia
 en0089	la alergia		borrador	ia
 en0090	permitir		borrador	ia
@@ -302,11 +302,11 @@ en0300	básico		borrador	ia
 en0301	la albahaca		borrador	ia
 en0302	el lavabo		borrador	ia
 en0303	la canasta		borrador	ia
-en0304	el básquetbol		borrador	ia
+en0304	el baloncesto, el básquetbol		borrador	ia
 en0305	el vasco		borrador	ia
 en0306	el bajo eléctrico		borrador	ia
 en0307	el fagot		borrador	ia
-en0308	el murciélago		borrador	ia
+en0308	el murciélago, el bate		borrador	ia
 en0309	el baño / bañarse		borrador	ia
 en0310	el traje de baño		borrador	ia
 en0311	la alfombra de baño		borrador	ia
@@ -432,7 +432,7 @@ en0430	el perno		borrador	ia
 en0431	la bomba / bombardear		borrador	ia
 en0432	el hueso		borrador	ia
 en0433	el libro / reservar		borrador	ia
-en0434	el librero		borrador	ia
+en0434	la estantería, el librero		borrador	ia
 en0435	la reserva		borrador	ia
 en0436	la boletería		borrador	ia
 en0437	el estante para libros		borrador	ia
@@ -788,7 +788,7 @@ en0786	Terminó la clase.		borrador	ia
 en0787	clásico		borrador	ia
 en0788	la música clásica		borrador	ia
 en0789	el compañero de clase		borrador	ia
-en0790	la sala de clases		borrador	ia
+en0790	el aula, la sala de clases		borrador	ia
 en0791	la arcilla		borrador	ia
 en0792	limpio / limpiar		borrador	ia
 en0793	el limpiador		borrador	ia
@@ -908,7 +908,7 @@ en0906	cocinado		borrador	ia
 en0907	la cocina		borrador	ia
 en0908	la galleta		borrador	ia
 en0909	la cocina		borrador	ia
-en0910	genial / ¡genial! / enfriar		borrador	ia
+en0910	genial, fresco / ¡genial! / enfriar		borrador	ia
 en0911	enfriarse		borrador	ia
 en0912	el cobre		borrador	ia
 en0913	la copia / copiar		borrador	ia
@@ -1681,7 +1681,7 @@ en1679	las papas fritas		borrador	ia
 en1680	frecuente		borrador	ia
 en1681	fresco		borrador	ia
 en1682	la leche fresca		borrador	ia
-en1683	viernes		borrador	ia
+en1683	el viernes		borrador	ia
 en1684	el refrigerador		borrador	ia
 en1685	frito		borrador	ia
 en1686	el huevo frito		borrador	ia
@@ -1775,7 +1775,7 @@ en1773	ceder el paso		borrador	ia
 en1774	contento		borrador	ia
 en1775	echar un vistazo		borrador	ia
 en1776	de vidrio / el vaso		borrador	ia
-en1777	los lentes		borrador	ia
+en1777	los lentes, las gafas		borrador	ia
 en1778	el calentamiento global		borrador	ia
 en1779	el globo terráqueo		borrador	ia
 en1780	el guante		borrador	ia
@@ -1831,7 +1831,7 @@ en1829	el abuelo		borrador	ia
 en1830	la abuelita		borrador	ia
 en1831	la abuela		borrador	ia
 en1832	el abuelito		borrador	ia
-en1833	el abuelo		borrador	ia
+en1833	el abuelo o la abuela		borrador	ia
 en1834	los abuelos		borrador	ia
 en1835	el nieto		borrador	ia
 en1836	la abuelita		borrador	ia
@@ -1839,7 +1839,7 @@ en1837	la uva		borrador	ia
 en1838	el pomelo		borrador	ia
 en1839	las uvas		borrador	ia
 en1840	los gráficos		borrador	ia
-en1841	el pasto		borrador	ia
+en1841	el pasto, la hierba		borrador	ia
 en1842	el saltamontes		borrador	ia
 en1843	agradecido		borrador	ia
 en1844	el rallador		borrador	ia
@@ -1910,7 +1910,7 @@ en1908	entregar		borrador	ia
 en1909	el equipaje de mano		borrador	ia
 en1910	repartir		borrador	ia
 en1911	portátil		borrador	ia
-en1912	la cartera		borrador	ia
+en1912	el bolso, la cartera		borrador	ia
 en1913	el balonmano		borrador	ia
 en1914	el pañuelo		borrador	ia
 en1915	manejar		borrador	ia
@@ -2076,7 +2076,7 @@ en2075	¿Cuánto se demora?		borrador	ia
 en2076	¿Desde cuándo tiene estos síntomas?		borrador	ia
 en2077	¿Cuánto se demora en llegar?		borrador	ia
 en2078	¿Cuánto tiempo va a tardar?		borrador	ia
-en2079	cuántos		borrador	ia
+en2079	cuántos, cuántas		borrador	ia
 en2080	¿Cuántos dormitorios tiene?		borrador	ia
 en2081	cuánto		borrador	ia
 en2082	¿Cuánto cuestan estos?		borrador	ia
@@ -2114,7 +2114,7 @@ en2113	el hambre		borrador	ia
 en2114	hambriento		borrador	ia
 en2115	la caza		borrador	ia
 en2116	apurarse		borrador	ia
-en2117	doler		borrador	ia
+en2117	doler, herir		borrador	ia
 en2118	el esposo		borrador	ia
 en2119	yo		borrador	ia
 en2120	No te escucho.		borrador	ia
@@ -2409,13 +2409,13 @@ en2408	No me queda bien.		borrador	ia
 en2409	Me queda bien.		borrador	ia
 en2410	Me duele aquí.		borrador	ia
 en2411	Empezó ayer.		borrador	ia
-en2412	Se demora diez minutos.		borrador	ia
+en2412	Se tarda diez minutos.		borrador	ia
 en2413	Fue un gusto conocerte.		borrador	ia
 en2414	es, está		borrador	ia
 en2415	Es un día precioso.		borrador	ia
 en2416	Es un placer conocerte.		borrador	ia
 en2417	Son las tres y cuarto.		borrador	ia
-en2418	Son las nueve menos cuarto.		borrador	ia
+en2418	Falta un cuarto para las nueve.		borrador	ia
 en2419	Está al final de la calle.		borrador	ia
 en2420	Está detrás de la iglesia.		borrador	ia
 en2421	Está bajo cero.		borrador	ia
@@ -2447,7 +2447,7 @@ en2446	Es el tres de mayo.		borrador	ia
 en2447	Es demasiado caro.		borrador	ia
 en2448	Hay demasiado ruido.		borrador	ia
 en2449	Hace veinte grados.		borrador	ia
-en2450	Son veinte para las ocho.		borrador	ia
+en2450	Faltan veinte para las ocho.		borrador	ia
 en2451	Hace calor.		borrador	ia
 en2452	Hace viento.		borrador	ia
 en2453	italiano / el italiano		borrador	ia
@@ -2531,7 +2531,7 @@ en2530	el quiosco		borrador	ia
 en2531	el beso / besar		borrador	ia
 en2532	el equipo		borrador	ia
 en2533	la cocina		borrador	ia
-en2534	el volantín		borrador	ia
+en2534	la cometa, el volantín		borrador	ia
 en2535	el gatito		borrador	ia
 en2536	el kiwi		borrador	ia
 en2537	la rodilla		borrador	ia
@@ -2767,7 +2767,7 @@ en2766	el matrimonio		borrador	ia
 en2767	casado		borrador	ia
 en2768	casarse con		borrador	ia
 en2769	maravilloso		borrador	ia
-en2770	el tapete		borrador	ia
+en2770	la alfombrilla, el tapete		borrador	ia
 en2771	el partido / combinar		borrador	ia
 en2772	a juego		borrador	ia
 en2773	el amigo		borrador	ia
@@ -3115,8 +3115,8 @@ en3116	el avestruz		borrador	ia
 en3117	otro		borrador	ia
 en3118	de lo contrario		borrador	ia
 en3119	deber		borrador	ia
-en3120	nuestro		borrador	ia
-en3121	nuestro		borrador	ia
+en3120	nuestro, nuestra		borrador	ia
+en3121	nuestro, nuestra		borrador	ia
 en3122	nosotros mismos		borrador	ia
 en3123	fuera		borrador	ia
 en3124	fuera de / quedarse sin		borrador	ia
@@ -3155,7 +3155,7 @@ en3156	doloroso		borrador	ia
 en3157	la pintura / pintar		borrador	ia
 en3158	la brocha		borrador	ia
 en3159	el pintor		borrador	ia
-en3160	la pintura		borrador	ia
+en3160	la pintura, el cuadro		borrador	ia
 en3161	el par		borrador	ia
 en3162	el par de zapatos		borrador	ia
 en3163	el pijama		borrador	ia
@@ -3213,7 +3213,7 @@ en3214	la pata		borrador	ia
 en3215	pagar / el sueldo		borrador	ia
 en3216	el pago		borrador	ia
 en3217	el PC		borrador	ia
-en3218	la arveja		borrador	ia
+en3218	el guisante, la arveja		borrador	ia
 en3219	la paz		borrador	ia
 en3220	tranquilo		borrador	ia
 en3221	el durazno		borrador	ia
@@ -3276,7 +3276,7 @@ en3277	la frase		borrador	ia
 en3278	la física		borrador	ia
 en3279	el piano		borrador	ia
 en3280	elegir		borrador	ia
-en3281	contestar (el teléfono)		borrador	ia
+en3281	recoger, contestar (el teléfono)		borrador	ia
 en3282	quisquilloso		borrador	ia
 en3283	el pícnic		borrador	ia
 en3284	la imagen, el cuadro / imaginar		borrador	ia
@@ -3357,7 +3357,7 @@ en3358	el poliéster		borrador	ia
 en3359	la granada		borrador	ia
 en3360	el estanque		borrador	ia
 en3361	la cola de caballo		borrador	ia
-en3362	el pool		borrador	ia
+en3362	el billar, el pool		borrador	ia
 en3363	pobre		borrador	ia
 en3364	el pop		borrador	ia
 en3365	la música pop		borrador	ia
@@ -3654,7 +3654,7 @@ en3655	el romance		borrador	ia
 en3656	Rumania		borrador	ia
 en3657	rumano / el rumano		borrador	ia
 en3658	romántico		borrador	ia
-en3659	el techo		borrador	ia
+en3659	el techo, el tejado		borrador	ia
 en3660	la habitación		borrador	ia
 en3661	el compañero de cuarto		borrador	ia
 en3662	el gallo		borrador	ia
@@ -3676,7 +3676,7 @@ en3677	gomoso		borrador	ia
 en3678	la basura		borrador	ia
 en3679	la mochila		borrador	ia
 en3680	grosero		borrador	ia
-en3681	el tapete		borrador	ia
+en3681	la alfombra, el tapete		borrador	ia
 en3682	el rugby		borrador	ia
 en3683	la ruina		borrador	ia
 en3684	la regla / gobernar		borrador	ia
@@ -3718,7 +3718,7 @@ en3719	arenoso		borrador	ia
 en3720	la sardina		borrador	ia
 en3721	satisfactorio		borrador	ia
 en3722	satisfecho		borrador	ia
-en3723	sábado		borrador	ia
+en3723	el sábado		borrador	ia
 en3724	la salsa		borrador	ia
 en3725	el cazo		borrador	ia
 en3726	el platillo		borrador	ia
@@ -4189,7 +4189,7 @@ en4190	la suma		borrador	ia
 en4191	el verano		borrador	ia
 en4192	el sol		borrador	ia
 en4193	tomar sol		borrador	ia
-en4194	domingo		borrador	ia
+en4194	el domingo		borrador	ia
 en4195	los lentes de sol		borrador	ia
 en4196	el sombrero para el sol		borrador	ia
 en4197	soleado		borrador	ia
@@ -4413,7 +4413,7 @@ en4414	tirar a la basura		borrador	ia
 en4415	el pulgar		borrador	ia
 en4416	el trueno		borrador	ia
 en4417	la tormenta eléctrica		borrador	ia
-en4418	jueves		borrador	ia
+en4418	el jueves		borrador	ia
 en4419	así		borrador	ia
 en4420	el visto / marcar		borrador	ia
 en4421	el boleto		borrador	ia
@@ -4529,7 +4529,7 @@ en4530	Inténtalo otra vez.		borrador	ia
 en4531	probarse		borrador	ia
 en4532	la tuba		borrador	ia
 en4533	el tubo		borrador	ia
-en4534	martes		borrador	ia
+en4534	el martes		borrador	ia
 en4535	el atún		borrador	ia
 en4536	la melodía		borrador	ia
 en4537	el túnel		borrador	ia
@@ -4750,7 +4750,7 @@ en4751	la página web		borrador	ia
 en4752	la cámara web		borrador	ia
 en4753	el sitio web		borrador	ia
 en4754	la boda		borrador	ia
-en4755	miércoles		borrador	ia
+en4755	el miércoles		borrador	ia
 en4756	la semana		borrador	ia
 en4757	el día de semana		borrador	ia
 en4758	el fin de semana		borrador	ia
