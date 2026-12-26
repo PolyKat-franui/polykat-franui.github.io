@@ -138,7 +138,7 @@ en0136	ansioso		borrador	ia
 en0137	algum, qualquer		borrador	ia
 en0138	alguém		borrador	ia
 en0139	não mais		borrador	ia
-en0140	alguém		borrador	ia
+en0140	alguém, qualquer um		borrador	ia
 en0141	alguma coisa		borrador	ia
 en0142	Mais alguma coisa?		borrador	ia
 en0143	de qualquer forma		borrador	ia
@@ -385,7 +385,7 @@ en0383	a certidão de nascimento		borrador	ia
 en0384	o aniversário		borrador	ia
 en0385	o bolo de aniversário		borrador	ia
 en0386	o biscoito		borrador	ia
-en0387	o pouco		borrador	ia
+en0387	o pedaço, o pouquinho		borrador	ia
 en0388	morder		borrador	ia
 en0389	amargo		borrador	ia
 en0390	preto / o preto		borrador	ia
@@ -737,7 +737,7 @@ en0735	o queijo		borrador	ia
 en0736	o sanduíche de queijo		borrador	ia
 en0737	o guepardo		borrador	ia
 en0738	o chef		borrador	ia
-en0739	o farmacêutico		borrador	ia
+en0739	o farmacêutico, a farmácia		borrador	ia
 en0740	a química		borrador	ia
 en0741	o cheque		borrador	ia
 en0742	a cereja		borrador	ia
@@ -872,7 +872,7 @@ en0870	a redação		borrador	ia
 en0871	o adubo orgânico		borrador	ia
 en0872	o composto		borrador	ia
 en0873	o computador		borrador	ia
-en0874	o show		borrador	ia
+en0874	o show, o concerto		borrador	ia
 en0875	a conclusão		borrador	ia
 en0876	o concreto		borrador	ia
 en0877	o leite condensado		borrador	ia
@@ -1136,7 +1136,7 @@ en1134	discar		borrador	ia
 en1135	discar		borrador	ia
 en1136	o dialeto		borrador	ia
 en1137	o losango		borrador	ia
-en1138	a agenda		borrador	ia
+en1138	o diário, a agenda		borrador	ia
 en1139	o dicionário		borrador	ia
 en1140	não (passado)		borrador	ia
 en1141	morrer		borrador	ia
@@ -1224,8 +1224,8 @@ en1222	Você fala inglês?		borrador	ia
 en1223	O senhor fala espanhol?		borrador	ia
 en1224	Vocês aceitam dinheiro?		borrador	ia
 en1225	Você quer vir à minha festa?		borrador	ia
-en1226	Você quer comer alguma coisa?		borrador	ia
-en1227	Você quer tomar um café?		borrador	ia
+en1226	Você quer ir comer alguma coisa?		borrador	ia
+en1227	Você quer ir tomar um café?		borrador	ia
 en1228	o médico		borrador	ia
 en1229	o documento		borrador	ia
 en1230	o documentário		borrador	ia
@@ -1445,7 +1445,7 @@ en1443	exceto / a não ser que		borrador	ia
 en1444	o excesso de bagagem		borrador	ia
 en1445	a troca / trocar		borrador	ia
 en1446	a taxa de câmbio		borrador	ia
-en1447	animado		borrador	ia
+en1447	animado, empolgado		borrador	ia
 en1448	a empolgação		borrador	ia
 en1449	emocionante		borrador	ia
 en1450	a desculpa / desculpar		borrador	ia
@@ -1554,7 +1554,7 @@ en1552	cinquenta		borrador	ia
 en1553	o figo		borrador	ia
 en1554	a briga / brigar		borrador	ia
 en1555	o número		borrador	ia
-en1556	o arquivo		borrador	ia
+en1556	o arquivo, a pasta		borrador	ia
 en1557	filipino / o filipino		borrador	ia
 en1558	encher		borrador	ia
 en1559	preencher		borrador	ia
@@ -2066,7 +2066,7 @@ en2065	como		borrador	ia
 en2066	Como vai?		borrador	ia
 en2067	Como você está?		borrador	ia
 en2068	Como chego à estação?		borrador	ia
-en2069	Como vocês se conheceram?		borrador	ia
+en2069	De onde vocês se conhecem?		borrador	ia
 en2070	Como se escreve?		borrador	ia
 en2071	Como se escreve o seu nome?		borrador	ia
 en2072	Fica muito longe?		borrador	ia
@@ -2123,7 +2123,7 @@ en2122	Eu venho do Chile.		borrador	ia
 en2123	Não estou me sentindo bem.		borrador	ia
 en2124	Não gostei da cor.		borrador	ia
 en2125	Não entendo a pergunta.		borrador	ia
-en2126	não entendo		borrador	ia
+en2126	Não entendo.		borrador	ia
 en2127	Fui reprovado na prova.		borrador	ia
 en2128	Hoje estou me sentindo melhor.		borrador	ia
 en2129	Estou tonto.		borrador	ia
@@ -2228,7 +2228,7 @@ en2227	Vou pegar um táxi.		borrador	ia
 en2228	Vou levar.		borrador	ia
 en2229	Te mando uma mensagem.		borrador	ia
 en2230	Sou estudante.		borrador	ia
-en2231	Sou alérgico a nozes.		borrador	ia
+en2231	Sou alérgico a castanhas e nozes.		borrador	ia
 en2232	Sou filho único.		borrador	ia
 en2233	Sou a Ana.		borrador	ia
 en2234	Estou ocupado neste fim de semana.		borrador	ia
@@ -4782,7 +4782,7 @@ en4783	Quais são seus hobbies?		borrador	ia
 en4784	Quais são seus planos para o fim de semana?		borrador	ia
 en4785	Que dia é hoje?		borrador	ia
 en4786	Com o que você trabalha?		borrador	ia
-en4787	O que você faz?		borrador	ia
+en4787	O que você faz da vida?		borrador	ia
 en4788	O que você gosta de fazer?		borrador	ia
 en4789	O que você recomenda?		borrador	ia
 en4790	Quais documentos eu preciso?		borrador	ia
@@ -4801,7 +4801,7 @@ en4802	A que horas sai o voo?		borrador	ia
 en4803	A que horas sai o trem?		borrador	ia
 en4804	Qual é o horário do check-out?		borrador	ia
 en4805	Que horário fica bom para você?		borrador	ia
-en4806	que horas são?		borrador	ia
+en4806	Que horas são?		borrador	ia
 en4807	A que horas passa o último ônibus?		borrador	ia
 en4808	A que horas é a aula?		borrador	ia
 en4809	A que horas é a reunião?		borrador	ia

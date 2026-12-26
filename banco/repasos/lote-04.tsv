@@ -1,0 +1,96 @@
+id	palabra	idioma	antes	despues	motivo
+en4787	What do you do?	es	¿Qué haces?	¿En qué trabajas?	corrección
+en4787	What do you do?	pt	O que você faz?	O que você faz da vida?	corrección
+en4787	What do you do?	fr	Qu'est-ce que tu fais ?	Tu fais quoi dans la vie ?	corrección
+en4787	What do you do?	it	Cosa fai?	Di cosa ti occupi?	corrección
+en4787	What do you do?	de	Was machst du?	Was arbeitest du?	corrección
+en4794	What should I call you?	es	¿Cómo te llamo?	¿Cómo quieres que te llame?	corrección
+en4806	What time is it?	es	¿qué hora es?	¿Qué hora es?	corrección
+en4806	What time is it?	pt	que horas são?	Que horas são?	corrección
+en4806	What time is it?	fr	quelle heure est-il ?	Quelle heure est-il ?	corrección
+en4806	What time is it?	it	che ore sono?	Che ore sono?	corrección
+en4806	What time is it?	de	wie spät ist es?	Wie spät ist es?	corrección
+en0010	a.m	de	vormittags	morgens, vormittags	corrección
+en0140	anyone	es	alguien	alguien, cualquiera	corrección
+en0140	anyone	pt	alguém	alguém, qualquer um	corrección
+en0140	anyone	fr	quelqu'un	quelqu'un, n'importe qui	corrección
+en0140	anyone	it	qualcuno	qualcuno, chiunque	corrección
+en0144	anywhere	de	irgendwo	irgendwo, überall	corrección
+en0377	bin	es	el basurero	el cubo de basura, el basurero	corrección
+en0387	bit	es	el poco	el pedacito, el poquito	corrección
+en0387	bit	pt	o pouco	o pedaço, o pouquinho	corrección
+en0387	bit	de	das bisschen	das Stückchen, das bisschen	corrección
+en0443	bored	fr	ennuyé	qui s'ennuie, ennuyé	corrección
+en0547	by myself	es	solo	yo solo, por mi cuenta	corrección
+en0553	by yourself	es	solo	tú solo, por tu cuenta	corrección
+en0593	Can I have a locker?	de	Kann ich ein Schließfach bekommen?	Kann ich einen Spind bekommen?	corrección
+en0661	castle	de	die Burg	die Burg, das Schloss	corrección
+en0717	chat	fr	discuter / le chat	tchatter, discuter / le tchat	corrección
+en0739	chemist	es	el farmacéutico	el farmacéutico, la farmacia	corrección
+en0739	chemist	pt	o farmacêutico	o farmacêutico, a farmácia	corrección
+en0739	chemist	fr	le pharmacien	le pharmacien, la pharmacie	corrección
+en0739	chemist	it	il farmacista	il farmacista, la farmacia	corrección
+en0739	chemist	de	der Apotheker	der Apotheker, die Apotheke	corrección
+en0863	competition	es	la competencia	la competición, la competencia	corrección
+en0863	competition	fr	le concours	le concours, la compétition	corrección
+en0874	concert	pt	o show	o show, o concerto	corrección
+en0907	cooker	es	la cocina	la cocina (el aparato)	corrección
+en0908	cookie	de	das Plätzchen	der Keks, das Plätzchen	corrección
+en0962	Could you tell me when to get off?	es	¿Me podría avisar dónde bajarme?	¿Me podría avisar cuándo bajarme?	corrección
+en1138	diary	es	la agenda	el diario, la agenda	corrección
+en1138	diary	pt	a agenda	o diário, a agenda	corrección
+en1138	diary	fr	l'agenda	le journal intime, l'agenda	corrección
+en1138	diary	it	l'agenda	il diario, l'agenda	corrección
+en1138	diary	de	der Terminkalender	das Tagebuch, der Terminkalender	corrección
+en1200	Do I need an appointment?	es	¿Necesito pedir hora?	¿Necesito pedir una cita?	corrección
+en1226	Do you want to get something to eat?	pt	Você quer comer alguma coisa?	Você quer ir comer alguma coisa?	corrección
+en1227	Do you want to go for a coffee?	pt	Você quer tomar um café?	Você quer ir tomar um café?	corrección
+en1447	excited	pt	animado	animado, empolgado	corrección
+en1447	excited	it	emozionato	emozionato, entusiasta	corrección
+en1509	far	it	lontano / lontano	lontano	repetida
+en1509	far	de	weit / weit	weit	repetida
+en1556	file	es	el archivo	el archivo, la carpeta	corrección
+en1556	file	pt	o arquivo	o arquivo, a pasta	corrección
+en1556	file	fr	le dossier	le fichier, le dossier	corrección
+en1556	file	it	il file	il file, la cartella	corrección
+en1556	file	de	die Akte	die Datei, die Akte	corrección
+en1578	fire engine	es	el carro de bomberos	el camión de bomberos, el carro de bomberos	corrección
+en1688	friendly	es	amable	simpático, amable	corrección
+en1688	friendly	fr	aimable	sympathique, amical	corrección
+en1688	friendly	it	cordiale	amichevole, cordiale	corrección
+en1791	Go past the traffic lights.	de	Fahren Sie an der Ampel vorbei.	Gehen Sie an der Ampel vorbei.	corrección
+en1988	Here is my ID.	es	Aquí está mi carnet.	Aquí está mi documento de identidad.	corrección
+en2069	How do you know each other?	es	¿Cómo se conocieron?	¿De dónde se conocen?	corrección
+en2069	How do you know each other?	pt	Como vocês se conheceram?	De onde vocês se conhecem?	corrección
+en2069	How do you know each other?	fr	Comment vous êtes-vous connus ?	Vous vous connaissez d'où ?	corrección
+en2069	How do you know each other?	it	Come vi siete conosciuti?	Come vi conoscete?	corrección
+en2074	How long does it take on foot?	es	¿Cuánto se demora a pie?	¿Cuánto se tarda a pie?	corrección
+en2075	How long does it take?	es	¿Cuánto se demora?	¿Cuánto se tarda?	corrección
+en2077	How long will it take to arrive?	es	¿Cuánto se demora en llegar?	¿Cuánto tarda en llegar?	corrección
+en2116	hurry	es	apurarse	darse prisa, apurarse	corrección
+en2126	I don't understand.	es	no entiendo	No entiendo.	corrección
+en2126	I don't understand.	pt	não entendo	Não entendo.	corrección
+en2126	I don't understand.	fr	je ne comprends pas	Je ne comprends pas.	corrección
+en2126	I don't understand.	it	non capisco	Non capisco.	corrección
+en2126	I don't understand.	de	ich verstehe nicht	Ich verstehe nicht.	corrección
+en2136	I got a good grade.	es	Me saqué una buena nota.	Saqué una buena nota.	corrección
+en2146	I have an appointment at ten.	es	Tengo hora a las diez.	Tengo una cita a las diez.	corrección
+en2206	I'd like to make an appointment for a haircut.	es	Quisiera pedir una hora para un corte de pelo.	Quisiera pedir una cita para un corte de pelo.	corrección
+en2209	I'd like to rent a bike.	es	Quisiera arrendar una bicicleta.	Quisiera alquilar una bicicleta.	corrección
+en2210	I'd like to rent a car.	es	Quisiera arrendar un auto.	Quisiera alquilar un auto.	corrección
+en2223	I'll put you through.	es	Le comunico.	Le paso la llamada.	corrección
+en2231	I'm allergic to nuts.	pt	Sou alérgico a nozes.	Sou alérgico a castanhas e nozes.	corrección
+en2231	I'm allergic to nuts.	fr	Je suis allergique aux noix.	Je suis allergique aux fruits à coque.	corrección
+en2408	It doesn't fit.	fr	Ça ne me va pas.	Ce n'est pas ma taille.	corrección
+en2408	It doesn't fit.	it	Non mi sta bene.	Non è la mia taglia.	corrección
+en2409	It fits well.	fr	Ça me va bien.	C'est la bonne taille.	corrección
+en2409	It fits well.	it	Mi sta bene.	È la taglia giusta.	corrección
+en2568	later	de	später / später	später	repetida
+en2584	lazy	es	flojo	perezoso, flojo	corrección
+en2717	lovely	es	encantador	encantador, precioso	corrección
+en2717	lovely	fr	charmant	charmant, adorable	corrección
+en2717	lovely	it	delizioso	bello, delizioso	corrección
+en2717	lovely	de	reizend	schön, reizend	corrección
+en2720	lucky	de	glücklich	glücklich (Glück haben)	corrección
+en2751	manager	fr	le directeur	le responsable, le directeur	corrección
+en2751	manager	it	il direttore	il responsabile, il direttore	corrección

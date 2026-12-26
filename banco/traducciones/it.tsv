@@ -138,7 +138,7 @@ en0136	ansioso		borrador	ia
 en0137	qualche / qualcuno		borrador	ia
 en0138	qualcuno		borrador	ia
 en0139	più		borrador	ia
-en0140	qualcuno		borrador	ia
+en0140	qualcuno, chiunque		borrador	ia
 en0141	qualcosa		borrador	ia
 en0142	Altro?		borrador	ia
 en0143	comunque		borrador	ia
@@ -737,7 +737,7 @@ en0735	il formaggio		borrador	ia
 en0736	il panino al formaggio		borrador	ia
 en0737	il ghepardo		borrador	ia
 en0738	lo chef		borrador	ia
-en0739	il farmacista		borrador	ia
+en0739	il farmacista, la farmacia		borrador	ia
 en0740	la chimica		borrador	ia
 en0741	l'assegno		borrador	ia
 en0742	la ciliegia		borrador	ia
@@ -1136,7 +1136,7 @@ en1134	comporre		borrador	ia
 en1135	comporre un numero		borrador	ia
 en1136	il dialetto		borrador	ia
 en1137	il rombo		borrador	ia
-en1138	l'agenda		borrador	ia
+en1138	il diario, l'agenda		borrador	ia
 en1139	il dizionario		borrador	ia
 en1140	non (passato)		borrador	ia
 en1141	morire		borrador	ia
@@ -1445,7 +1445,7 @@ en1443	tranne / tranne che		borrador	ia
 en1444	il bagaglio in eccesso		borrador	ia
 en1445	lo scambio / cambiare		borrador	ia
 en1446	il tasso di cambio		borrador	ia
-en1447	emozionato		borrador	ia
+en1447	emozionato, entusiasta		borrador	ia
 en1448	l'entusiasmo		borrador	ia
 en1449	emozionante		borrador	ia
 en1450	la scusa / scusare		borrador	ia
@@ -1507,7 +1507,7 @@ en1505	famoso		borrador	ia
 en1506	il ventilatore / il tifoso		borrador	ia
 en1507	avere voglia di		borrador	ia
 en1508	fantastico / fantastico!		borrador	ia
-en1509	lontano / lontano		borrador	ia
+en1509	lontano		borrador	ia
 en1510	la tariffa		borrador	ia
 en1511	la fattoria		borrador	ia
 en1512	il contadino		borrador	ia
@@ -1554,7 +1554,7 @@ en1552	cinquanta		borrador	ia
 en1553	il fico		borrador	ia
 en1554	la lotta / combattere		borrador	ia
 en1555	la cifra		borrador	ia
-en1556	il file		borrador	ia
+en1556	il file, la cartella		borrador	ia
 en1557	filippino / il filippino		borrador	ia
 en1558	riempire		borrador	ia
 en1559	compilare		borrador	ia
@@ -1686,7 +1686,7 @@ en1684	il frigorifero		borrador	ia
 en1685	fritto		borrador	ia
 en1686	l'uovo fritto		borrador	ia
 en1687	l'amico		borrador	ia
-en1688	cordiale		borrador	ia
+en1688	amichevole, cordiale		borrador	ia
 en1689	l'amicizia		borrador	ia
 en1690	le patatine		borrador	ia
 en1691	spaventare		borrador	ia
@@ -2066,7 +2066,7 @@ en2065	come		borrador	ia
 en2066	Come va?		borrador	ia
 en2067	Come stai?		borrador	ia
 en2068	Come arrivo alla stazione?		borrador	ia
-en2069	Come vi siete conosciuti?		borrador	ia
+en2069	Come vi conoscete?		borrador	ia
 en2070	Come si scrive?		borrador	ia
 en2071	Come si scrive il tuo nome?		borrador	ia
 en2072	Quanto dista?		borrador	ia
@@ -2123,7 +2123,7 @@ en2122	Vengo dal Cile.		borrador	ia
 en2123	Non mi sento bene.		borrador	ia
 en2124	Non mi piace il colore.		borrador	ia
 en2125	Non capisco la domanda.		borrador	ia
-en2126	non capisco		borrador	ia
+en2126	Non capisco.		borrador	ia
 en2127	Non ho passato l'esame.		borrador	ia
 en2128	Oggi mi sento meglio.		borrador	ia
 en2129	Mi gira la testa.		borrador	ia
@@ -2405,8 +2405,8 @@ en2404	non è		borrador	ia
 en2405	Israele		borrador	ia
 en2406	israeliano / l'israeliano		borrador	ia
 en2407	lo, la, esso		borrador	ia
-en2408	Non mi sta bene.		borrador	ia
-en2409	Mi sta bene.		borrador	ia
+en2408	Non è la mia taglia.		borrador	ia
+en2409	È la taglia giusta.		borrador	ia
 en2410	Mi fa male qui.		borrador	ia
 en2411	È iniziato ieri.		borrador	ia
 en2412	Ci vogliono dieci minuti.		borrador	ia
@@ -2714,7 +2714,7 @@ en2713	la lotteria		borrador	ia
 en2714	forte		borrador	ia
 en2715	ad alta voce		borrador	ia
 en2716	amare / l'amore		borrador	ia
-en2717	delizioso		borrador	ia
+en2717	bello, delizioso		borrador	ia
 en2718	basso		borrador	ia
 en2719	la fortuna		borrador	ia
 en2720	fortunato		borrador	ia
@@ -2748,7 +2748,7 @@ en2747	maschile		borrador	ia
 en2748	il centro commerciale		borrador	ia
 en2749	l'uomo		borrador	ia
 en2750	riuscire a		borrador	ia
-en2751	il direttore		borrador	ia
+en2751	il responsabile, il direttore		borrador	ia
 en2752	il cinese mandarino / il mandarino		borrador	ia
 en2753	il mango		borrador	ia
 en2754	la manicure		borrador	ia
@@ -4782,7 +4782,7 @@ en4783	Quali sono i tuoi hobby?		borrador	ia
 en4784	Che programmi hai per il fine settimana?		borrador	ia
 en4785	Che giorno è oggi?		borrador	ia
 en4786	Che lavoro fai?		borrador	ia
-en4787	Cosa fai?		borrador	ia
+en4787	Di cosa ti occupi?		borrador	ia
 en4788	Cosa ti piace fare?		borrador	ia
 en4789	Cosa mi consiglia?		borrador	ia
 en4790	Quali documenti mi servono?		borrador	ia
@@ -4801,7 +4801,7 @@ en4802	A che ora parte il volo?		borrador	ia
 en4803	A che ora parte il treno?		borrador	ia
 en4804	A che ora è il check-out?		borrador	ia
 en4805	A che ora ti va bene?		borrador	ia
-en4806	che ore sono?		borrador	ia
+en4806	Che ore sono?		borrador	ia
 en4807	A che ora passa l'ultimo autobus?		borrador	ia
 en4808	A che ora è la lezione?		borrador	ia
 en4809	A che ora è la riunione?		borrador	ia
