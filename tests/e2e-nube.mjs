@@ -99,6 +99,9 @@ await page.reload();
 await page.waitForURL(/#\/conservar/);
 await page.locator('[data-eleccion=cuenta]').click();
 await page.waitForFunction(() => JSON.parse(localStorage.getItem('franui:v1')).tokens === 500);
+// Elegir lleva a #/aprender, que termina de dibujarse después de cargar el banco: si se va al ranking
+// antes, «aprender» puede reemplazar la lista del ranking cuando ya estaba en pantalla.
+await page.locator('#red .neurona').first().waitFor();
 assert.equal(await page.evaluate(() => JSON.parse(localStorage.getItem('franui:v1')).perfil.cuenta.email), 'fran@example.com');
 console.log('✓ Avances distintos → «¿Qué avance conservo?» y se queda con el de la cuenta');
 // Ranking real: mi fila se publica sin el correo, aparecen otras personas ordenadas y se puede ocultar
@@ -112,8 +115,9 @@ await page.evaluate(() => {
 });
 await page.goto(`${U}#/ranking`);
 await page.locator('.ranking li.yo').waitFor();
-const nombres = await page.locator('.ranking li strong').allInnerTexts();
-assert.equal(nombres[0], 'Ana', `la racha vencida de Beto cuenta 0 (${nombres})`);
+// La vista se puede volver a dibujar: se espera a que el primer nombre sea Ana en vez de leer la lista una sola vez
+await page.waitForFunction(() => document.querySelector('.ranking li strong')?.textContent === 'Ana', null, { timeout: 10000 })
+  .catch(async () => assert.fail(`la racha vencida de Beto cuenta 0 (${await page.locator('.ranking li strong').allInnerTexts()})`));
 const miFila = await page.evaluate(() => JSON.parse(localStorage.getItem('__sim_docs'))['ranking/u1']);
 assert.ok(miFila && miFila.nombre && !JSON.stringify(miFila).includes('@'), 'mi fila se publica sin el correo');
 await page.locator('[data-campo=palabras]').click();
