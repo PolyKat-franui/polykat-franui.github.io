@@ -2529,7 +2529,7 @@ en2528	die Art / freundlich		borrador	ia
 en2529	der König		borrador	ia
 en2530	der Kiosk		borrador	ia
 en2531	der Kuss / küssen		borrador	ia
-en2532	die Ausrüstung		borrador	ia
+en2532	die Sportkleidung, die Ausrüstung		borrador	ia
 en2533	die Küche		borrador	ia
 en2534	der Drachen		borrador	ia
 en2535	das Kätzchen		borrador	ia
@@ -2572,7 +2572,7 @@ en2571	Lateinamerika		borrador	ia
 en2572	der Milchkaffee		borrador	ia
 en2573	das Lachen / lachen		borrador	ia
 en2574	der Waschsalon		borrador	ia
-en2575	die Wäscherei		borrador	ia
+en2575	die Wäsche, die Wäscherei		borrador	ia
 en2576	der Wäschekorb		borrador	ia
 en2577	das Gesetz		borrador	ia
 en2578	der Rasenmäher		borrador	ia
@@ -2588,7 +2588,7 @@ en2587	das Blatt		borrador	ia
 en2588	die Liga		borrador	ia
 en2589	mager		borrador	ia
 en2590	lernen		borrador	ia
-en2591	geringster / am wenigsten		borrador	ia
+en2591	geringste / am wenigsten		borrador	ia
 en2592	das Leder		borrador	ia
 en2593	abfahren, verlassen		borrador	ia
 en2594	die Blätter		borrador	ia
@@ -2603,7 +2603,7 @@ en2602	die Leggings		borrador	ia
 en2603	die Freizeit		borrador	ia
 en2604	die Zitrone		borrador	ia
 en2605	die Limonade		borrador	ia
-en2606	leihen		borrador	ia
+en2606	leihen, verleihen		borrador	ia
 en2607	die Länge		borrador	ia
 en2608	die Linsen		borrador	ia
 en2609	der Leopard		borrador	ia
@@ -2628,11 +2628,11 @@ en2627	Lass uns dehnen.		borrador	ia
 en2628	Lass uns zusammen ein Foto machen.		borrador	ia
 en2629	Lass uns zuerst aufwärmen.		borrador	ia
 en2630	der Brief / der Buchstabe		borrador	ia
-en2631	der Kopfsalat		borrador	ia
-en2632	das Niveau		borrador	ia
+en2631	der Salat, der Kopfsalat		borrador	ia
+en2632	das Niveau, die Wasserwaage		borrador	ia
 en2633	der Bibliothekar		borrador	ia
 en2634	die Bibliothek		borrador	ia
-en2635	die Genehmigung		borrador	ia
+en2635	die Lizenz, die Genehmigung		borrador	ia
 en2636	der Deckel		borrador	ia
 en2637	lügen / die Lüge		borrador	ia
 en2638	sich hinlegen		borrador	ia
@@ -2727,7 +2727,7 @@ en2726	der Luxus		borrador	ia
 en2727	die Litschi		borrador	ia
 en2728	der Liedtext		borrador	ia
 en2729	die Maschine		borrador	ia
-en2730	sauer		borrador	ia
+en2730	sauer, verrückt		borrador	ia
 en2731	gnädige Frau		borrador	ia
 en2732	hergestellt aus		borrador	ia
 en2733	gemacht aus		borrador	ia
@@ -2747,7 +2747,7 @@ en2746	malaysisch / der Malaysier		borrador	ia
 en2747	männlich		borrador	ia
 en2748	das Einkaufszentrum		borrador	ia
 en2749	der Mann		borrador	ia
-en2750	schaffen		borrador	ia
+en2750	schaffen, leiten		borrador	ia
 en2751	der Manager		borrador	ia
 en2752	das Mandarin / die Mandarine		borrador	ia
 en2753	die Mango		borrador	ia
@@ -2804,7 +2804,7 @@ en2803	die Melodie		borrador	ia
 en2804	die Melone		borrador	ia
 en2805	das Mitglied		borrador	ia
 en2806	die Mitgliedschaft		borrador	ia
-en2807	das Gedächtnis		borrador	ia
+en2807	das Gedächtnis, die Erinnerung		borrador	ia
 en2808	die Männer		borrador	ia
 en2809	reparieren		borrador	ia
 en2810	erwähnen		borrador	ia
@@ -2932,7 +2932,7 @@ en2931	die Nägel		borrador	ia
 en2932	der Name / nennen		borrador	ia
 en2933	die Serviette		borrador	ia
 en2934	schmal		borrador	ia
-en2935	gemein		borrador	ia
+en2935	unangenehm, gemein		borrador	ia
 en2936	die Nation		borrador	ia
 en2937	national		borrador	ia
 en2938	die Staatsangehörigkeit		borrador	ia
@@ -2954,7 +2954,7 @@ en2953	die Nektarine		borrador	ia
 en2954	brauchen		borrador	ia
 en2955	negativ		borrador	ia
 en2956	der Nachbar		borrador	ia
-en2957	die Nachbarschaft		borrador	ia
+en2957	das Viertel, die Nachbarschaft		borrador	ia
 en2958	Nepal		borrador	ia
 en2959	nepalesisch / der Nepalese		borrador	ia
 en2960	der Neffe		borrador	ia
@@ -3017,8 +3017,8 @@ en3016	das Nasenloch		borrador	ia
 en3017	nicht		borrador	ia
 en3018	Nicht schlecht.		borrador	ia
 en3019	Nicht zu kurz, bitte.		borrador	ia
-en3020	die Notiz / notieren		borrador	ia
-en3021	das Notizbuch		borrador	ia
+en3020	die Notiz, die Note / notieren		borrador	ia
+en3021	das Heft, das Notizbuch		borrador	ia
 en3022	das Briefpapier		borrador	ia
 en3023	die Notizen		borrador	ia
 en3024	nichts		borrador	ia
@@ -3055,7 +3055,7 @@ en3054	natürlich		borrador	ia
 en3055	aus / weg von		borrador	ia
 en3056	anbieten / das Angebot		borrador	ia
 en3057	das Büro		borrador	ia
-en3058	der Beamte		borrador	ia
+en3058	der Offizier, der Beamte		borrador	ia
 en3059	offiziell / der Beamte		borrador	ia
 en3060	offline		borrador	ia
 en3061	oft		borrador	ia
@@ -3095,7 +3095,7 @@ en3096	die Öffnungszeiten		borrador	ia
 en3097	die Oper		borrador	ia
 en3098	operieren		borrador	ia
 en3099	die Operation		borrador	ia
-en3100	der Betreiber		borrador	ia
+en3100	der Telefonist, der Betreiber		borrador	ia
 en3101	die Meinung		borrador	ia
 en3102	die Gelegenheit		borrador	ia
 en3103	gegenüber / entgegengesetzt / das Gegenteil		borrador	ia
@@ -3110,7 +3110,7 @@ en3111	gewöhnlich		borrador	ia
 en3112	das Organ		borrador	ia
 en3113	biologisch		borrador	ia
 en3114	organisieren		borrador	ia
-en3115	originell		borrador	ia
+en3115	original, originell		borrador	ia
 en3116	der Strauß		borrador	ia
 en3117	andere		borrador	ia
 en3118	sonst		borrador	ia
@@ -3121,11 +3121,11 @@ en3122	uns selbst		borrador	ia
 en3123	draußen		borrador	ia
 en3124	aus / keine mehr haben		borrador	ia
 en3125	außer Atem		borrador	ia
-en3126	abgelaufen		borrador	ia
+en3126	veraltet, abgelaufen		borrador	ia
 en3127	aus der Mode		borrador	ia
 en3128	außer Betrieb		borrador	ia
 en3129	arbeitslos		borrador	ia
-en3130	im Freien		borrador	ia
+en3130	Außen-, im Freien		borrador	ia
 en3131	das Outfit		borrador	ia
 en3132	der Umriss		borrador	ia
 en3133	empört		borrador	ia
@@ -3146,7 +3146,7 @@ en3147	der Sauerstoff		borrador	ia
 en3148	die Auster		borrador	ia
 en3149	die Ozonschicht		borrador	ia
 en3150	nachmittags, abends		borrador	ia
-en3151	einpacken		borrador	ia
+en3151	einpacken, packen		borrador	ia
 en3152	das Paket		borrador	ia
 en3153	die Packung		borrador	ia
 en3154	die Seite		borrador	ia
@@ -3164,7 +3164,7 @@ en3165	pakistanisch / der Pakistaner		borrador	ia
 en3166	der Palast		borrador	ia
 en3167	blass		borrador	ia
 en3168	die Handfläche		borrador	ia
-en3169	der Kochtopf		borrador	ia
+en3169	der Kochtopf, die Pfanne		borrador	ia
 en3170	Panama		borrador	ia
 en3171	panamaisch / der Panamaer		borrador	ia
 en3172	der Pfannkuchen		borrador	ia
@@ -3190,7 +3190,7 @@ en3191	die Petersilie		borrador	ia
 en3192	der Teil		borrador	ia
 en3193	in Teilzeit		borrador	ia
 en3194	Teilzeit-		borrador	ia
-en3195	besonders		borrador	ia
+en3195	bestimmt, besonderer		borrador	ia
 en3196	der Scheitel		borrador	ia
 en3197	teilweise		borrador	ia
 en3198	der Partner		borrador	ia
@@ -3275,7 +3275,7 @@ en3276	die Fotografie		borrador	ia
 en3277	der Ausdruck		borrador	ia
 en3278	die Physik		borrador	ia
 en3279	das Klavier		borrador	ia
-en3280	auswählen		borrador	ia
+en3280	auswählen, pflücken		borrador	ia
 en3281	aufheben, abheben		borrador	ia
 en3282	wählerisch		borrador	ia
 en3283	das Picknick		borrador	ia
@@ -3290,7 +3290,7 @@ en3291	der Stapel		borrador	ia
 en3292	die Tablette		borrador	ia
 en3293	das Kopfkissen		borrador	ia
 en3294	der Pilot		borrador	ia
-en3295	die Nadel / anheften		borrador	ia
+en3295	die Nadel, die PIN / anheften		borrador	ia
 en3296	die Prise		borrador	ia
 en3297	die Ananas		borrador	ia
 en3298	rosa / das Rosa		borrador	ia
@@ -3441,7 +3441,7 @@ en3442	aussprechen		borrador	ia
 en3443	die Aussprache		borrador	ia
 en3444	der Nachweis		borrador	ia
 en3445	richtig		borrador	ia
-en3446	das Eigentum		borrador	ia
+en3446	das Eigentum, die Immobilie		borrador	ia
 en3447	schützen		borrador	ia
 en3448	stolz		borrador	ia
 en3449	beweisen		borrador	ia
@@ -3465,7 +3465,7 @@ en3466	rein		borrador	ia
 en3467	lila		borrador	ia
 en3468	der Zweck		borrador	ia
 en3469	die Geldbörse		borrador	ia
-en3470	der Stoß / drücken		borrador	ia
+en3470	der Stoß / drücken, schieben		borrador	ia
 en3471	die Liegestütze		borrador	ia
 en3472	der Kinderwagen		borrador	ia
 en3473	stellen, legen		borrador	ia
@@ -3476,7 +3476,7 @@ en3477	löschen		borrador	ia
 en3478	das Puzzle, das Rätsel		borrador	ia
 en3479	der Schlafanzug		borrador	ia
 en3480	die Pyramide		borrador	ia
-en3481	die Qualifikation		borrador	ia
+en3481	der Abschluss, die Qualifikation		borrador	ia
 en3482	qualifiziert		borrador	ia
 en3483	die Menge		borrador	ia
 en3484	das Viertel		borrador	ia
@@ -3489,7 +3489,7 @@ en3490	schnell		borrador	ia
 en3491	schnell		borrador	ia
 en3492	ruhig, leise		borrador	ia
 en3493	leise		borrador	ia
-en3494	kündigen		borrador	ia
+en3494	kündigen, aufhören		borrador	ia
 en3495	ziemlich		borrador	ia
 en3496	das Quiz		borrador	ia
 en3497	das Kaninchen		borrador	ia
@@ -3525,7 +3525,7 @@ en3526	der Leser		borrador	ia
 en3527	das Lesen		borrador	ia
 en3528	bereit		borrador	ia
 en3529	echt		borrador	ia
-en3530	erkennen		borrador	ia
+en3530	merken, erkennen		borrador	ia
 en3531	realistisch		borrador	ia
 en3532	wirklich		borrador	ia
 en3533	der Grund		borrador	ia
@@ -3540,7 +3540,7 @@ en3541	die Rezeption		borrador	ia
 en3542	der Empfangsmitarbeiter		borrador	ia
 en3543	das Rezept		borrador	ia
 en3544	der Empfänger		borrador	ia
-en3545	erkennen		borrador	ia
+en3545	wiedererkennen, erkennen		borrador	ia
 en3546	empfehlen		borrador	ia
 en3547	der Rekord / aufnehmen		borrador	ia
 en3548	die Aufnahme		borrador	ia
@@ -3698,7 +3698,7 @@ en3699	das Segelboot		borrador	ia
 en3700	der Seemann		borrador	ia
 en3701	der Salat		borrador	ia
 en3702	das Gehalt		borrador	ia
-en3703	der Verkauf		borrador	ia
+en3703	der Verkauf, der Schlussverkauf		borrador	ia
 en3704	der Verkäufer		borrador	ia
 en3705	der Verkäufer		borrador	ia
 en3706	die Verkäuferin		borrador	ia
@@ -3770,7 +3770,7 @@ en3771	der Sicherheitsgurt		borrador	ia
 en3772	der Seetang		borrador	ia
 en3773	zweiter / zweitens / die Sekunde		borrador	ia
 en3774	gebraucht		borrador	ia
-en3775	sekundär		borrador	ia
+en3775	weiterführend, sekundär		borrador	ia
 en3776	das Geheimnis / geheim		borrador	ia
 en3777	der Sekretär		borrador	ia
 en3778	der Abschnitt		borrador	ia
@@ -3819,8 +3819,8 @@ en3820	siebzig		borrador	ia
 en3821	mehrere		borrador	ia
 en3822	nähen		borrador	ia
 en3823	die Nähmaschine		borrador	ia
-en3824	das Geschlecht		borrador	ia
-en3825	der Schatten		borrador	ia
+en3824	das Geschlecht, der Sex		borrador	ia
+en3825	der Schatten, der Farbton		borrador	ia
 en3826	der Schatten		borrador	ia
 en3827	schütteln		borrador	ia
 en3828	sollen		borrador	ia
@@ -3884,7 +3884,7 @@ en3885	die Krankschreibung		borrador	ia
 en3886	die Seite		borrador	ia
 en3887	die Beilage		borrador	ia
 en3888	die Anrichte		borrador	ia
-en3889	der Anblick		borrador	ia
+en3889	die Sicht, der Anblick		borrador	ia
 en3890	die Besichtigung		borrador	ia
 en3891	das Schild / unterschreiben		borrador	ia
 en3892	sich registrieren		borrador	ia

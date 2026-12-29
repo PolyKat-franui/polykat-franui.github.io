@@ -2572,7 +2572,7 @@ en2571	a América Latina		borrador	ia
 en2572	o café com leite		borrador	ia
 en2573	a risada / rir		borrador	ia
 en2574	a lavanderia automática		borrador	ia
-en2575	a lavanderia		borrador	ia
+en2575	a roupa para lavar, a lavanderia		borrador	ia
 en2576	o cesto de roupa suja		borrador	ia
 en2577	a lei		borrador	ia
 en2578	o cortador de grama		borrador	ia
@@ -2582,7 +2582,7 @@ en2581	pôr a mesa		borrador	ia
 en2582	as camadas		borrador	ia
 en2583	a escala		borrador	ia
 en2584	preguiçoso		borrador	ia
-en2585	guiar		borrador	ia
+en2585	guiar, liderar		borrador	ia
 en2586	o líder		borrador	ia
 en2587	a folha		borrador	ia
 en2588	a liga		borrador	ia
@@ -2686,7 +2686,7 @@ en2685	fazer login		borrador	ia
 en2686	fazer logout		borrador	ia
 en2687	o logotipo		borrador	ia
 en2688	o pirulito		borrador	ia
-en2689	solitário		borrador	ia
+en2689	sozinho, solitário		borrador	ia
 en2690	longo, comprido		borrador	ia
 en2691	o cabelo comprido		borrador	ia
 en2692	o salto em distância		borrador	ia
@@ -2699,9 +2699,9 @@ en2698	procurar		borrador	ia
 en2699	estar ansioso por		borrador	ia
 en2700	parecer com		borrador	ia
 en2701	tomar cuidado		borrador	ia
-en2702	procurar		borrador	ia
+en2702	consultar, procurar		borrador	ia
 en2703	a aparência		borrador	ia
-en2704	folgado		borrador	ia
+en2704	solto, folgado		borrador	ia
 en2705	o caminhão		borrador	ia
 en2706	perder		borrador	ia
 en2707	emagrecer		borrador	ia
@@ -2727,7 +2727,7 @@ en2726	o luxo		borrador	ia
 en2727	a lichia		borrador	ia
 en2728	a letra		borrador	ia
 en2729	a máquina		borrador	ia
-en2730	furioso		borrador	ia
+en2730	furioso, louco		borrador	ia
 en2731	senhora		borrador	ia
 en2732	feito de		borrador	ia
 en2733	feito de		borrador	ia
@@ -2747,7 +2747,7 @@ en2746	malaio / o malaio		borrador	ia
 en2747	masculino		borrador	ia
 en2748	o shopping		borrador	ia
 en2749	o homem		borrador	ia
-en2750	conseguir		borrador	ia
+en2750	conseguir, gerenciar		borrador	ia
 en2751	o gerente		borrador	ia
 en2752	o mandarim / a tangerina		borrador	ia
 en2753	a manga		borrador	ia
@@ -2770,7 +2770,7 @@ en2769	maravilhoso		borrador	ia
 en2770	o tapete		borrador	ia
 en2771	o jogo / combinar		borrador	ia
 en2772	combinando		borrador	ia
-en2773	o parceiro		borrador	ia
+en2773	o amigo, o parceiro		borrador	ia
 en2774	o material		borrador	ia
 en2775	a matemática		borrador	ia
 en2776	a matemática		borrador	ia
@@ -2803,8 +2803,8 @@ en2802	a reunião		borrador	ia
 en2803	a melodia		borrador	ia
 en2804	o melão		borrador	ia
 en2805	o membro		borrador	ia
-en2806	a matrícula		borrador	ia
-en2807	a memória		borrador	ia
+en2806	a filiação, a matrícula		borrador	ia
+en2807	a memória, a lembrança		borrador	ia
 en2808	os homens		borrador	ia
 en2809	consertar		borrador	ia
 en2810	mencionar		borrador	ia
@@ -2828,7 +2828,7 @@ en2827	o Oriente Médio		borrador	ia
 en2828	de meia-idade		borrador	ia
 en2829	a meia-noite		borrador	ia
 en2830	poderia		borrador	ia
-en2831	ameno		borrador	ia
+en2831	ameno, suave		borrador	ia
 en2832	a milha		borrador	ia
 en2833	o leite		borrador	ia
 en2834	o milk-shake		borrador	ia
@@ -3017,7 +3017,7 @@ en3016	a narina		borrador	ia
 en3017	não		borrador	ia
 en3018	Nada mal.		borrador	ia
 en3019	Não muito curto, por favor.		borrador	ia
-en3020	a nota / anotar		borrador	ia
+en3020	a anotação, a nota / anotar		borrador	ia
 en3021	o caderno		borrador	ia
 en3022	o papel de carta		borrador	ia
 en3023	as anotações		borrador	ia
@@ -3055,7 +3055,7 @@ en3054	claro		borrador	ia
 en3055	desligado / fora de		borrador	ia
 en3056	oferecer / a oferta		borrador	ia
 en3057	o escritório		borrador	ia
-en3058	o oficial		borrador	ia
+en3058	o oficial, o agente		borrador	ia
 en3059	oficial / o funcionário		borrador	ia
 en3060	desconectado		borrador	ia
 en3061	frequentemente		borrador	ia
@@ -3076,7 +3076,7 @@ en3077	em chamas		borrador	ia
 en3078	a pé		borrador	ia
 en3079	de férias		borrador	ia
 en3080	de propósito		borrador	ia
-en3081	sob encomenda		borrador	ia
+en3081	a pedido, sob encomenda		borrador	ia
 en3082	em promoção		borrador	ia
 en3083	no horário		borrador	ia
 en3084	de férias		borrador	ia
@@ -3121,7 +3121,7 @@ en3122	nós mesmos		borrador	ia
 en3123	fora		borrador	ia
 en3124	fora de / ficar sem		borrador	ia
 en3125	sem fôlego		borrador	ia
-en3126	vencido		borrador	ia
+en3126	desatualizado, vencido		borrador	ia
 en3127	fora de moda		borrador	ia
 en3128	com defeito		borrador	ia
 en3129	desempregado		borrador	ia
@@ -3146,7 +3146,7 @@ en3147	o oxigênio		borrador	ia
 en3148	a ostra		borrador	ia
 en3149	a camada de ozônio		borrador	ia
 en3150	da tarde, da noite		borrador	ia
-en3151	embalar		borrador	ia
+en3151	embalar, fazer as malas		borrador	ia
 en3152	o pacote		borrador	ia
 en3153	o pacote		borrador	ia
 en3154	a página		borrador	ia
@@ -3164,7 +3164,7 @@ en3165	paquistanês / o paquistanês		borrador	ia
 en3166	o palácio		borrador	ia
 en3167	pálido		borrador	ia
 en3168	a palma		borrador	ia
-en3169	a caçarola		borrador	ia
+en3169	a panela, a frigideira		borrador	ia
 en3170	o Panamá		borrador	ia
 en3171	panamenho / o panamenho		borrador	ia
 en3172	a panqueca		borrador	ia
@@ -3206,7 +3206,7 @@ en3207	a massa		borrador	ia
 en3208	o folhado		borrador	ia
 en3209	o caminho		borrador	ia
 en3210	paciente / o paciente		borrador	ia
-en3211	a estampa		borrador	ia
+en3211	a estampa, o padrão		borrador	ia
 en3212	pausar		borrador	ia
 en3213	a calçada		borrador	ia
 en3214	a pata		borrador	ia
@@ -3272,10 +3272,10 @@ en3273	a fotocópia		borrador	ia
 en3274	a fotografia		borrador	ia
 en3275	o fotógrafo		borrador	ia
 en3276	a fotografia		borrador	ia
-en3277	a frase		borrador	ia
+en3277	a expressão, a frase		borrador	ia
 en3278	a física		borrador	ia
 en3279	o piano		borrador	ia
-en3280	escolher		borrador	ia
+en3280	escolher, colher		borrador	ia
 en3281	pegar, atender		borrador	ia
 en3282	exigente		borrador	ia
 en3283	o piquenique		borrador	ia
@@ -3290,7 +3290,7 @@ en3291	a pilha		borrador	ia
 en3292	o comprimido		borrador	ia
 en3293	o travesseiro		borrador	ia
 en3294	o piloto		borrador	ia
-en3295	o alfinete / prender		borrador	ia
+en3295	o alfinete, o PIN / prender		borrador	ia
 en3296	a pitada		borrador	ia
 en3297	o abacaxi		borrador	ia
 en3298	rosa / o rosa		borrador	ia
@@ -3404,7 +3404,7 @@ en3405	o presidente		borrador	ia
 en3406	apertar		borrador	ia
 en3407	bonito / bastante		borrador	ia
 en3408	Bastante bem.		borrador	ia
-en3409	evitar		borrador	ia
+en3409	impedir, evitar		borrador	ia
 en3410	anteriormente		borrador	ia
 en3411	o preço		borrador	ia
 en3412	espinhoso		borrador	ia
@@ -3416,7 +3416,7 @@ en3417	principal		borrador	ia
 en3418	imprimir		borrador	ia
 en3419	a impressora		borrador	ia
 en3420	a prisão		borrador	ia
-en3421	o prisioneiro		borrador	ia
+en3421	o preso, o prisioneiro		borrador	ia
 en3422	privado		borrador	ia
 en3423	o prêmio		borrador	ia
 en3424	provavelmente		borrador	ia
@@ -3489,7 +3489,7 @@ en3490	rápido		borrador	ia
 en3491	rapidamente		borrador	ia
 en3492	silencioso		borrador	ia
 en3493	silenciosamente		borrador	ia
-en3494	largar		borrador	ia
+en3494	pedir demissão, largar		borrador	ia
 en3495	bastante		borrador	ia
 en3496	o quiz		borrador	ia
 en3497	o coelho		borrador	ia
@@ -3556,7 +3556,7 @@ en3557	o vinho tinto		borrador	ia
 en3558	reduzir		borrador	ia
 en3559	com desconto		borrador	ia
 en3560	o recife		borrador	ia
-en3561	os petiscos		borrador	ia
+en3561	os comes e bebes		borrador	ia
 en3562	a geladeira		borrador	ia
 en3563	o reembolso		borrador	ia
 en3564	recusar		borrador	ia
@@ -3593,7 +3593,7 @@ en3594	denunciar, relatar / o relatório		borrador	ia
 en3595	o repórter		borrador	ia
 en3596	representar		borrador	ia
 en3597	o pedido / solicitar		borrador	ia
-en3598	exigir		borrador	ia
+en3598	requerer, exigir		borrador	ia
 en3599	remarcar		borrador	ia
 en3600	o resgate / resgatar		borrador	ia
 en3601	ressentir-se de		borrador	ia
@@ -3698,7 +3698,7 @@ en3699	o veleiro		borrador	ia
 en3700	o marinheiro		borrador	ia
 en3701	a salada		borrador	ia
 en3702	o salário		borrador	ia
-en3703	a venda		borrador	ia
+en3703	a venda, a liquidação		borrador	ia
 en3704	o vendedor		borrador	ia
 en3705	o vendedor		borrador	ia
 en3706	a vendedora		borrador	ia
@@ -3820,7 +3820,7 @@ en3821	vários		borrador	ia
 en3822	costurar		borrador	ia
 en3823	a máquina de costura		borrador	ia
 en3824	o sexo		borrador	ia
-en3825	a sombra		borrador	ia
+en3825	a sombra, o tom		borrador	ia
 en3826	a sombra		borrador	ia
 en3827	sacudir		borrador	ia
 en3828	dever		borrador	ia
