@@ -95,7 +95,7 @@ en0093	ao longo de / adiante		borrador	ia
 en0094	em voz alta		borrador	ia
 en0095	o alfabeto		borrador	ia
 en0096	já		borrador	ia
-en0097	bem / bem / tudo bem!		borrador	ia
+en0097	bem / tudo bem!		borrador	ia
 en0098	também		borrador	ia
 en0099	embora		borrador	ia
 en0100	ao todo		borrador	ia
@@ -143,7 +143,7 @@ en0141	alguma coisa		borrador	ia
 en0142	Mais alguma coisa?		borrador	ia
 en0143	de qualquer forma		borrador	ia
 en0144	em qualquer lugar		borrador	ia
-en0145	à parte		borrador	ia
+en0145	separadamente, à parte		borrador	ia
 en0146	além de		borrador	ia
 en0147	o apartamento		borrador	ia
 en0148	o prédio de apartamentos		borrador	ia
@@ -156,9 +156,9 @@ en0154	a aparência		borrador	ia
 en0155	o apetite		borrador	ia
 en0156	a entrada		borrador	ia
 en0157	a maçã		borrador	ia
-en0158	a candidatura		borrador	ia
-en0159	candidatar-se		borrador	ia
-en0160	a consulta		borrador	ia
+en0158	a candidatura, a solicitação		borrador	ia
+en0159	candidatar-se, solicitar		borrador	ia
+en0160	a consulta, o compromisso		borrador	ia
 en0161	aprovar		borrador	ia
 en0162	o damasco		borrador	ia
 en0163	abril		borrador	ia
@@ -178,7 +178,7 @@ en0176	o código de área		borrador	ia
 en0177	a Argentina		borrador	ia
 en0178	argentino / o argentino		borrador	ia
 en0179	discutir		borrador	ia
-en0180	a discussão		borrador	ia
+en0180	a discussão, o argumento		borrador	ia
 en0181	a aritmética		borrador	ia
 en0182	o braço		borrador	ia
 en0183	a poltrona		borrador	ia
@@ -204,7 +204,7 @@ en0202	perguntar		borrador	ia
 en0203	dormindo		borrador	ia
 en0204	o aspargo		borrador	ia
 en0205	a aspirina		borrador	ia
-en0206	o vendedor		borrador	ia
+en0206	o vendedor, o assistente		borrador	ia
 en0207	o astronauta		borrador	ia
 en0208	em, a		borrador	ia
 en0209	no início		borrador	ia
@@ -313,7 +313,7 @@ en0311	o tapete de banheiro		borrador	ia
 en0312	o roupão		borrador	ia
 en0313	o banheiro		borrador	ia
 en0314	a banheira		borrador	ia
-en0315	a bateria		borrador	ia
+en0315	a bateria, a pilha		borrador	ia
 en0316	a batalha		borrador	ia
 en0317	a baía		borrador	ia
 en0318	ser, estar		borrador	ia
@@ -327,7 +327,7 @@ en0325	a touca		borrador	ia
 en0326	os feijões		borrador	ia
 en0327	o urso		borrador	ia
 en0328	a barba		borrador	ia
-en0329	vencer		borrador	ia
+en0329	vencer, bater		borrador	ia
 en0330	bonito		borrador	ia
 en0331	a beleza		borrador	ia
 en0332	porque		borrador	ia
@@ -353,7 +353,7 @@ en0351	bege		borrador	ia
 en0352	belga / o belga		borrador	ia
 en0353	a Bélgica		borrador	ia
 en0354	acreditar		borrador	ia
-en0355	o sino		borrador	ia
+en0355	o sino, a campainha		borrador	ia
 en0356	a barriga		borrador	ia
 en0357	pertencer		borrador	ia
 en0358	abaixo de / abaixo		borrador	ia
@@ -404,7 +404,7 @@ en0402	o liquidificador		borrador	ia
 en0403	cego		borrador	ia
 en0404	as persianas		borrador	ia
 en0405	piscar		borrador	ia
-en0406	o bloqueio		borrador	ia
+en0406	o bloco, o bloqueio		borrador	ia
 en0407	o blog		borrador	ia
 en0408	o blogueiro		borrador	ia
 en0409	loiro		borrador	ia
@@ -474,7 +474,7 @@ en0472	brasileiro / o brasileiro		borrador	ia
 en0473	o pão		borrador	ia
 en0474	o intervalo / quebrar		borrador	ia
 en0475	quebrar		borrador	ia
-en0476	entrar de férias		borrador	ia
+en0476	entrar de férias, terminar o namoro		borrador	ia
 en0477	o café da manhã		borrador	ia
 en0478	o recreio		borrador	ia
 en0479	a respiração		borrador	ia
@@ -515,7 +515,7 @@ en0513	a lâmpada		borrador	ia
 en0514	o touro		borrador	ia
 en0515	esburacado		borrador	ia
 en0516	o pãozinho		borrador	ia
-en0517	o cacho		borrador	ia
+en0517	o cacho, o maço		borrador	ia
 en0518	o beliche		borrador	ia
 en0519	o hambúrguer		borrador	ia
 en0520	queimar		borrador	ia
@@ -549,7 +549,7 @@ en0547	sozinho		borrador	ia
 en0548	pelo nome		borrador	ia
 en0549	pelo correio		borrador	ia
 en0550	de trem		borrador	ia
-en0551	de carro		borrador	ia
+en0551	por estrada		borrador	ia
 en0552	por mar		borrador	ia
 en0553	sozinho		borrador	ia
 en0554	tchau!		borrador	ia
@@ -567,7 +567,7 @@ en0565	a gaiola		borrador	ia
 en0566	o bolo		borrador	ia
 en0567	a calculadora		borrador	ia
 en0568	o calendário		borrador	ia
-en0569	a panturrilha		borrador	ia
+en0569	o bezerro, a panturrilha		borrador	ia
 en0570	chamar, ligar / a ligação		borrador	ia
 en0571	Chamem uma ambulância!		borrador	ia
 en0572	retornar a ligação		borrador	ia
@@ -2846,7 +2846,7 @@ en2845	o espelho		borrador	ia
 en2846	infeliz		borrador	ia
 en2847	perder, sentir falta de / a senhorita		borrador	ia
 en2848	a chamada perdida		borrador	ia
-en2849	desaparecido		borrador	ia
+en2849	desaparecido, que falta		borrador	ia
 en2850	o erro		borrador	ia
 en2851	as luvas de inverno		borrador	ia
 en2852	misturar		borrador	ia
@@ -3145,7 +3145,7 @@ en3146	o dono		borrador	ia
 en3147	o oxigênio		borrador	ia
 en3148	a ostra		borrador	ia
 en3149	a camada de ozônio		borrador	ia
-en3150	da tarde		borrador	ia
+en3150	da tarde, da noite		borrador	ia
 en3151	embalar		borrador	ia
 en3152	o pacote		borrador	ia
 en3153	o pacote		borrador	ia
@@ -4452,7 +4452,7 @@ en4453	amanhã		borrador	ia
 en4454	Amanhã é terça-feira.		borrador	ia
 en4455	o tom		borrador	ia
 en4456	a língua		borrador	ia
-en4457	esta noite / esta noite		borrador	ia
+en4457	esta noite		borrador	ia
 en4458	também / demais		borrador	ia
 en4459	apertado demais		borrador	ia
 en4460	a ferramenta		borrador	ia
@@ -4785,7 +4785,7 @@ en4786	Com o que você trabalha?		borrador	ia
 en4787	O que você faz da vida?		borrador	ia
 en4788	O que você gosta de fazer?		borrador	ia
 en4789	O que você recomenda?		borrador	ia
-en4790	Quais documentos eu preciso?		borrador	ia
+en4790	De quais documentos eu preciso?		borrador	ia
 en4791	O que isso significa?		borrador	ia
 en4792	O que significa esta palavra?		borrador	ia
 en4793	O que você tem feito?		borrador	ia
@@ -4967,7 +4967,7 @@ en4969	o ano		borrador	ia
 en4970	amarelo		borrador	ia
 en4971	sim		borrador	ia
 en4972	ontem		borrador	ia
-en4973	ainda		borrador	ia
+en4973	ainda, já		borrador	ia
 en4974	a ioga		borrador	ia
 en4975	o iogurte		borrador	ia
 en4976	o iogurte		borrador	ia

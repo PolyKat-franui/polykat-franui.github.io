@@ -1,0 +1,123 @@
+id	palabra	idioma	antes	despues	motivo
+en2849	missing	es	desaparecido	desaparecido, que falta	corrección
+en2849	missing	pt	desaparecido	desaparecido, que falta	corrección
+en2849	missing	fr	disparu	disparu, manquant	corrección
+en2849	missing	it	scomparso	scomparso, mancante	corrección
+en2849	missing	de	vermisst	vermisst, fehlend	corrección
+en2970	news	fr	les informations	les nouvelles, les informations	corrección
+en3136	oven	de	der Ofen	der Backofen, der Ofen	corrección
+en3150	p.m	es	de la tarde	de la tarde, de la noche	corrección
+en3150	p.m	pt	da tarde	da tarde, da noite	corrección
+en3150	p.m	fr	de l'après-midi	de l'après-midi, du soir	corrección
+en3150	p.m	it	del pomeriggio	del pomeriggio, di sera	corrección
+en3150	p.m	de	nachmittags	nachmittags, abends	corrección
+en3348	police station	it	la questura	il commissariato, la questura	corrección
+en3435	programme	de	die Sendung	die Sendung, das Programm	corrección
+en3478	puzzle	fr	le casse-tête	le puzzle, le casse-tête	corrección
+en3478	puzzle	it	il rompicapo	il puzzle, il rompicapo	corrección
+en3478	puzzle	de	das Rätsel	das Puzzle, das Rätsel	corrección
+en4099	stamp	es	el sello	el sello, la estampilla	corrección
+en4138	storm	fr	la tempête	la tempête, l'orage	corrección
+en4138	storm	it	la tempesta	la tempesta, il temporale	corrección
+en4138	storm	de	der Sturm	der Sturm, das Gewitter	corrección
+en4143	straight on	es	todo derecho	todo recto, todo derecho	corrección
+en4195	sunglasses	es	los lentes de sol	los lentes de sol, las gafas de sol	corrección
+en4309	tent	es	la carpa	la tienda de campaña, la carpa	corrección
+en4359	The tap is leaking.	es	La llave gotea.	El grifo gotea.	corrección
+en4432	timetable	fr	l'horaire	l'emploi du temps, l'horaire	corrección
+en4432	timetable	de	der Fahrplan	der Stundenplan, der Fahrplan	corrección
+en4457	tonight	es	esta noche / esta noche	esta noche	repetida
+en4457	tonight	pt	esta noite / esta noite	esta noite	repetida
+en4457	tonight	fr	ce soir / ce soir	ce soir	repetida
+en4457	tonight	it	stasera / stasera	stasera	repetida
+en4457	tonight	de	heute Abend / heute Abend	heute Abend	repetida
+en4475	tour	de	die Tour / bereisen	die Tour / besichtigen	corrección
+en4536	tune	fr	l'air	l'air, la mélodie	corrección
+en4536	tune	it	il motivo	la melodia, il motivo	corrección
+en4565	Two tickets to Boston, please.	de	Zwei Fahrkarten nach Boston, bitte.	Zwei Tickets nach Boston, bitte.	corrección
+en4617	unusual	de	ungewöhnlich / ungewöhnlich	ungewöhnlich	repetida
+en4695	waiter	es	el mesero	el camarero, el mesero	corrección
+en4790	What documents do I need?	pt	Quais documentos eu preciso?	De quais documentos eu preciso?	corrección
+en4860	Where is the police station?	it	Dov'è la questura?	Dov'è il commissariato?	corrección
+en4973	yet	es	todavía	todavía, ya	corrección
+en4973	yet	pt	ainda	ainda, já	corrección
+en4973	yet	fr	encore	encore, déjà	corrección
+en4973	yet	it	ancora	ancora, già	corrección
+en4973	yet	de	noch	noch, schon	corrección
+en0027	accountant	it	il commercialista	il contabile, il commercialista	corrección
+en0097	alright	es	bien / bien / ¡está bien!	bien / ¡está bien!	repetida
+en0097	alright	pt	bem / bem / tudo bem!	bem / tudo bem!	repetida
+en0097	alright	fr	bien / bien / d'accord !	bien / d'accord !	repetida
+en0145	apart	es	aparte	por separado, aparte	corrección
+en0145	apart	pt	à parte	separadamente, à parte	corrección
+en0145	apart	fr	à part	séparément, à part	corrección
+en0145	apart	it	a parte	separatamente, a parte	corrección
+en0148	apartment block	es	el edificio de departamentos	el edificio de apartamentos	corrección
+en0149	apartment building	es	el edificio de departamentos	el edificio de apartamentos	corrección
+en0158	application	pt	a candidatura	a candidatura, a solicitação	corrección
+en0158	application	fr	la candidature	la candidature, la demande	corrección
+en0158	application	de	die Bewerbung	die Bewerbung, der Antrag	corrección
+en0159	apply	es	postular	postular, solicitar	corrección
+en0159	apply	pt	candidatar-se	candidatar-se, solicitar	corrección
+en0159	apply	fr	postuler	postuler, faire une demande	corrección
+en0159	apply	de	sich bewerben	sich bewerben, beantragen	corrección
+en0160	appointment	pt	a consulta	a consulta, o compromisso	corrección
+en0161	approve	de	billigen	genehmigen, billigen	corrección
+en0180	argument	es	la discusión	la discusión, el argumento	corrección
+en0180	argument	pt	a discussão	a discussão, o argumento	corrección
+en0180	argument	fr	la dispute	la dispute, l'argument	corrección
+en0180	argument	it	la lite	la lite, l'argomentazione	corrección
+en0180	argument	de	der Streit	der Streit, das Argument	corrección
+en0187	arrangement	es	el arreglo	el acuerdo, el arreglo	corrección
+en0200	ashamed	it	vergognoso	che si vergogna, imbarazzato	corrección
+en0206	assistant	es	el dependiente	el dependiente, el asistente	corrección
+en0206	assistant	pt	o vendedor	o vendedor, o assistente	corrección
+en0206	assistant	fr	le vendeur	le vendeur, l'assistant	corrección
+en0206	assistant	it	il commesso	il commesso, l'assistente	corrección
+en0206	assistant	de	der Verkäufer	der Verkäufer, der Assistent	corrección
+en0209	at first	de	zuerst	anfangs, zuerst	corrección
+en0315	battery	es	la batería	la batería, la pila	corrección
+en0315	battery	pt	a bateria	a bateria, a pilha	corrección
+en0315	battery	fr	la batterie	la batterie, la pile	corrección
+en0315	battery	it	la batteria	la batteria, la pila	corrección
+en0315	battery	de	der Akku	der Akku, die Batterie	corrección
+en0329	beat	es	vencer	vencer, golpear	corrección
+en0329	beat	pt	vencer	vencer, bater	corrección
+en0355	bell	es	la campana	la campana, el timbre	corrección
+en0355	bell	pt	o sino	o sino, a campainha	corrección
+en0355	bell	fr	la cloche	la cloche, la sonnette	corrección
+en0355	bell	it	la campana	la campana, il campanello	corrección
+en0355	bell	de	die Glocke	die Glocke, die Klingel	corrección
+en0368	beyond	it	oltre / oltre	oltre	repetida
+en0397	blank	it	vuoto	in bianco, vuoto	corrección
+en0406	block	es	el bloqueo	el bloque, el bloqueo	corrección
+en0406	block	pt	o bloqueio	o bloco, o bloqueio	corrección
+en0406	block	fr	le blocage	le bloc, le blocage	corrección
+en0406	block	de	die Sperre	der Block, die Sperre	corrección
+en0413	blow	de	wehen	wehen, blasen	corrección
+en0436	booking office	es	la boletería	la taquilla, la boletería	corrección
+en0469	brand new	es	nuevo de paquete	completamente nuevo	corrección
+en0476	break up	es	salir de vacaciones	salir de vacaciones, terminar una relación	corrección
+en0476	break up	pt	entrar de férias	entrar de férias, terminar o namoro	corrección
+en0476	break up	fr	être en vacances	être en vacances, rompre	corrección
+en0476	break up	it	finire la scuola	finire la scuola, lasciarsi	corrección
+en0476	break up	de	in die Ferien gehen	in die Ferien gehen, sich trennen	corrección
+en0479	breath	es	el aliento	el aliento, la respiración	corrección
+en0486	bright	es	brillante	brillante, luminoso	corrección
+en0486	bright	fr	vif	vif, lumineux	corrección
+en0506	bucket	es	el balde	el cubo, el balde	corrección
+en0509	bug	de	der Käfer	das Insekt, der Käfer	corrección
+en0517	bunch	es	el racimo	el racimo, el manojo	corrección
+en0517	bunch	pt	o cacho	o cacho, o maço	corrección
+en0517	bunch	fr	la grappe	la grappe, le bouquet	corrección
+en0517	bunch	it	il grappolo	il grappolo, il mazzo	corrección
+en0517	bunch	de	der Bund	das Bund, die Traube	corrección
+en0520	burn	de	brennen	brennen, verbrennen	corrección
+en0542	by accident	it	per caso	per sbaglio, per caso	corrección
+en0551	by road	pt	de carro	por estrada	corrección
+en0559	cabinet	es	el gabinete	el armario, el gabinete	corrección
+en0569	calf	es	la pantorrilla	el ternero, la pantorrilla	corrección
+en0569	calf	pt	a panturrilha	o bezerro, a panturrilha	corrección
+en0569	calf	fr	le mollet	le veau, le mollet	corrección
+en0569	calf	it	il polpaccio	il vitello, il polpaccio	corrección
+en0569	calf	de	die Wade	das Kalb, die Wade	corrección
