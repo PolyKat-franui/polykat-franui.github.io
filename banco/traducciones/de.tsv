@@ -156,10 +156,10 @@ en0154	das Aussehen		borrador	ia
 en0155	der Appetit		borrador	ia
 en0156	die Vorspeise		borrador	ia
 en0157	der Apfel		borrador	ia
-en0158	die Bewerbung		borrador	ia
-en0159	sich bewerben		borrador	ia
+en0158	die Bewerbung, der Antrag		borrador	ia
+en0159	sich bewerben, beantragen		borrador	ia
 en0160	der Termin		borrador	ia
-en0161	billigen		borrador	ia
+en0161	genehmigen, billigen		borrador	ia
 en0162	die Aprikose		borrador	ia
 en0163	April		borrador	ia
 en0164	die Schürze		borrador	ia
@@ -178,7 +178,7 @@ en0176	die Vorwahl		borrador	ia
 en0177	Argentinien		borrador	ia
 en0178	argentinisch / der Argentinier		borrador	ia
 en0179	streiten		borrador	ia
-en0180	der Streit		borrador	ia
+en0180	der Streit, das Argument		borrador	ia
 en0181	das Rechnen		borrador	ia
 en0182	der Arm		borrador	ia
 en0183	der Sessel		borrador	ia
@@ -204,10 +204,10 @@ en0202	fragen		borrador	ia
 en0203	schlafend		borrador	ia
 en0204	der Spargel		borrador	ia
 en0205	das Aspirin		borrador	ia
-en0206	der Verkäufer		borrador	ia
+en0206	der Verkäufer, der Assistent		borrador	ia
 en0207	der Astronaut		borrador	ia
 en0208	an, um, bei		borrador	ia
-en0209	zuerst		borrador	ia
+en0209	anfangs, zuerst		borrador	ia
 en0210	endlich		borrador	ia
 en0211	mindestens		borrador	ia
 en0212	In der Nacht.		borrador	ia
@@ -313,7 +313,7 @@ en0311	die Badematte		borrador	ia
 en0312	der Bademantel		borrador	ia
 en0313	das Badezimmer		borrador	ia
 en0314	die Badewanne		borrador	ia
-en0315	der Akku		borrador	ia
+en0315	der Akku, die Batterie		borrador	ia
 en0316	die Schlacht		borrador	ia
 en0317	die Bucht		borrador	ia
 en0318	sein		borrador	ia
@@ -353,7 +353,7 @@ en0351	beige		borrador	ia
 en0352	belgisch / der Belgier		borrador	ia
 en0353	Belgien		borrador	ia
 en0354	glauben		borrador	ia
-en0355	die Glocke		borrador	ia
+en0355	die Glocke, die Klingel		borrador	ia
 en0356	der Bauch		borrador	ia
 en0357	gehören		borrador	ia
 en0358	unter / unten		borrador	ia
@@ -404,14 +404,14 @@ en0402	der Mixer		borrador	ia
 en0403	blind		borrador	ia
 en0404	die Jalousien		borrador	ia
 en0405	blinzeln		borrador	ia
-en0406	die Sperre		borrador	ia
+en0406	der Block, die Sperre		borrador	ia
 en0407	der Blog		borrador	ia
 en0408	der Blogger		borrador	ia
 en0409	blond		borrador	ia
 en0410	blond		borrador	ia
 en0411	das Blut		borrador	ia
 en0412	die Bluse		borrador	ia
-en0413	wehen		borrador	ia
+en0413	wehen, blasen		borrador	ia
 en0414	föhnen		borrador	ia
 en0415	blau / das Blau		borrador	ia
 en0416	die blauen Augen		borrador	ia
@@ -474,7 +474,7 @@ en0472	brasilianisch / der Brasilianer		borrador	ia
 en0473	das Brot		borrador	ia
 en0474	die Pause / brechen		borrador	ia
 en0475	eine Panne haben		borrador	ia
-en0476	in die Ferien gehen		borrador	ia
+en0476	in die Ferien gehen, sich trennen		borrador	ia
 en0477	das Frühstück		borrador	ia
 en0478	die Pause		borrador	ia
 en0479	der Atem		borrador	ia
@@ -507,7 +507,7 @@ en0505	das Schaumbad		borrador	ia
 en0506	der Eimer		borrador	ia
 en0507	die Schnalle		borrador	ia
 en0508	der Büffel		borrador	ia
-en0509	der Käfer		borrador	ia
+en0509	das Insekt, der Käfer		borrador	ia
 en0510	bauen		borrador	ia
 en0511	der Bauarbeiter		borrador	ia
 en0512	das Gebäude		borrador	ia
@@ -515,10 +515,10 @@ en0513	die Glühbirne		borrador	ia
 en0514	der Stier		borrador	ia
 en0515	holprig		borrador	ia
 en0516	das Brötchen		borrador	ia
-en0517	der Bund		borrador	ia
+en0517	das Bund, die Traube		borrador	ia
 en0518	das Etagenbett		borrador	ia
 en0519	der Burger		borrador	ia
-en0520	brennen		borrador	ia
+en0520	brennen, verbrennen		borrador	ia
 en0521	brennend		borrador	ia
 en0522	begraben		borrador	ia
 en0523	der Bus		borrador	ia
@@ -567,7 +567,7 @@ en0565	der Käfig		borrador	ia
 en0566	der Kuchen		borrador	ia
 en0567	der Taschenrechner		borrador	ia
 en0568	der Kalender		borrador	ia
-en0569	die Wade		borrador	ia
+en0569	das Kalb, die Wade		borrador	ia
 en0570	rufen, anrufen / der Anruf		borrador	ia
 en0571	Rufen Sie einen Krankenwagen!		borrador	ia
 en0572	zurückrufen		borrador	ia
@@ -2846,7 +2846,7 @@ en2845	der Spiegel		borrador	ia
 en2846	unglücklich		borrador	ia
 en2847	verpassen, vermissen / das Fräulein (veraltet)		borrador	ia
 en2848	der verpasste Anruf		borrador	ia
-en2849	vermisst		borrador	ia
+en2849	vermisst, fehlend		borrador	ia
 en2850	der Fehler		borrador	ia
 en2851	die Fäustlinge		borrador	ia
 en2852	mischen		borrador	ia
@@ -3131,7 +3131,7 @@ en3132	der Umriss		borrador	ia
 en3133	empört		borrador	ia
 en3134	draußen / die Außenseite / außerhalb / äußerer		borrador	ia
 en3135	das Oval / oval		borrador	ia
-en3136	der Ofen		borrador	ia
+en3136	der Backofen, der Ofen		borrador	ia
 en3137	die Ofenhandschuhe		borrador	ia
 en3138	darüber / über		borrador	ia
 en3139	die Latzhose		borrador	ia
@@ -3145,7 +3145,7 @@ en3146	der Besitzer		borrador	ia
 en3147	der Sauerstoff		borrador	ia
 en3148	die Auster		borrador	ia
 en3149	die Ozonschicht		borrador	ia
-en3150	nachmittags		borrador	ia
+en3150	nachmittags, abends		borrador	ia
 en3151	einpacken		borrador	ia
 en3152	das Paket		borrador	ia
 en3153	die Packung		borrador	ia
@@ -3430,7 +3430,7 @@ en3431	der Professor		borrador	ia
 en3432	das Profil		borrador	ia
 en3433	der Gewinn		borrador	ia
 en3434	das Programm		borrador	ia
-en3435	die Sendung		borrador	ia
+en3435	die Sendung, das Programm		borrador	ia
 en3436	der Programmierer		borrador	ia
 en3437	projizieren / das Projekt		borrador	ia
 en3438	der Beamer		borrador	ia
@@ -3473,7 +3473,7 @@ en3474	wegräumen		borrador	ia
 en3475	hinlegen		borrador	ia
 en3476	anziehen		borrador	ia
 en3477	löschen		borrador	ia
-en3478	das Rätsel		borrador	ia
+en3478	das Puzzle, das Rätsel		borrador	ia
 en3479	der Schlafanzug		borrador	ia
 en3480	die Pyramide		borrador	ia
 en3481	die Qualifikation		borrador	ia
@@ -4133,7 +4133,7 @@ en4134	der Stein / der Kern		borrador	ia
 en4135	der Hocker		borrador	ia
 en4136	anhalten / die Haltestelle		borrador	ia
 en4137	der Laden		borrador	ia
-en4138	der Sturm		borrador	ia
+en4138	der Sturm, das Gewitter		borrador	ia
 en4139	stürmisch		borrador	ia
 en4140	die Geschichte		borrador	ia
 en4141	der Herd		borrador	ia
@@ -4427,7 +4427,7 @@ en4428	die Strumpfhose		borrador	ia
 en4429	bis / bis		borrador	ia
 en4430	die Zeit / stoppen		borrador	ia
 en4431	die Freizeit		borrador	ia
-en4432	der Fahrplan		borrador	ia
+en4432	der Stundenplan, der Fahrplan		borrador	ia
 en4433	die Dose		borrador	ia
 en4434	winzig		borrador	ia
 en4435	das Trinkgeld		borrador	ia
@@ -4452,7 +4452,7 @@ en4453	morgen		borrador	ia
 en4454	Morgen ist Dienstag.		borrador	ia
 en4455	der Ton		borrador	ia
 en4456	die Zunge		borrador	ia
-en4457	heute Abend / heute Abend		borrador	ia
+en4457	heute Abend		borrador	ia
 en4458	auch / zu		borrador	ia
 en4459	zu eng		borrador	ia
 en4460	das Werkzeug		borrador	ia
@@ -4470,7 +4470,7 @@ en4471	gesamt / die Summe		borrador	ia
 en4472	völlig		borrador	ia
 en4473	berühren		borrador	ia
 en4474	zäh		borrador	ia
-en4475	die Tour / bereisen		borrador	ia
+en4475	die Tour / besichtigen		borrador	ia
 en4476	der Reiseleiter		borrador	ia
 en4477	der Tourist		borrador	ia
 en4478	die Touristeninformation		borrador	ia
@@ -4560,7 +4560,7 @@ en4561	zweimal		borrador	ia
 en4562	der Zwilling		borrador	ia
 en4563	das Zweibettzimmer		borrador	ia
 en4564	zwei		borrador	ia
-en4565	Zwei Fahrkarten nach Boston, bitte.		borrador	ia
+en4565	Zwei Tickets nach Boston, bitte.		borrador	ia
 en4566	die Art / tippen		borrador	ia
 en4567	typisch		borrador	ia
 en4568	typischerweise		borrador	ia
@@ -4612,7 +4612,7 @@ en4613	unangenehm		borrador	ia
 en4614	unsicher		borrador	ia
 en4615	unordentlich		borrador	ia
 en4616	bis		borrador	ia
-en4617	ungewöhnlich / ungewöhnlich		borrador	ia
+en4617	ungewöhnlich		borrador	ia
 en4618	unwohl		borrador	ia
 en4619	oben / hinauf		borrador	ia
 en4620	bis zu		borrador	ia
@@ -4967,7 +4967,7 @@ en4969	das Jahr		borrador	ia
 en4970	gelb		borrador	ia
 en4971	ja		borrador	ia
 en4972	gestern		borrador	ia
-en4973	noch		borrador	ia
+en4973	noch, schon		borrador	ia
 en4974	das Yoga		borrador	ia
 en4975	der Joghurt		borrador	ia
 en4976	der Joghurt		borrador	ia

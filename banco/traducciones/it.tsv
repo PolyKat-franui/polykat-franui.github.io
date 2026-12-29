@@ -25,7 +25,7 @@ en0023	accompagnare		borrador	ia
 en0024	secondo		borrador	ia
 en0025	la fisarmonica		borrador	ia
 en0026	il conto, l'account		borrador	ia
-en0027	il commercialista		borrador	ia
+en0027	il contabile, il commercialista		borrador	ia
 en0028	il dolore		borrador	ia
 en0029	la chitarra acustica		borrador	ia
 en0030	attraverso / dall'altra parte		borrador	ia
@@ -143,7 +143,7 @@ en0141	qualcosa		borrador	ia
 en0142	Altro?		borrador	ia
 en0143	comunque		borrador	ia
 en0144	ovunque		borrador	ia
-en0145	a parte		borrador	ia
+en0145	separatamente, a parte		borrador	ia
 en0146	a parte		borrador	ia
 en0147	l'appartamento		borrador	ia
 en0148	il condominio		borrador	ia
@@ -178,7 +178,7 @@ en0176	il prefisso		borrador	ia
 en0177	l'Argentina		borrador	ia
 en0178	argentino / l'argentino		borrador	ia
 en0179	litigare		borrador	ia
-en0180	la lite		borrador	ia
+en0180	la lite, l'argomentazione		borrador	ia
 en0181	l'aritmetica		borrador	ia
 en0182	il braccio		borrador	ia
 en0183	la poltrona		borrador	ia
@@ -198,13 +198,13 @@ en0196	l'artista		borrador	ia
 en0197	artistico		borrador	ia
 en0198	così / come		borrador	ia
 en0199	tanto… quanto		borrador	ia
-en0200	vergognoso		borrador	ia
+en0200	che si vergogna, imbarazzato		borrador	ia
 en0201	l'Asia		borrador	ia
 en0202	chiedere		borrador	ia
 en0203	addormentato		borrador	ia
 en0204	l'asparago		borrador	ia
 en0205	l'aspirina		borrador	ia
-en0206	il commesso		borrador	ia
+en0206	il commesso, l'assistente		borrador	ia
 en0207	l'astronauta		borrador	ia
 en0208	a, in		borrador	ia
 en0209	all'inizio		borrador	ia
@@ -313,7 +313,7 @@ en0311	il tappetino da bagno		borrador	ia
 en0312	l'accappatoio		borrador	ia
 en0313	il bagno		borrador	ia
 en0314	la vasca da bagno		borrador	ia
-en0315	la batteria		borrador	ia
+en0315	la batteria, la pila		borrador	ia
 en0316	la battaglia		borrador	ia
 en0317	la baia		borrador	ia
 en0318	essere		borrador	ia
@@ -353,7 +353,7 @@ en0351	beige		borrador	ia
 en0352	belga / il belga		borrador	ia
 en0353	il Belgio		borrador	ia
 en0354	credere		borrador	ia
-en0355	la campana		borrador	ia
+en0355	la campana, il campanello		borrador	ia
 en0356	la pancia		borrador	ia
 en0357	appartenere		borrador	ia
 en0358	sotto		borrador	ia
@@ -366,7 +366,7 @@ en0364	oltre a		borrador	ia
 en0365	il migliore / meglio		borrador	ia
 en0366	migliore / meglio		borrador	ia
 en0367	tra / in mezzo		borrador	ia
-en0368	oltre / oltre		borrador	ia
+en0368	oltre		borrador	ia
 en0369	il bavaglino		borrador	ia
 en0370	la bicicletta		borrador	ia
 en0371	grande		borrador	ia
@@ -395,7 +395,7 @@ en0393	la mora		borrador	ia
 en0394	la lavagna		borrador	ia
 en0395	incolpare		borrador	ia
 en0396	insipido		borrador	ia
-en0397	vuoto		borrador	ia
+en0397	in bianco, vuoto		borrador	ia
 en0398	la coperta		borrador	ia
 en0399	il blazer		borrador	ia
 en0400	sanguinare		borrador	ia
@@ -474,7 +474,7 @@ en0472	brasiliano / il brasiliano		borrador	ia
 en0473	il pane		borrador	ia
 en0474	la pausa / rompere		borrador	ia
 en0475	guastarsi		borrador	ia
-en0476	finire la scuola		borrador	ia
+en0476	finire la scuola, lasciarsi		borrador	ia
 en0477	la colazione		borrador	ia
 en0478	la ricreazione		borrador	ia
 en0479	il respiro		borrador	ia
@@ -515,7 +515,7 @@ en0513	la lampadina		borrador	ia
 en0514	il toro		borrador	ia
 en0515	accidentato		borrador	ia
 en0516	il panino		borrador	ia
-en0517	il grappolo		borrador	ia
+en0517	il grappolo, il mazzo		borrador	ia
 en0518	il letto a castello		borrador	ia
 en0519	l'hamburger		borrador	ia
 en0520	bruciare		borrador	ia
@@ -540,7 +540,7 @@ en0538	comprare		borrador	ia
 en0539	l'acquirente		borrador	ia
 en0540	il ronzio / ronzare		borrador	ia
 en0541	da		borrador	ia
-en0542	per caso		borrador	ia
+en0542	per sbaglio, per caso		borrador	ia
 en0543	in aereo		borrador	ia
 en0544	a mano		borrador	ia
 en0545	via terra		borrador	ia
@@ -567,7 +567,7 @@ en0565	la gabbia		borrador	ia
 en0566	la torta		borrador	ia
 en0567	la calcolatrice		borrador	ia
 en0568	il calendario		borrador	ia
-en0569	il polpaccio		borrador	ia
+en0569	il vitello, il polpaccio		borrador	ia
 en0570	chiamare / la chiamata		borrador	ia
 en0571	Chiamate un'ambulanza!		borrador	ia
 en0572	richiamare		borrador	ia
@@ -2846,7 +2846,7 @@ en2845	lo specchio		borrador	ia
 en2846	infelice		borrador	ia
 en2847	perdere / la signorina		borrador	ia
 en2848	la chiamata persa		borrador	ia
-en2849	scomparso		borrador	ia
+en2849	scomparso, mancante		borrador	ia
 en2850	l'errore		borrador	ia
 en2851	le muffole		borrador	ia
 en2852	mescolare		borrador	ia
@@ -3145,7 +3145,7 @@ en3146	il proprietario		borrador	ia
 en3147	l'ossigeno		borrador	ia
 en3148	l'ostrica		borrador	ia
 en3149	lo strato di ozono		borrador	ia
-en3150	del pomeriggio		borrador	ia
+en3150	del pomeriggio, di sera		borrador	ia
 en3151	imballare		borrador	ia
 en3152	il pacco		borrador	ia
 en3153	il pacchetto		borrador	ia
@@ -3343,7 +3343,7 @@ en3344	il polo		borrador	ia
 en3345	la polizia		borrador	ia
 en3346	l'auto della polizia		borrador	ia
 en3347	il poliziotto		borrador	ia
-en3348	la questura		borrador	ia
+en3348	il commissariato, la questura		borrador	ia
 en3349	il poliziotto		borrador	ia
 en3350	la poliziotta		borrador	ia
 en3351	polacco / il polacco		borrador	ia
@@ -3473,7 +3473,7 @@ en3474	mettere via		borrador	ia
 en3475	posare		borrador	ia
 en3476	mettersi		borrador	ia
 en3477	spegnere		borrador	ia
-en3478	il rompicapo		borrador	ia
+en3478	il puzzle, il rompicapo		borrador	ia
 en3479	il pigiama		borrador	ia
 en3480	la piramide		borrador	ia
 en3481	la qualifica		borrador	ia
@@ -4133,7 +4133,7 @@ en4134	la pietra / il nocciolo		borrador	ia
 en4135	lo sgabello		borrador	ia
 en4136	fermare / la fermata		borrador	ia
 en4137	il negozio		borrador	ia
-en4138	la tempesta		borrador	ia
+en4138	la tempesta, il temporale		borrador	ia
 en4139	tempestoso		borrador	ia
 en4140	la storia		borrador	ia
 en4141	i fornelli		borrador	ia
@@ -4452,7 +4452,7 @@ en4453	domani		borrador	ia
 en4454	Domani è martedì.		borrador	ia
 en4455	il tono		borrador	ia
 en4456	la lingua		borrador	ia
-en4457	stasera / stasera		borrador	ia
+en4457	stasera		borrador	ia
 en4458	anche / troppo		borrador	ia
 en4459	troppo stretto		borrador	ia
 en4460	l'attrezzo		borrador	ia
@@ -4531,7 +4531,7 @@ en4532	la tuba		borrador	ia
 en4533	il tubo		borrador	ia
 en4534	il martedì		borrador	ia
 en4535	il tonno		borrador	ia
-en4536	il motivo		borrador	ia
+en4536	la melodia, il motivo		borrador	ia
 en4537	la galleria		borrador	ia
 en4538	il tacchino / la Turchia		borrador	ia
 en4539	turco / il turco		borrador	ia
@@ -4855,7 +4855,7 @@ en4856	Dov'è il bancomat più vicino?		borrador	ia
 en4857	Dov'è l'ospedale più vicino?		borrador	ia
 en4858	Dov'è la fermata della metro più vicina?		borrador	ia
 en4859	Dov'è la farmacia più vicina?		borrador	ia
-en4860	Dov'è la questura?		borrador	ia
+en4860	Dov'è il commissariato?		borrador	ia
 en4861	Dov'è l'ufficio postale?		borrador	ia
 en4862	Dove ci vediamo?		borrador	ia
 en4863	ovunque		borrador	ia
@@ -4967,7 +4967,7 @@ en4969	l'anno		borrador	ia
 en4970	giallo		borrador	ia
 en4971	sì		borrador	ia
 en4972	ieri		borrador	ia
-en4973	ancora		borrador	ia
+en4973	ancora, già		borrador	ia
 en4974	lo yoga		borrador	ia
 en4975	lo yogurt		borrador	ia
 en4976	lo yogurt		borrador	ia
