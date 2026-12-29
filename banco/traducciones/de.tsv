@@ -686,7 +686,7 @@ en0684	die Zellen		borrador	ia
 en0685	der Zement		borrador	ia
 en0686	der Cent		borrador	ia
 en0687	das Zentrum		borrador	ia
-en0688	Grad Celsius		borrador	ia
+en0688	das Grad Celsius		borrador	ia
 en0689	zentral		borrador	ia
 en0690	die Zentralheizung		borrador	ia
 en0691	das Zentrum		borrador	ia
@@ -695,7 +695,7 @@ en0693	die Keramik		borrador	ia
 en0694	die Frühstücksflocken		borrador	ia
 en0695	sicher		borrador	ia
 en0696	sicherlich		borrador	ia
-en0697	das Zeugnis		borrador	ia
+en0697	das Zeugnis, die Bescheinigung		borrador	ia
 en0698	die Kette		borrador	ia
 en0699	der Stuhl		borrador	ia
 en0700	die Kreide		borrador	ia
@@ -816,7 +816,7 @@ en0814	der Clown		borrador	ia
 en0815	übersüß		borrador	ia
 en0816	der Verein, der Club		borrador	ia
 en0817	ungeschickt		borrador	ia
-en0818	der Trainer		borrador	ia
+en0818	der Trainer, der Reisebus		borrador	ia
 en0819	die Kohle		borrador	ia
 en0820	grob		borrador	ia
 en0821	die Küste		borrador	ia
@@ -881,14 +881,14 @@ en0879	die Spülung		borrador	ia
 en0880	der Kondor		borrador	ia
 en0881	der Dirigent		borrador	ia
 en0882	der Kegel		borrador	ia
-en0883	die Konferenz		borrador	ia
+en0883	die Konferenz, die Tagung		borrador	ia
 en0884	selbstbewusst		borrador	ia
 en0885	bestätigen		borrador	ia
 en0886	verwirrt		borrador	ia
 en0887	verwirrend		borrador	ia
 en0888	Herzlichen Glückwunsch!		borrador	ia
 en0889	verbinden		borrador	ia
-en0890	der Anschluss		borrador	ia
+en0890	die Verbindung, der Anschluss		borrador	ia
 en0891	erwägen, berücksichtigen		borrador	ia
 en0892	bestehen		borrador	ia
 en0893	der Konsonant		borrador	ia
@@ -986,7 +986,7 @@ en0984	verrückt		borrador	ia
 en0985	cremefarben / die Sahne, die Creme		borrador	ia
 en0986	die Sahnetorte		borrador	ia
 en0987	cremig		borrador	ia
-en0988	erschaffen		borrador	ia
+en0988	schaffen, erschaffen		borrador	ia
 en0989	kreativ		borrador	ia
 en0990	das Lebewesen		borrador	ia
 en0991	der Kredit		borrador	ia
@@ -1000,12 +1000,12 @@ en0998	Kroatien		borrador	ia
 en0999	kroatisch / das Kroatisch		borrador	ia
 en1000	das Krokodil		borrador	ia
 en1001	das Croissant		borrador	ia
-en1002	die Ernte		borrador	ia
+en1002	die Feldfrucht, die Ernte		borrador	ia
 en1003	das Kreuz / überqueren		borrador	ia
 en1004	durchstreichen		borrador	ia
 en1005	Überqueren Sie die Straße.		borrador	ia
 en1006	kreuzförmig		borrador	ia
-en1007	der Übergang		borrador	ia
+en1007	der Fußgängerüberweg, der Übergang		borrador	ia
 en1008	die Kreuzung		borrador	ia
 en1009	die Krähe		borrador	ia
 en1010	die Menschenmenge		borrador	ia
@@ -1057,7 +1057,7 @@ en1055	der Radfahrer		borrador	ia
 en1056	der Zylinder		borrador	ia
 en1057	tschechisch / das Tschechisch		borrador	ia
 en1058	der Papa		borrador	ia
-en1059	täglich / täglich		borrador	ia
+en1059	täglich		borrador	ia
 en1060	die Milchprodukte		borrador	ia
 en1061	der Schaden / beschädigen		borrador	ia
 en1062	beschädigt		borrador	ia
@@ -1095,7 +1095,7 @@ en1093	der Hirsch		borrador	ia
 en1094	verteidigen		borrador	ia
 en1095	definitiv		borrador	ia
 en1096	der Abschluss		borrador	ia
-en1097	die Grad		borrador	ia
+en1097	die Grade		borrador	ia
 en1098	die Verspätung / verzögern		borrador	ia
 en1099	verspätet		borrador	ia
 en1100	löschen		borrador	ia
@@ -1112,10 +1112,10 @@ en1110	das Deo		borrador	ia
 en1111	abfahren		borrador	ia
 en1112	die Abteilung		borrador	ia
 en1113	das Kaufhaus		borrador	ia
-en1114	die Abfahrt		borrador	ia
+en1114	die Abfahrt, der Abflug		borrador	ia
 en1115	der Abflug		borrador	ia
 en1116	abhängen		borrador	ia
-en1117	die Anzahlung		borrador	ia
+en1117	die Anzahlung, die Kaution		borrador	ia
 en1118	deprimiert		borrador	ia
 en1119	beschreiben		borrador	ia
 en1120	die Beschreibung		borrador	ia
@@ -1165,7 +1165,7 @@ en1163	der Direktor		borrador	ia
 en1164	der Schmutz		borrador	ia
 en1165	schmutzig		borrador	ia
 en1166	behindert		borrador	ia
-en1167	widersprechen		borrador	ia
+en1167	anderer Meinung sein		borrador	ia
 en1168	verschwinden		borrador	ia
 en1169	enttäuschen		borrador	ia
 en1170	enttäuscht		borrador	ia
@@ -1185,7 +1185,7 @@ en1183	das Gericht, der Teller		borrador	ia
 en1184	die Spülmaschine		borrador	ia
 en1185	die Diskette		borrador	ia
 en1186	nicht mögen		borrador	ia
-en1187	die Anzeige / zeigen		borrador	ia
+en1187	die Ausstellung, die Anzeige / ausstellen, anzeigen		borrador	ia
 en1188	die Entfernung		borrador	ia
 en1189	der Bezirk		borrador	ia
 en1190	stören		borrador	ia
@@ -1390,7 +1390,7 @@ en1388	enden		borrador	ia
 en1389	vom Aussterben bedroht		borrador	ia
 en1390	der Feind		borrador	ia
 en1391	die Energie		borrador	ia
-en1392	besetzt		borrador	ia
+en1392	besetzt, verlobt		borrador	ia
 en1393	der Motor		borrador	ia
 en1394	der Ingenieur		borrador	ia
 en1395	das Ingenieurwesen		borrador	ia
@@ -1428,7 +1428,7 @@ en1426	der Abend		borrador	ia
 en1427	das Ereignis		borrador	ia
 en1428	jemals		borrador	ia
 en1429	jeder		borrador	ia
-en1430	jeder		borrador	ia
+en1430	alle, jeder		borrador	ia
 en1431	alle		borrador	ia
 en1432	alles		borrador	ia
 en1433	Alles war sehr lecker.		borrador	ia
@@ -1553,7 +1553,7 @@ en1551	fünfzigste		borrador	ia
 en1552	fünfzig		borrador	ia
 en1553	die Feige		borrador	ia
 en1554	der Kampf / kämpfen		borrador	ia
-en1555	die Zahl		borrador	ia
+en1555	die Zahl, die Figur		borrador	ia
 en1556	die Datei, die Akte		borrador	ia
 en1557	philippinisch / der Philippiner		borrador	ia
 en1558	füllen		borrador	ia
@@ -1610,7 +1610,7 @@ en1608	der Geschmack		borrador	ia
 en1609	flexibel		borrador	ia
 en1610	der Flug		borrador	ia
 en1611	die Flip-Flops		borrador	ia
-en1612	schwimmen		borrador	ia
+en1612	treiben, schweben		borrador	ia
 en1613	die Überschwemmung / überschwemmen		borrador	ia
 en1614	der Boden / der Stock		borrador	ia
 en1615	der Blumenladen		borrador	ia
@@ -1673,7 +1673,7 @@ en1671	Frankreich		borrador	ia
 en1672	die Sommersprosse		borrador	ia
 en1673	die Sommersprossen		borrador	ia
 en1674	frei / kostenlos		borrador	ia
-en1675	gefrieren		borrador	ia
+en1675	gefrieren, einfrieren		borrador	ia
 en1676	der Gefrierschrank		borrador	ia
 en1677	eiskalt		borrador	ia
 en1678	französisch / das Französisch		borrador	ia
@@ -1683,7 +1683,7 @@ en1681	frisch		borrador	ia
 en1682	die Frischmilch		borrador	ia
 en1683	der Freitag		borrador	ia
 en1684	der Kühlschrank		borrador	ia
-en1685	gebraten		borrador	ia
+en1685	gebraten, frittiert		borrador	ia
 en1686	das Spiegelei		borrador	ia
 en1687	der Freund		borrador	ia
 en1688	freundlich		borrador	ia
@@ -1701,7 +1701,7 @@ en1699	tiefgefroren		borrador	ia
 en1700	das Obst		borrador	ia
 en1701	der Fruchtsaft		borrador	ia
 en1702	frustriert		borrador	ia
-en1703	braten		borrador	ia
+en1703	braten, frittieren		borrador	ia
 en1704	die Pfanne		borrador	ia
 en1705	der Kraftstoff		borrador	ia
 en1706	voll		borrador	ia
@@ -1719,10 +1719,10 @@ en1717	die Möbel		borrador	ia
 en1718	das Möbelgeschäft		borrador	ia
 en1719	pelzig		borrador	ia
 en1720	weiter / weitere		borrador	ia
-en1721	am weitesten		borrador	ia
+en1721	am weitesten entfernt		borrador	ia
 en1722	die Zukunft / zukünftig		borrador	ia
 en1723	flaumig		borrador	ia
-en1724	gewinnen		borrador	ia
+en1724	gewinnen, zunehmen		borrador	ia
 en1725	der Sturm		borrador	ia
 en1726	die Galerie		borrador	ia
 en1727	das Spiel		borrador	ia
@@ -1968,7 +1968,7 @@ en1966	schwer		borrador	ia
 en1967	das Hebräisch		borrador	ia
 en1968	der Igel		borrador	ia
 en1969	die Ferse / der Absatz		borrador	ia
-en1970	die Höhe		borrador	ia
+en1970	die Höhe, die Größe		borrador	ia
 en1971	der Hubschrauber		borrador	ia
 en1972	hallo		borrador	ia
 en1973	Hallo, ich bin dein neuer Nachbar.		borrador	ia
@@ -2014,7 +2014,7 @@ en2012	das Hindi		borrador	ia
 en2013	die Hüfte		borrador	ia
 en2014	der Hip-Hop		borrador	ia
 en2015	das Nilpferd		borrador	ia
-en2016	einstellen / die Miete		borrador	ia
+en2016	mieten, einstellen / die Miete		borrador	ia
 en2017	sein, seine / seiner		borrador	ia
 en2018	historisch		borrador	ia
 en2019	geschichtlich		borrador	ia
@@ -2345,7 +2345,7 @@ en2344	die Tinte		borrador	ia
 en2345	die Anfrage		borrador	ia
 en2346	das Insekt		borrador	ia
 en2347	drinnen / das Innere / in		borrador	ia
-en2348	bestehen		borrador	ia
+en2348	bestehen (auf)		borrador	ia
 en2349	die Einlegesohle		borrador	ia
 en2350	installieren		borrador	ia
 en2351	stattdessen		borrador	ia
@@ -2358,7 +2358,7 @@ en2357	beabsichtigen		borrador	ia
 en2358	das Interesse		borrador	ia
 en2359	interessiert		borrador	ia
 en2360	interessant		borrador	ia
-en2361	mittelstufig		borrador	ia
+en2361	Mittelstufen-		borrador	ia
 en2362	international		borrador	ia
 en2363	das Internet		borrador	ia
 en2364	unterbrechen		borrador	ia

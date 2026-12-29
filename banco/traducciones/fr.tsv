@@ -699,7 +699,7 @@ en0697	le certificat		borrador	ia
 en0698	la chaîne		borrador	ia
 en0699	la chaise		borrador	ia
 en0700	la craie		borrador	ia
-en0701	stimulant		borrador	ia
+en0701	difficile, stimulant		borrador	ia
 en0702	le champagne		borrador	ia
 en0703	le champion		borrador	ia
 en0704	le championnat		borrador	ia
@@ -724,7 +724,7 @@ en0722	bon marché		borrador	ia
 en0723	tricher		borrador	ia
 en0724	l'addition / vérifier		borrador	ia
 en0725	s'enregistrer		borrador	ia
-en0726	régler la note		borrador	ia
+en0726	quitter l'hôtel, régler la note		borrador	ia
 en0727	l'enregistrement		borrador	ia
 en0728	le comptoir d'enregistrement		borrador	ia
 en0729	à carreaux		borrador	ia
@@ -816,7 +816,7 @@ en0814	le clown		borrador	ia
 en0815	écœurant		borrador	ia
 en0816	le club		borrador	ia
 en0817	maladroit		borrador	ia
-en0818	l'entraîneur		borrador	ia
+en0818	l'entraîneur, l'autocar		borrador	ia
 en0819	le charbon		borrador	ia
 en0820	grossier		borrador	ia
 en0821	la côte		borrador	ia
@@ -881,14 +881,14 @@ en0879	l'après-shampoing		borrador	ia
 en0880	le condor		borrador	ia
 en0881	le chef d'orchestre		borrador	ia
 en0882	le cône		borrador	ia
-en0883	la conférence		borrador	ia
+en0883	le congrès, la conférence		borrador	ia
 en0884	sûr de soi		borrador	ia
 en0885	confirmer		borrador	ia
 en0886	perplexe		borrador	ia
 en0887	déroutant		borrador	ia
 en0888	Félicitations !		borrador	ia
 en0889	connecter		borrador	ia
-en0890	la correspondance		borrador	ia
+en0890	la connexion, la correspondance		borrador	ia
 en0891	considérer		borrador	ia
 en0892	consister		borrador	ia
 en0893	la consonne		borrador	ia
@@ -1000,7 +1000,7 @@ en0998	la Croatie		borrador	ia
 en0999	croate / le croate		borrador	ia
 en1000	le crocodile		borrador	ia
 en1001	le croissant		borrador	ia
-en1002	la récolte		borrador	ia
+en1002	la culture, la récolte		borrador	ia
 en1003	la croix / traverser		borrador	ia
 en1004	barrer		borrador	ia
 en1005	Traversez la rue.		borrador	ia
@@ -1093,7 +1093,7 @@ en1091	décorer		borrador	ia
 en1092	profond / profondément		borrador	ia
 en1093	le cerf		borrador	ia
 en1094	défendre		borrador	ia
-en1095	absolument		borrador	ia
+en1095	certainement, absolument		borrador	ia
 en1096	le diplôme		borrador	ia
 en1097	les degrés		borrador	ia
 en1098	le retard / retarder		borrador	ia
@@ -1115,7 +1115,7 @@ en1113	le grand magasin		borrador	ia
 en1114	le départ		borrador	ia
 en1115	les départs		borrador	ia
 en1116	dépendre		borrador	ia
-en1117	la caution		borrador	ia
+en1117	la caution, l'acompte		borrador	ia
 en1118	déprimé		borrador	ia
 en1119	décrire		borrador	ia
 en1120	la description		borrador	ia
@@ -1185,7 +1185,7 @@ en1183	le plat		borrador	ia
 en1184	le lave-vaisselle		borrador	ia
 en1185	le disque		borrador	ia
 en1186	ne pas aimer		borrador	ia
-en1187	l'affichage / afficher		borrador	ia
+en1187	l'exposition, l'affichage / exposer, afficher		borrador	ia
 en1188	la distance		borrador	ia
 en1189	le quartier		borrador	ia
 en1190	déranger		borrador	ia
@@ -1390,7 +1390,7 @@ en1388	finir par		borrador	ia
 en1389	menacé d'extinction		borrador	ia
 en1390	l'ennemi		borrador	ia
 en1391	l'énergie		borrador	ia
-en1392	occupé (ligne)		borrador	ia
+en1392	occupé (ligne), fiancé		borrador	ia
 en1393	le moteur		borrador	ia
 en1394	l'ingénieur		borrador	ia
 en1395	l'ingénierie		borrador	ia
@@ -1553,7 +1553,7 @@ en1551	cinquantième		borrador	ia
 en1552	cinquante		borrador	ia
 en1553	la figue		borrador	ia
 en1554	la bagarre / se battre		borrador	ia
-en1555	le chiffre		borrador	ia
+en1555	le chiffre, la figure		borrador	ia
 en1556	le fichier, le dossier		borrador	ia
 en1557	philippin / le Philippin		borrador	ia
 en1558	remplir		borrador	ia
@@ -1726,7 +1726,7 @@ en1724	gagner		borrador	ia
 en1725	le coup de vent		borrador	ia
 en1726	la galerie		borrador	ia
 en1727	le jeu		borrador	ia
-en1728	l'écart		borrador	ia
+en1728	le trou, l'écart		borrador	ia
 en1729	le garage		borrador	ia
 en1730	le jardin		borrador	ia
 en1731	l'ail		borrador	ia
@@ -1786,7 +1786,7 @@ en1784	aller		borrador	ia
 en1785	va-t'en !		borrador	ia
 en1786	opter pour		borrador	ia
 en1787	aller faire un jogging		borrador	ia
-en1788	sonner		borrador	ia
+en1788	sonner, exploser		borrador	ia
 en1789	continuer		borrador	ia
 en1790	sortir		borrador	ia
 en1791	Passez le feu.		borrador	ia
@@ -1807,7 +1807,7 @@ en1805	doré		borrador	ia
 en1806	le poisson rouge		borrador	ia
 en1807	le golf		borrador	ia
 en1808	bon		borrador	ia
-en1809	bon après-midi		borrador	ia
+en1809	bonjour		borrador	ia
 en1810	Bonjour.		borrador	ia
 en1811	Bonsoir.		borrador	ia
 en1812	Beau travail !		borrador	ia
@@ -1968,7 +1968,7 @@ en1966	lourd		borrador	ia
 en1967	l'hébreu		borrador	ia
 en1968	le hérisson		borrador	ia
 en1969	le talon		borrador	ia
-en1970	la hauteur		borrador	ia
+en1970	la hauteur, la taille		borrador	ia
 en1971	l'hélicoptère		borrador	ia
 en1972	bonjour		borrador	ia
 en1973	Bonjour, je suis ton nouveau voisin.		borrador	ia
@@ -2014,7 +2014,7 @@ en2012	l'hindi		borrador	ia
 en2013	la hanche		borrador	ia
 en2014	le hip-hop		borrador	ia
 en2015	l'hippopotame		borrador	ia
-en2016	embaucher / la location		borrador	ia
+en2016	louer, embaucher / la location		borrador	ia
 en2017	son, sa, ses / le sien		borrador	ia
 en2018	historique		borrador	ia
 en2019	historique		borrador	ia
