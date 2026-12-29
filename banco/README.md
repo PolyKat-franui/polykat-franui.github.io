@@ -55,8 +55,9 @@ el repaso no reemplaza a una persona nativa.
 | 1 (2026-12-25) | `rango_1000` 1 a 500 | `repasos/lote-01.tsv` |
 | 2 (2026-12-25) | `rango_1000` 501 a 1.000 (498 palabras) | `repasos/lote-02.tsv` |
 | 3 (2026-12-25) | Sin `rango_1000`, por nivel y luego por `id`: 202 de Pre-A1 y 298 de A1 | `repasos/lote-03.tsv` |
+| 4 (2026-12-26) | Lo que sigue: 29 de A1 y 471 de A2 (hasta el `id` en2830) | `repasos/lote-04.tsv` |
 
-El lote 4 sigue desde ahí: 29 de A1 que faltan y luego A2.
+El lote 5 sigue desde ahí: 271 de A2 que faltan y luego B1.
 
 - Una misma traducción no se repite por cada tipo gramatical (`dónde / donde`, no 4 veces).
 - «,» separa opciones del mismo uso; « / » separa usos distintos.

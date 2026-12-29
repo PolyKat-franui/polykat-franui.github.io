@@ -138,7 +138,7 @@ en0136	ansioso		borrador	ia
 en0137	algún, cualquier / alguno		borrador	ia
 en0138	alguien		borrador	ia
 en0139	ya no		borrador	ia
-en0140	alguien		borrador	ia
+en0140	alguien, cualquiera		borrador	ia
 en0141	algo		borrador	ia
 en0142	¿Algo más?		borrador	ia
 en0143	de todos modos		borrador	ia
@@ -375,7 +375,7 @@ en0373	el bikini		borrador	ia
 en0374	bilingüe		borrador	ia
 en0375	la cuenta		borrador	ia
 en0376	mil millones		borrador	ia
-en0377	el basurero		borrador	ia
+en0377	el cubo de basura, el basurero		borrador	ia
 en0378	la carpeta		borrador	ia
 en0379	la biografía		borrador	ia
 en0380	la biología		borrador	ia
@@ -385,7 +385,7 @@ en0383	el certificado de nacimiento		borrador	ia
 en0384	el cumpleaños		borrador	ia
 en0385	la torta de cumpleaños		borrador	ia
 en0386	la galleta		borrador	ia
-en0387	el poco		borrador	ia
+en0387	el pedacito, el poquito		borrador	ia
 en0388	morder		borrador	ia
 en0389	amargo		borrador	ia
 en0390	negro / el negro		borrador	ia
@@ -545,13 +545,13 @@ en0543	por avión		borrador	ia
 en0544	a mano		borrador	ia
 en0545	por tierra		borrador	ia
 en0546	por error		borrador	ia
-en0547	solo		borrador	ia
+en0547	yo solo, por mi cuenta		borrador	ia
 en0548	por el nombre		borrador	ia
 en0549	por correo		borrador	ia
 en0550	en tren		borrador	ia
 en0551	por carretera		borrador	ia
 en0552	por mar		borrador	ia
-en0553	solo		borrador	ia
+en0553	tú solo, por tu cuenta		borrador	ia
 en0554	¡chao!		borrador	ia
 en0555	Chao.		borrador	ia
 en0556	el taxi		borrador	ia
@@ -737,7 +737,7 @@ en0735	el queso		borrador	ia
 en0736	el sándwich de queso		borrador	ia
 en0737	el guepardo		borrador	ia
 en0738	el chef		borrador	ia
-en0739	el farmacéutico		borrador	ia
+en0739	el farmacéutico, la farmacia		borrador	ia
 en0740	la química		borrador	ia
 en0741	el cheque		borrador	ia
 en0742	la cereza		borrador	ia
@@ -861,7 +861,7 @@ en0859	la comunicación		borrador	ia
 en0860	la empresa		borrador	ia
 en0861	comparar		borrador	ia
 en0862	competir		borrador	ia
-en0863	la competencia		borrador	ia
+en0863	la competición, la competencia		borrador	ia
 en0864	el competidor		borrador	ia
 en0865	quejarse		borrador	ia
 en0866	la queja		borrador	ia
@@ -905,7 +905,7 @@ en0903	la conversación		borrador	ia
 en0904	convencer		borrador	ia
 en0905	el cocinero / cocinar		borrador	ia
 en0906	cocinado		borrador	ia
-en0907	la cocina		borrador	ia
+en0907	la cocina (el aparato)		borrador	ia
 en0908	la galleta		borrador	ia
 en0909	la cocina		borrador	ia
 en0910	genial, fresco / ¡genial! / enfriar		borrador	ia
@@ -960,7 +960,7 @@ en0958	¿Podría deletrearlo, por favor?		borrador	ia
 en0959	¿Podría parar aquí, por favor?		borrador	ia
 en0960	¿Me podría guardar el equipaje?		borrador	ia
 en0961	¿Me podría llevar al aeropuerto, por favor?		borrador	ia
-en0962	¿Me podría avisar dónde bajarme?		borrador	ia
+en0962	¿Me podría avisar cuándo bajarme?		borrador	ia
 en0963	¿Puedes apagar la luz, por favor?		borrador	ia
 en0964	¿Puedes bajar la música, por favor?		borrador	ia
 en0965	¿Me lo podría escribir, por favor?		borrador	ia
@@ -1136,7 +1136,7 @@ en1134	marcar		borrador	ia
 en1135	marcar		borrador	ia
 en1136	el dialecto		borrador	ia
 en1137	el rombo		borrador	ia
-en1138	la agenda		borrador	ia
+en1138	el diario, la agenda		borrador	ia
 en1139	el diccionario		borrador	ia
 en1140	no (pasado)		borrador	ia
 en1141	morir		borrador	ia
@@ -1198,7 +1198,7 @@ en1196	mareado		borrador	ia
 en1197	el DJ		borrador	ia
 en1198	hacer / (auxiliar)		borrador	ia
 en1199	¿Necesito receta?		borrador	ia
-en1200	¿Necesito pedir hora?		borrador	ia
+en1200	¿Necesito pedir una cita?		borrador	ia
 en1201	¿Necesito paraguas?		borrador	ia
 en1202	¿Necesito reservar con anticipación?		borrador	ia
 en1203	¿Tengo que reservar la clase?		borrador	ia
@@ -1554,7 +1554,7 @@ en1552	cincuenta		borrador	ia
 en1553	el higo		borrador	ia
 en1554	la pelea / pelear		borrador	ia
 en1555	la cifra		borrador	ia
-en1556	el archivo		borrador	ia
+en1556	el archivo, la carpeta		borrador	ia
 en1557	filipino / el filipino		borrador	ia
 en1558	llenar		borrador	ia
 en1559	rellenar		borrador	ia
@@ -1576,7 +1576,7 @@ en1574	Finlandia		borrador	ia
 en1575	finlandés / el finlandés		borrador	ia
 en1576	el fuego		borrador	ia
 en1577	los bomberos		borrador	ia
-en1578	el carro de bomberos		borrador	ia
+en1578	el camión de bomberos, el carro de bomberos		borrador	ia
 en1579	el bombero		borrador	ia
 en1580	el cuartel de bomberos		borrador	ia
 en1581	el bombero		borrador	ia
@@ -1686,7 +1686,7 @@ en1684	el refrigerador		borrador	ia
 en1685	frito		borrador	ia
 en1686	el huevo frito		borrador	ia
 en1687	el amigo		borrador	ia
-en1688	amable		borrador	ia
+en1688	simpático, amable		borrador	ia
 en1689	la amistad		borrador	ia
 en1690	las papas fritas		borrador	ia
 en1691	asustar		borrador	ia
@@ -1986,7 +1986,7 @@ en1984	la hierba aromática		borrador	ia
 en1985	las hierbas		borrador	ia
 en1986	aquí		borrador	ia
 en1987	Aquí está mi currículum.		borrador	ia
-en1988	Aquí está mi carnet.		borrador	ia
+en1988	Aquí está mi documento de identidad.		borrador	ia
 en1989	Aquí está mi pasaporte.		borrador	ia
 en1990	Aquí tiene su cambio.		borrador	ia
 en1991	el héroe		borrador	ia
@@ -2066,15 +2066,15 @@ en2065	cómo		borrador	ia
 en2066	¿Cómo te va?		borrador	ia
 en2067	¿Cómo estás?		borrador	ia
 en2068	¿Cómo llego a la estación?		borrador	ia
-en2069	¿Cómo se conocieron?		borrador	ia
+en2069	¿De dónde se conocen?		borrador	ia
 en2070	¿Cómo se escribe?		borrador	ia
 en2071	¿Cómo se escribe tu nombre?		borrador	ia
 en2072	¿Qué tan lejos está?		borrador	ia
 en2073	cuánto tiempo		borrador	ia
-en2074	¿Cuánto se demora a pie?		borrador	ia
-en2075	¿Cuánto se demora?		borrador	ia
+en2074	¿Cuánto se tarda a pie?		borrador	ia
+en2075	¿Cuánto se tarda?		borrador	ia
 en2076	¿Desde cuándo tiene estos síntomas?		borrador	ia
-en2077	¿Cuánto se demora en llegar?		borrador	ia
+en2077	¿Cuánto tarda en llegar?		borrador	ia
 en2078	¿Cuánto tiempo va a tardar?		borrador	ia
 en2079	cuántos, cuántas		borrador	ia
 en2080	¿Cuántos dormitorios tiene?		borrador	ia
@@ -2113,7 +2113,7 @@ en2112	Hungría		borrador	ia
 en2113	el hambre		borrador	ia
 en2114	hambriento		borrador	ia
 en2115	la caza		borrador	ia
-en2116	apurarse		borrador	ia
+en2116	darse prisa, apurarse		borrador	ia
 en2117	doler, herir		borrador	ia
 en2118	el esposo		borrador	ia
 en2119	yo		borrador	ia
@@ -2123,7 +2123,7 @@ en2122	Vengo de Chile.		borrador	ia
 en2123	No me siento bien.		borrador	ia
 en2124	No me gusta el color.		borrador	ia
 en2125	No entiendo la pregunta.		borrador	ia
-en2126	no entiendo		borrador	ia
+en2126	No entiendo.		borrador	ia
 en2127	Reprobé el examen.		borrador	ia
 en2128	Hoy me siento mejor.		borrador	ia
 en2129	Estoy mareado.		borrador	ia
@@ -2133,7 +2133,7 @@ en2132	Me llevo bien con él.		borrador	ia
 en2133	Me levanto a las siete.		borrador	ia
 en2134	Salgo a correr todas las mañanas.		borrador	ia
 en2135	Me acuesto a las once.		borrador	ia
-en2136	Me saqué una buena nota.		borrador	ia
+en2136	Saqué una buena nota.		borrador	ia
 en2137	Odio el frío.		borrador	ia
 en2138	Tengo tos.		borrador	ia
 en2139	Tengo fiebre.		borrador	ia
@@ -2143,7 +2143,7 @@ en2142	Tengo una reunión a las diez.		borrador	ia
 en2143	Tengo una reserva a nombre de Ana.		borrador	ia
 en2144	Me duele la garganta.		borrador	ia
 en2145	Me duele el estómago.		borrador	ia
-en2146	Tengo hora a las diez.		borrador	ia
+en2146	Tengo una cita a las diez.		borrador	ia
 en2147	Tengo una cita a las tres.		borrador	ia
 en2148	Mañana tengo un examen.		borrador	ia
 en2149	Mañana tengo una entrevista.		borrador	ia
@@ -2203,11 +2203,11 @@ en2202	Quisiera teñirme el pelo.		borrador	ia
 en2203	Quisiera cambiar unos dólares.		borrador	ia
 en2204	Me gustaría invitarte a cenar.		borrador	ia
 en2205	Quisiera inscribirme en el gimnasio.		borrador	ia
-en2206	Quisiera pedir una hora para un corte de pelo.		borrador	ia
+en2206	Quisiera pedir una cita para un corte de pelo.		borrador	ia
 en2207	Quisiera pedir una cita.		borrador	ia
 en2208	Quisiera abrir una cuenta bancaria.		borrador	ia
-en2209	Quisiera arrendar una bicicleta.		borrador	ia
-en2210	Quisiera arrendar un auto.		borrador	ia
+en2209	Quisiera alquilar una bicicleta.		borrador	ia
+en2210	Quisiera alquilar un auto.		borrador	ia
 en2211	Quiero devolver esto.		borrador	ia
 en2212	Quisiera enviar esta carta a Chile.		borrador	ia
 en2213	Quisiera retirar dinero.		borrador	ia
@@ -2220,7 +2220,7 @@ en2219	Te llamo más tarde.		borrador	ia
 en2220	Lo reviso y te aviso.		borrador	ia
 en2221	Para mí, la sopa, por favor.		borrador	ia
 en2222	Te aviso.		borrador	ia
-en2223	Le comunico.		borrador	ia
+en2223	Le paso la llamada.		borrador	ia
 en2224	Nos vemos ahí.		borrador	ia
 en2225	Te mando un correo.		borrador	ia
 en2226	Hoy te mando el informe.		borrador	ia
@@ -2581,7 +2581,7 @@ en2580	poner		borrador	ia
 en2581	poner la mesa		borrador	ia
 en2582	las capas		borrador	ia
 en2583	la escala		borrador	ia
-en2584	flojo		borrador	ia
+en2584	perezoso, flojo		borrador	ia
 en2585	guiar		borrador	ia
 en2586	el líder		borrador	ia
 en2587	la hoja		borrador	ia
@@ -2714,7 +2714,7 @@ en2713	la lotería		borrador	ia
 en2714	fuerte		borrador	ia
 en2715	en voz alta		borrador	ia
 en2716	amar / el amor		borrador	ia
-en2717	encantador		borrador	ia
+en2717	encantador, precioso		borrador	ia
 en2718	bajo		borrador	ia
 en2719	la suerte		borrador	ia
 en2720	afortunado		borrador	ia
@@ -4782,14 +4782,14 @@ en4783	¿Cuáles son tus pasatiempos?		borrador	ia
 en4784	¿Qué planes tienes para el fin de semana?		borrador	ia
 en4785	¿Qué día es hoy?		borrador	ia
 en4786	¿A qué te dedicas?		borrador	ia
-en4787	¿Qué haces?		borrador	ia
+en4787	¿En qué trabajas?		borrador	ia
 en4788	¿Qué te gusta hacer?		borrador	ia
 en4789	¿Qué me recomienda?		borrador	ia
 en4790	¿Qué documentos necesito?		borrador	ia
 en4791	¿Qué significa eso?		borrador	ia
 en4792	¿Qué significa esta palabra?		borrador	ia
 en4793	¿Qué has hecho últimamente?		borrador	ia
-en4794	¿Cómo te llamo?		borrador	ia
+en4794	¿Cómo quieres que te llame?		borrador	ia
 en4795	¿A qué hora cierran?		borrador	ia
 en4796	¿A qué hora sales del trabajo?		borrador	ia
 en4797	¿A qué hora te levantas?		borrador	ia
@@ -4801,7 +4801,7 @@ en4802	¿A qué hora sale el vuelo?		borrador	ia
 en4803	¿A qué hora sale el tren?		borrador	ia
 en4804	¿A qué hora hay que dejar la habitación?		borrador	ia
 en4805	¿A qué hora te viene bien?		borrador	ia
-en4806	¿qué hora es?		borrador	ia
+en4806	¿Qué hora es?		borrador	ia
 en4807	¿A qué hora pasa el último bus?		borrador	ia
 en4808	¿A qué hora es la clase?		borrador	ia
 en4809	¿A qué hora es la reunión?		borrador	ia
