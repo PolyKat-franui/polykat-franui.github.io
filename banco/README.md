@@ -61,8 +61,9 @@ el repaso no reemplaza a una persona nativa.
 | 7 (2026-12-29) | Lo que sigue: 500 de B1 (hasta el `id` en3953) | `repasos/lote-07.tsv` |
 | 8 (2026-12-31) | Lo que sigue: 277 de B1 (con eso B1 queda completo) y 223 sin nivel (hasta el `id` en0906) | `repasos/lote-08.tsv` |
 | 9 (2026-12-31) | Lo que sigue: 500 sin nivel (hasta el `id` en3039) | `repasos/lote-09.tsv` |
+| 10 (2026-12-31) | Las últimas 498 sin nivel (hasta el `id` en4998) | `repasos/lote-10.tsv` |
 
-El lote 10 es el último: las 498 que quedan sin nivel.
+Con el lote 10 quedaron repasadas las 4.996 palabras. Falta que una persona nativa revise cada idioma.
 
 - Una misma traducción no se repite por cada tipo gramatical (`dónde / donde`, no 4 veces).
 - «,» separa opciones del mismo uso; « / » separa usos distintos.
