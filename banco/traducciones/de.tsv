@@ -763,7 +763,7 @@ en0761	die Pommes		borrador	ia
 en0762	die Schokolade		borrador	ia
 en0763	die Wahl		borrador	ia
 en0764	der Chor		borrador	ia
-en0765	ersticken		borrador	ia
+en0765	sich verschlucken, ersticken		borrador	ia
 en0766	wählen		borrador	ia
 en0767	hacken		borrador	ia
 en0768	das Schneidebrett		borrador	ia
@@ -4197,7 +4197,7 @@ en4198	der Sonnenaufgang		borrador	ia
 en4199	der Sonnenuntergang		borrador	ia
 en4200	der Sonnenschein		borrador	ia
 en4201	der Supermarkt		borrador	ia
-en4202	das Abendbrot		borrador	ia
+en4202	das Abendessen, das Abendbrot		borrador	ia
 en4203	die Versorgung, das Angebot		borrador	ia
 en4204	die Unterstützung / unterstützen		borrador	ia
 en4205	der Anhänger		borrador	ia
@@ -4257,7 +4257,7 @@ en4258	sich kümmern um		borrador	ia
 en4259	Pass auf dich auf.		borrador	ia
 en4260	Sport treiben		borrador	ia
 en4261	Nehmen Sie es nach dem Essen.		borrador	ia
-en4262	ausziehen		borrador	ia
+en4262	ausziehen, abheben		borrador	ia
 en4263	Nehmen Sie zweimal täglich eine Tablette.		borrador	ia
 en4264	teilnehmen		borrador	ia
 en4265	stattfinden		borrador	ia
@@ -4290,7 +4290,7 @@ en4291	der Lehrer		borrador	ia
 en4292	das Team		borrador	ia
 en4293	die Träne / zerreißen		borrador	ia
 en4294	der Teelöffel		borrador	ia
-en4295	die Technik		borrador	ia
+en4295	die Technologie, die Technik		borrador	ia
 en4296	der Teddy		borrador	ia
 en4297	die Zähne		borrador	ia
 en4298	das Telefon		borrador	ia
@@ -4306,7 +4306,7 @@ en4307	der Tennisspieler		borrador	ia
 en4308	der Tennisschläger		borrador	ia
 en4309	das Zelt		borrador	ia
 en4310	zehnte		borrador	ia
-en4311	das Semester		borrador	ia
+en4311	das Trimester, das Semester		borrador	ia
 en4312	das Terminal		borrador	ia
 en4313	die Terrasse		borrador	ia
 en4314	schrecklich		borrador	ia
@@ -4424,7 +4424,7 @@ en4425	die Krawatte / binden		borrador	ia
 en4426	der Tiger		borrador	ia
 en4427	eng		borrador	ia
 en4428	die Strumpfhose		borrador	ia
-en4429	bis / bis		borrador	ia
+en4429	bis		borrador	ia
 en4430	die Zeit / stoppen		borrador	ia
 en4431	die Freizeit		borrador	ia
 en4432	der Stundenplan, der Fahrplan		borrador	ia
@@ -4494,13 +4494,13 @@ en4495	der Zug / trainieren		borrador	ia
 en4496	der Bahnhof		borrador	ia
 en4497	der Trainer		borrador	ia
 en4498	die Turnschuhe		borrador	ia
-en4499	die Ausbildung		borrador	ia
+en4499	das Training, die Ausbildung		borrador	ia
 en4500	die Straßenbahn		borrador	ia
-en4501	überweisen		borrador	ia
+en4501	übertragen, überweisen		borrador	ia
 en4502	übersetzen		borrador	ia
 en4503	die Übersetzung		borrador	ia
 en4504	durchsichtig		borrador	ia
-en4505	der Verkehr		borrador	ia
+en4505	der Transport, der Verkehr		borrador	ia
 en4506	der Mülleimer		borrador	ia
 en4507	reisen		borrador	ia
 en4508	das Reisebüro		borrador	ia
@@ -4544,7 +4544,7 @@ en4545	ausschalten		borrador	ia
 en4546	das Licht ausmachen		borrador	ia
 en4547	einschalten		borrador	ia
 en4548	Biegen Sie rechts ab.		borrador	ia
-en4549	auftauchen		borrador	ia
+en4549	auftauchen, lauter stellen		borrador	ia
 en4550	die Abzweigung		borrador	ia
 en4551	die Rübe		borrador	ia
 en4552	türkis		borrador	ia
@@ -4586,7 +4586,7 @@ en4587	sich ausziehen		borrador	ia
 en4588	arbeitslos		borrador	ia
 en4589	die Arbeitslosigkeit		borrador	ia
 en4590	unerwartet		borrador	ia
-en4591	unfair		borrador	ia
+en4591	unfair, ungerecht		borrador	ia
 en4592	unfit		borrador	ia
 en4593	unvergesslich		borrador	ia
 en4594	leider		borrador	ia
@@ -4605,7 +4605,7 @@ en4606	unfreundlich		borrador	ia
 en4607	unbekannt		borrador	ia
 en4608	es sei denn		borrador	ia
 en4609	unwahrscheinlich		borrador	ia
-en4610	unglücklich		borrador	ia
+en4610	vom Pech verfolgt, glücklos		borrador	ia
 en4611	unnötig		borrador	ia
 en4612	auspacken		borrador	ia
 en4613	unangenehm		borrador	ia
@@ -4646,7 +4646,7 @@ en4647	verschiedene		borrador	ia
 en4648	die Vase		borrador	ia
 en4649	vegan		borrador	ia
 en4650	das Gemüse		borrador	ia
-en4651	vegetarisch		borrador	ia
+en4651	der Vegetarier / vegetarisch		borrador	ia
 en4652	das Fahrzeug		borrador	ia
 en4653	die Vene		borrador	ia
 en4654	samtig		borrador	ia
@@ -4697,7 +4697,7 @@ en4698	wecken		borrador	ia
 en4699	aufwachen		borrador	ia
 en4700	Wales		borrador	ia
 en4701	gehen / der Spaziergang		borrador	ia
-en4702	das Wandern		borrador	ia
+en4702	das Gehen, das Wandern		borrador	ia
 en4703	die Wanderschuhe		borrador	ia
 en4704	die Wand		borrador	ia
 en4705	die Brieftasche		borrador	ia
@@ -4745,7 +4745,7 @@ en4746	tragen		borrador	ia
 en4747	abnutzen / abgenutzt		borrador	ia
 en4748	das Wetter		borrador	ia
 en4749	der Wetterbericht		borrador	ia
-en4750	das Netz		borrador	ia
+en4750	das Web, das Spinnennetz		borrador	ia
 en4751	die Webseite		borrador	ia
 en4752	die Webcam		borrador	ia
 en4753	die Website		borrador	ia
@@ -4925,7 +4925,7 @@ en4926	aus Wolle		borrador	ia
 en4927	das Wort		borrador	ia
 en4928	arbeiten / die Arbeit		borrador	ia
 en4929	von zu Hause arbeiten		borrador	ia
-en4930	trainieren		borrador	ia
+en4930	trainieren, herausfinden		borrador	ia
 en4931	die Arbeitserlaubnis		borrador	ia
 en4932	der Arbeiter		borrador	ia
 en4933	Arbeits-		borrador	ia
@@ -4956,7 +4956,7 @@ en4958	schreiben		borrador	ia
 en4959	aufschreiben		borrador	ia
 en4960	der Schriftsteller		borrador	ia
 en4961	das Schreiben		borrador	ia
-en4962	schriftlich		borrador	ia
+en4962	geschrieben, schriftlich		borrador	ia
 en4963	falsch		borrador	ia
 en4964	das Röntgenbild		borrador	ia
 en4965	das Xylofon		borrador	ia

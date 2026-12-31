@@ -160,7 +160,7 @@ en0158	la solicitud		borrador	ia
 en0159	postular, solicitar		borrador	ia
 en0160	la cita		borrador	ia
 en0161	aprobar		borrador	ia
-en0162	el albaricoque		borrador	ia
+en0162	el albaricoque, el damasco		borrador	ia
 en0163	abril		borrador	ia
 en0164	el delantal		borrador	ia
 en0165	el acuario		borrador	ia
@@ -257,7 +257,7 @@ en0255	la mochila		borrador	ia
 en0256	el mochilero		borrador	ia
 en0257	el viaje de mochilero		borrador	ia
 en0258	hacia atrás		borrador	ia
-en0259	el tocino		borrador	ia
+en0259	el beicon, el tocino		borrador	ia
 en0260	malo		borrador	ia
 en0261	la insignia		borrador	ia
 en0262	mal		borrador	ia
@@ -303,14 +303,14 @@ en0301	la albahaca		borrador	ia
 en0302	el lavabo		borrador	ia
 en0303	la canasta		borrador	ia
 en0304	el baloncesto, el básquetbol		borrador	ia
-en0305	el vasco		borrador	ia
+en0305	el euskera, el vasco		borrador	ia
 en0306	el bajo eléctrico		borrador	ia
 en0307	el fagot		borrador	ia
 en0308	el murciélago, el bate		borrador	ia
 en0309	el baño / bañarse		borrador	ia
 en0310	el traje de baño		borrador	ia
 en0311	la alfombra de baño		borrador	ia
-en0312	la bata de baño		borrador	ia
+en0312	el albornoz, la bata de baño		borrador	ia
 en0313	el baño		borrador	ia
 en0314	la bañera		borrador	ia
 en0315	la batería, la pila		borrador	ia
@@ -324,7 +324,7 @@ en0322	la playa		borrador	ia
 en0323	el pico		borrador	ia
 en0324	el frijol		borrador	ia
 en0325	el gorro de lana		borrador	ia
-en0326	los frijoles		borrador	ia
+en0326	los frijoles, las judías		borrador	ia
 en0327	el oso		borrador	ia
 en0328	la barba		borrador	ia
 en0329	vencer, golpear		borrador	ia
@@ -376,14 +376,14 @@ en0374	bilingüe		borrador	ia
 en0375	la cuenta		borrador	ia
 en0376	mil millones		borrador	ia
 en0377	el cubo de basura, el basurero		borrador	ia
-en0378	la carpeta		borrador	ia
+en0378	el archivador, la carpeta		borrador	ia
 en0379	la biografía		borrador	ia
 en0380	la biología		borrador	ia
 en0381	el pájaro		borrador	ia
 en0382	el nacimiento		borrador	ia
 en0383	el certificado de nacimiento		borrador	ia
 en0384	el cumpleaños		borrador	ia
-en0385	la torta de cumpleaños		borrador	ia
+en0385	el pastel de cumpleaños, la torta de cumpleaños		borrador	ia
 en0386	la galleta		borrador	ia
 en0387	el pedacito, el poquito		borrador	ia
 en0388	morder		borrador	ia
@@ -400,7 +400,7 @@ en0398	la manta		borrador	ia
 en0399	el blazer		borrador	ia
 en0400	sangrar		borrador	ia
 en0401	el sangrado		borrador	ia
-en0402	la licuadora		borrador	ia
+en0402	la licuadora, la batidora		borrador	ia
 en0403	ciego		borrador	ia
 en0404	las persianas		borrador	ia
 en0405	parpadear		borrador	ia
@@ -452,13 +452,13 @@ en0450	molestar		borrador	ia
 en0451	la botella		borrador	ia
 en0452	el contenedor de vidrio		borrador	ia
 en0453	la botella de leche		borrador	ia
-en0454	el destapador		borrador	ia
+en0454	el abrebotellas, el destapador		borrador	ia
 en0455	inferior / el fondo		borrador	ia
 en0456	rebotar		borrador	ia
 en0457	el arco		borrador	ia
-en0458	la corbata de moño		borrador	ia
+en0458	la pajarita, la corbata de moño		borrador	ia
 en0459	el bol		borrador	ia
-en0460	el bowling		borrador	ia
+en0460	los bolos, el bowling		borrador	ia
 en0461	la caja		borrador	ia
 en0462	el boxeo		borrador	ia
 en0463	el niño		borrador	ia
@@ -497,7 +497,7 @@ en0495	el broche		borrador	ia
 en0496	el hermano		borrador	ia
 en0497	el cuñado		borrador	ia
 en0498	marrón, café / el marrón		borrador	ia
-en0499	los ojos cafés		borrador	ia
+en0499	los ojos marrones, los ojos cafés		borrador	ia
 en0500	el pelo castaño		borrador	ia
 en0501	el navegador		borrador	ia
 en0502	el brunch		borrador	ia
@@ -522,7 +522,7 @@ en0520	quemar		borrador	ia
 en0521	ardiente		borrador	ia
 en0522	enterrar		borrador	ia
 en0523	el bus		borrador	ia
-en0524	el conductor de bus		borrador	ia
+en0524	el conductor de autobús, el conductor de bus		borrador	ia
 en0525	la estación de buses		borrador	ia
 en0526	la parada de bus		borrador	ia
 en0527	el arbusto		borrador	ia
@@ -633,9 +633,9 @@ en0631	el capitán		borrador	ia
 en0632	el auto		borrador	ia
 en0633	la alarma del auto		borrador	ia
 en0634	el estacionamiento		borrador	ia
-en0635	el arriendo de autos		borrador	ia
+en0635	el alquiler de coches, el arriendo de autos		borrador	ia
 en0636	el caramelo		borrador	ia
-en0637	la casa rodante		borrador	ia
+en0637	la caravana, la casa rodante		borrador	ia
 en0638	el dióxido de carbono		borrador	ia
 en0639	la tarjeta		borrador	ia
 en0640	de cartón / el cartón		borrador	ia
@@ -726,7 +726,7 @@ en0724	la cuenta / revisar		borrador	ia
 en0725	registrarse		borrador	ia
 en0726	dejar el hotel		borrador	ia
 en0727	el check-in		borrador	ia
-en0728	el mostrador de check-in		borrador	ia
+en0728	el mostrador de facturación, el mostrador de check-in		borrador	ia
 en0729	a cuadros		borrador	ia
 en0730	la caja		borrador	ia
 en0731	la mejilla		borrador	ia
@@ -793,7 +793,7 @@ en0791	la arcilla		borrador	ia
 en0792	limpio / limpiar		borrador	ia
 en0793	el limpiador		borrador	ia
 en0794	claro / despejar		borrador	ia
-en0795	levantar la mesa		borrador	ia
+en0795	recoger la mesa, levantar la mesa		borrador	ia
 en0796	claramente		borrador	ia
 en0797	inteligente		borrador	ia
 en0798	el clic / hacer clic		borrador	ia
@@ -874,7 +874,7 @@ en0872	el compuesto		borrador	ia
 en0873	la computadora		borrador	ia
 en0874	el concierto		borrador	ia
 en0875	la conclusión		borrador	ia
-en0876	el hormigón		borrador	ia
+en0876	el hormigón, el concreto		borrador	ia
 en0877	la leche condensada		borrador	ia
 en0878	la condición		borrador	ia
 en0879	el acondicionador		borrador	ia
@@ -3962,7 +3962,7 @@ en3963	la sonrisa / sonreír		borrador	ia
 en3964	el humo / fumar		borrador	ia
 en3965	el detector de humo		borrador	ia
 en3966	ahumado		borrador	ia
-en3967	el tabaquismo		borrador	ia
+en3967	fumar, el tabaquismo		borrador	ia
 en3968	liso		borrador	ia
 en3969	el batido de frutas		borrador	ia
 en3970	el tentempié		borrador	ia
@@ -3979,7 +3979,7 @@ en3980	nevado		borrador	ia
 en3981	entonces / tan / así que		borrador	ia
 en3982	más o menos		borrador	ia
 en3983	el jabón		borrador	ia
-en3984	la teleserie		borrador	ia
+en3984	la telenovela, la teleserie		borrador	ia
 en3985	el fútbol		borrador	ia
 en3986	sociable		borrador	ia
 en3987	social		borrador	ia
@@ -4188,7 +4188,7 @@ en4189	la suite		borrador	ia
 en4190	la suma		borrador	ia
 en4191	el verano		borrador	ia
 en4192	el sol		borrador	ia
-en4193	tomar sol		borrador	ia
+en4193	tomar el sol		borrador	ia
 en4194	el domingo		borrador	ia
 en4195	los lentes de sol, las gafas de sol		borrador	ia
 en4196	el sombrero para el sol		borrador	ia
@@ -4252,12 +4252,12 @@ en4253	tomar		borrador	ia
 en4254	Tómate un descanso.		borrador	ia
 en4255	Lleva una chaqueta, hace frío.		borrador	ia
 en4256	sacar una foto		borrador	ia
-en4257	llevar		borrador	ia
+en4257	llevarse		borrador	ia
 en4258	cuidar de		borrador	ia
 en4259	Cuídate.		borrador	ia
 en4260	hacer ejercicio		borrador	ia
 en4261	Tómelo después de las comidas.		borrador	ia
-en4262	quitarse		borrador	ia
+en4262	quitarse, despegar		borrador	ia
 en4263	Tome una pastilla dos veces al día.		borrador	ia
 en4264	participar		borrador	ia
 en4265	tener lugar		borrador	ia
@@ -4273,7 +4273,7 @@ en4274	alto		borrador	ia
 en4275	la pandereta		borrador	ia
 en4276	el bronceado		borrador	ia
 en4277	la mandarina		borrador	ia
-en4278	la llave del agua		borrador	ia
+en4278	el grifo, la llave del agua		borrador	ia
 en4279	el agua de la llave		borrador	ia
 en4280	la cinta adhesiva		borrador	ia
 en4281	la tarta		borrador	ia
@@ -4306,7 +4306,7 @@ en4307	el tenista		borrador	ia
 en4308	la raqueta de tenis		borrador	ia
 en4309	la tienda de campaña, la carpa		borrador	ia
 en4310	décimo		borrador	ia
-en4311	el semestre		borrador	ia
+en4311	el trimestre, el semestre		borrador	ia
 en4312	la terminal		borrador	ia
 en4313	la terraza		borrador	ia
 en4314	terrible		borrador	ia
@@ -4422,7 +4422,7 @@ en4423	ordenado / ordenar		borrador	ia
 en4424	ordenar		borrador	ia
 en4425	la corbata / atar		borrador	ia
 en4426	el tigre		borrador	ia
-en4427	ajustado		borrador	ia
+en4427	ajustado, apretado		borrador	ia
 en4428	las medias		borrador	ia
 en4429	hasta que / hasta		borrador	ia
 en4430	el tiempo, la hora / cronometrar		borrador	ia
@@ -4483,25 +4483,25 @@ en4484	el centro del pueblo		borrador	ia
 en4485	el juguete		borrador	ia
 en4486	la juguetería		borrador	ia
 en4487	la pista		borrador	ia
-en4488	el conjunto deportivo		borrador	ia
+en4488	el chándal, el conjunto deportivo		borrador	ia
 en4489	el tractor		borrador	ia
 en4490	el oficio, el comercio		borrador	ia
 en4491	tradicional		borrador	ia
 en4492	el tráfico		borrador	ia
-en4493	el taco		borrador	ia
+en4493	el atasco, el taco		borrador	ia
 en4494	el semáforo		borrador	ia
 en4495	el tren / entrenar		borrador	ia
 en4496	la estación de trenes		borrador	ia
 en4497	el entrenador		borrador	ia
 en4498	las zapatillas deportivas		borrador	ia
-en4499	la capacitación		borrador	ia
+en4499	el entrenamiento, la capacitación		borrador	ia
 en4500	el tranvía		borrador	ia
 en4501	transferir		borrador	ia
 en4502	traducir		borrador	ia
 en4503	la traducción		borrador	ia
 en4504	transparente		borrador	ia
 en4505	el transporte		borrador	ia
-en4506	el basurero		borrador	ia
+en4506	el cubo de basura, el basurero		borrador	ia
 en4507	viajar		borrador	ia
 en4508	la agencia de viajes		borrador	ia
 en4509	el agente de viajes		borrador	ia
@@ -4544,8 +4544,8 @@ en4545	apagar		borrador	ia
 en4546	apagar la luz		borrador	ia
 en4547	encender		borrador	ia
 en4548	Doble a la derecha.		borrador	ia
-en4549	aparecer		borrador	ia
-en4550	la vuelta		borrador	ia
+en4549	aparecer, subir el volumen		borrador	ia
+en4550	la bocacalle, la vuelta		borrador	ia
 en4551	el nabo		borrador	ia
 en4552	turquesa		borrador	ia
 en4553	la tortuga marina		borrador	ia
@@ -4646,7 +4646,7 @@ en4647	varios		borrador	ia
 en4648	el florero		borrador	ia
 en4649	vegano		borrador	ia
 en4650	la verdura		borrador	ia
-en4651	vegetariano		borrador	ia
+en4651	el vegetariano / vegetariano		borrador	ia
 en4652	el vehículo		borrador	ia
 en4653	la vena		borrador	ia
 en4654	aterciopelado		borrador	ia
@@ -4671,7 +4671,7 @@ en4672	la viola		borrador	ia
 en4673	violeta		borrador	ia
 en4674	el violín		borrador	ia
 en4675	el virus		borrador	ia
-en4676	la visa		borrador	ia
+en4676	el visado, la visa		borrador	ia
 en4677	visitar / la visita		borrador	ia
 en4678	el visitante		borrador	ia
 en4679	el vocabulario		borrador	ia
@@ -4692,18 +4692,18 @@ en4693	esperar / la espera		borrador	ia
 en4694	Espera un momento.		borrador	ia
 en4695	el camarero, el mesero		borrador	ia
 en4696	la sala de espera		borrador	ia
-en4697	la mesera		borrador	ia
+en4697	la camarera, la mesera		borrador	ia
 en4698	despertar		borrador	ia
 en4699	despertarse		borrador	ia
 en4700	Gales		borrador	ia
 en4701	caminar / el paseo		borrador	ia
-en4702	el senderismo		borrador	ia
+en4702	la caminata, el senderismo		borrador	ia
 en4703	las botas de montaña		borrador	ia
 en4704	la pared		borrador	ia
-en4705	la billetera		borrador	ia
+en4705	la billetera, la cartera		borrador	ia
 en4706	querer		borrador	ia
 en4707	la guerra		borrador	ia
-en4708	el clóset		borrador	ia
+en4708	el armario, el clóset		borrador	ia
 en4709	cálido		borrador	ia
 en4710	calentar		borrador	ia
 en4711	advertir		borrador	ia
@@ -4745,7 +4745,7 @@ en4746	llevar puesto		borrador	ia
 en4747	desgastar / desgastado		borrador	ia
 en4748	el tiempo, el clima		borrador	ia
 en4749	el pronóstico del tiempo		borrador	ia
-en4750	la telaraña		borrador	ia
+en4750	la web, la telaraña		borrador	ia
 en4751	la página web		borrador	ia
 en4752	la cámara web		borrador	ia
 en4753	el sitio web		borrador	ia
@@ -4887,7 +4887,7 @@ en4888	el wifi		borrador	ia
 en4889	la peluca		borrador	ia
 en4890	salvaje		borrador	ia
 en4891	el jabalí		borrador	ia
-en4892	la fauna		borrador	ia
+en4892	la fauna, la vida silvestre		borrador	ia
 en4893	querer / (futuro)		borrador	ia
 en4894	dispuesto		borrador	ia
 en4895	ganar / la victoria		borrador	ia
@@ -4925,7 +4925,7 @@ en4926	de lana		borrador	ia
 en4927	la palabra		borrador	ia
 en4928	trabajar / el trabajo		borrador	ia
 en4929	trabajar desde casa		borrador	ia
-en4930	entrenar		borrador	ia
+en4930	entrenar, resolver		borrador	ia
 en4931	el permiso de trabajo		borrador	ia
 en4932	el trabajador		borrador	ia
 en4933	laboral		borrador	ia

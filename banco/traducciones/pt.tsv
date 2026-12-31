@@ -259,7 +259,7 @@ en0257	o mochilão		borrador	ia
 en0258	para trás		borrador	ia
 en0259	o bacon		borrador	ia
 en0260	ruim		borrador	ia
-en0261	o broche		borrador	ia
+en0261	o distintivo, o broche		borrador	ia
 en0262	mal		borrador	ia
 en0263	o badminton		borrador	ia
 en0264	a bolsa		borrador	ia
@@ -416,7 +416,7 @@ en0414	secar com secador		borrador	ia
 en0415	azul / o azul		borrador	ia
 en0416	os olhos azuis		borrador	ia
 en0417	o mirtilo		borrador	ia
-en0418	cego		borrador	ia
+en0418	sem corte, cego		borrador	ia
 en0419	o quadro / embarcar		borrador	ia
 en0420	o jogo de tabuleiro		borrador	ia
 en0421	o cartão de embarque		borrador	ia
@@ -4042,7 +4042,7 @@ en4043	a pá		borrador	ia
 en4044	a Espanha		borrador	ia
 en4045	espanhol / o espanhol		borrador	ia
 en4046	a chave inglesa		borrador	ia
-en4047	reserva / dispensar		borrador	ia
+en4047	de reserva / dispensar		borrador	ia
 en4048	com gás		borrador	ia
 en4049	a água com gás		borrador	ia
 en4050	o pardal		borrador	ia
@@ -4197,7 +4197,7 @@ en4198	o nascer do sol		borrador	ia
 en4199	o pôr do sol		borrador	ia
 en4200	a luz do sol		borrador	ia
 en4201	o supermercado		borrador	ia
-en4202	a ceia		borrador	ia
+en4202	o jantar, a ceia		borrador	ia
 en4203	o fornecimento		borrador	ia
 en4204	o apoio / apoiar		borrador	ia
 en4205	o torcedor		borrador	ia
@@ -4252,12 +4252,12 @@ en4253	pegar		borrador	ia
 en4254	Faça uma pausa.		borrador	ia
 en4255	Leve um casaco, está frio.		borrador	ia
 en4256	tirar uma foto		borrador	ia
-en4257	levar		borrador	ia
+en4257	levar embora		borrador	ia
 en4258	cuidar de		borrador	ia
 en4259	Se cuida.		borrador	ia
 en4260	fazer exercício		borrador	ia
 en4261	Tome depois das refeições.		borrador	ia
-en4262	tirar		borrador	ia
+en4262	tirar, decolar		borrador	ia
 en4263	Tome um comprimido duas vezes ao dia.		borrador	ia
 en4264	participar		borrador	ia
 en4265	acontecer		borrador	ia
@@ -4306,7 +4306,7 @@ en4307	o tenista		borrador	ia
 en4308	a raquete de tênis		borrador	ia
 en4309	a barraca		borrador	ia
 en4310	décimo		borrador	ia
-en4311	o semestre		borrador	ia
+en4311	o trimestre, o semestre		borrador	ia
 en4312	o terminal		borrador	ia
 en4313	o terraço		borrador	ia
 en4314	terrível		borrador	ia
@@ -4544,7 +4544,7 @@ en4545	desligar		borrador	ia
 en4546	apagar a luz		borrador	ia
 en4547	ligar		borrador	ia
 en4548	Vire à direita.		borrador	ia
-en4549	aparecer		borrador	ia
+en4549	aparecer, aumentar o volume		borrador	ia
 en4550	a entrada		borrador	ia
 en4551	o nabo		borrador	ia
 en4552	turquesa		borrador	ia
@@ -4646,7 +4646,7 @@ en4647	vários		borrador	ia
 en4648	o vaso		borrador	ia
 en4649	vegano		borrador	ia
 en4650	o legume		borrador	ia
-en4651	vegetariano		borrador	ia
+en4651	o vegetariano / vegetariano		borrador	ia
 en4652	o veículo		borrador	ia
 en4653	a veia		borrador	ia
 en4654	aveludado		borrador	ia
@@ -4745,7 +4745,7 @@ en4746	usar		borrador	ia
 en4747	gastar / gasto		borrador	ia
 en4748	o tempo, o clima		borrador	ia
 en4749	a previsão do tempo		borrador	ia
-en4750	a teia		borrador	ia
+en4750	a web, a teia		borrador	ia
 en4751	a página da web		borrador	ia
 en4752	a webcam		borrador	ia
 en4753	o site		borrador	ia
@@ -4925,7 +4925,7 @@ en4926	de lã		borrador	ia
 en4927	a palavra		borrador	ia
 en4928	trabalhar / o trabalho		borrador	ia
 en4929	trabalhar de casa		borrador	ia
-en4930	malhar		borrador	ia
+en4930	malhar, resolver		borrador	ia
 en4931	a autorização de trabalho		borrador	ia
 en4932	o trabalhador		borrador	ia
 en4933	de trabalho		borrador	ia
