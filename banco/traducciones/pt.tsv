@@ -3057,7 +3057,7 @@ en3056	oferecer / a oferta		borrador	ia
 en3057	o escritório		borrador	ia
 en3058	o oficial, o agente		borrador	ia
 en3059	oficial / o funcionário		borrador	ia
-en3060	desconectado		borrador	ia
+en3060	offline, desconectado		borrador	ia
 en3061	frequentemente		borrador	ia
 en3064	o óleo, o petróleo		borrador	ia
 en3065	tá bom		borrador	ia
@@ -3346,7 +3346,7 @@ en3347	o policial		borrador	ia
 en3348	a delegacia		borrador	ia
 en3349	o policial		borrador	ia
 en3350	a policial		borrador	ia
-en3351	polonês / o polonês		borrador	ia
+en3351	polonês / o polonês, a graxa		borrador	ia
 en3352	educado		borrador	ia
 en3353	político		borrador	ia
 en3354	o político		borrador	ia
@@ -3515,7 +3515,7 @@ en3516	o rap		borrador	ia
 en3517	raro / malpassado		borrador	ia
 en3518	raramente		borrador	ia
 en3519	a framboesa		borrador	ia
-en3520	o rato		borrador	ia
+en3520	a ratazana, o rato		borrador	ia
 en3521	um tanto		borrador	ia
 en3522	cru		borrador	ia
 en3523	o barbeador		borrador	ia
@@ -3809,7 +3809,7 @@ en3810	colocar / a série, o conjunto		borrador	ia
 en3811	partir		borrador	ia
 en3812	pôr a mesa		borrador	ia
 en3813	montar		borrador	ia
-en3814	instalar-se		borrador	ia
+en3814	instalado, estabelecido		borrador	ia
 en3815	sete		borrador	ia
 en3816	dezessete		borrador	ia
 en3817	décimo sétimo		borrador	ia
@@ -4086,7 +4086,7 @@ en4087	o squash / a abóbora		borrador	ia
 en4088	os agachamentos		borrador	ia
 en4089	a lula		borrador	ia
 en4090	o esquilo		borrador	ia
-en4091	estável		borrador	ia
+en4091	estável / o estábulo		borrador	ia
 en4092	o estádio		borrador	ia
 en4093	a equipe		borrador	ia
 en4094	o palco		borrador	ia
@@ -4103,7 +4103,7 @@ en4104	a estrela-do-mar		borrador	ia
 en4105	começar		borrador	ia
 en4106	a entrada		borrador	ia
 en4107	o estado		borrador	ia
-en4108	a declaração		borrador	ia
+en4108	a declaração, o extrato bancário		borrador	ia
 en4109	a estação		borrador	ia
 en4110	ficar		borrador	ia
 en4111	Mantenha a calma.		borrador	ia
@@ -4111,10 +4111,10 @@ en4112	o bife		borrador	ia
 en4113	roubar		borrador	ia
 en4114	o aço		borrador	ia
 en4115	o degrau, o passo		borrador	ia
-en4116	o meio-irmão		borrador	ia
+en4116	o irmão postiço, o meio-irmão		borrador	ia
 en4117	o padrasto		borrador	ia
 en4118	a madrasta		borrador	ia
-en4119	a meia-irmã		borrador	ia
+en4119	a irmã postiça, a meia-irmã		borrador	ia
 en4120	o pau		borrador	ia
 en4121	pegajoso		borrador	ia
 en4122	o pão doce		borrador	ia
@@ -4469,7 +4469,7 @@ en4470	o jabuti		borrador	ia
 en4471	total / o total		borrador	ia
 en4472	totalmente		borrador	ia
 en4473	tocar		borrador	ia
-en4474	resistente		borrador	ia
+en4474	duro, resistente		borrador	ia
 en4475	o passeio / percorrer		borrador	ia
 en4476	o guia turístico		borrador	ia
 en4477	o turista		borrador	ia
@@ -4548,7 +4548,7 @@ en4549	aparecer, aumentar o volume		borrador	ia
 en4550	a entrada		borrador	ia
 en4551	o nabo		borrador	ia
 en4552	turquesa		borrador	ia
-en4553	a tartaruga marinha		borrador	ia
+en4553	a tartaruga, a tartaruga marinha		borrador	ia
 en4554	a TV		borrador	ia
 en4555	o rack		borrador	ia
 en4556	a pinça		borrador	ia
@@ -4609,7 +4609,7 @@ en4610	azarado		borrador	ia
 en4611	desnecessário		borrador	ia
 en4612	desfazer as malas		borrador	ia
 en4613	desagradável		borrador	ia
-en4614	inseguro		borrador	ia
+en4614	inseguro, perigoso		borrador	ia
 en4615	desarrumado		borrador	ia
 en4616	até / até que		borrador	ia
 en4617	incomum / de forma incomum		borrador	ia
@@ -4644,7 +4644,7 @@ en4645	a baunilha		borrador	ia
 en4646	a variedade		borrador	ia
 en4647	vários		borrador	ia
 en4648	o vaso		borrador	ia
-en4649	vegano		borrador	ia
+en4649	vegano / o vegano		borrador	ia
 en4650	o legume		borrador	ia
 en4651	o vegetariano / vegetariano		borrador	ia
 en4652	o veículo		borrador	ia

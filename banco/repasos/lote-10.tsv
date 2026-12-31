@@ -1,0 +1,92 @@
+id	palabra	idioma	antes	despues	motivo
+en3060	offline	es	desconectado	sin conexión, desconectado	corrección
+en3060	offline	pt	desconectado	offline, desconectado	corrección
+en3112	organ	fr	l'organe	l'organe, l'orgue	corrección
+en3112	organ	de	das Organ	das Organ, die Orgel	corrección
+en3131	outfit	es	el atuendo	el atuendo, el conjunto	corrección
+en3139	overalls	es	el overol	el mono de trabajo, el overol	corrección
+en3158	paintbrush	es	la brocha	la brocha, el pincel	corrección
+en3226	peas	es	las arvejas	los guisantes, las arvejas	corrección
+en3331	plumber	es	el gasfíter	el fontanero, el plomero, el gasfíter	corrección
+en3346	police car	es	el carro policial	el coche de policía, el carro policial	corrección
+en3351	Polish	es	polaco / el polaco	polaco / el polaco, el betún	corrección
+en3351	Polish	pt	polonês / o polonês	polonês / o polonês, a graxa	corrección
+en3351	Polish	fr	polonais / le polonais	polonais / le polonais, le cirage	corrección
+en3351	Polish	it	polacco / il polacco	polacco / il polacco, il lucido da scarpe	corrección
+en3351	Polish	de	polnisch / das Polnisch	polnisch / das Polnisch, die Schuhcreme	corrección
+en3359	pomegranate	it	il melograno	la melagrana, il melograno	corrección
+en3397	prawn	es	el camarón	la gamba, el camarón	corrección
+en3472	pushchair	es	el coche de bebé	el cochecito de bebé, el coche de bebé	corrección
+en3472	pushchair	de	der Kinderwagen	der Buggy, der Kinderwagen	corrección
+en3520	rat	pt	o rato	a ratazana, o rato	corrección
+en3556	red hair	es	el pelo rojo	el pelo pelirrojo, el pelo rojo	corrección
+en3588	rental car	es	el auto de arriendo	el coche de alquiler, el auto de arriendo	corrección
+en3596	represent	de	vertreten	vertreten, darstellen	corrección
+en3601	resent	es	resentir	guardar rencor por, resentirse de	corrección
+en3606	resign	es	renunciar	dimitir, renunciar	corrección
+en3606	resign	de	zurücktreten	kündigen, zurücktreten	corrección
+en3623	ribs	it	le costolette	le costolette, le costole	corrección
+en3623	ribs	de	die Rippchen	die Rippchen, die Rippen	corrección
+en3736	scale	fr	l'échelle	l'échelle, la gamme	corrección
+en3736	scale	de	die Skala	die Skala, die Tonleiter	corrección
+en3743	schedule	fr	l'horaire	l'horaire, le planning	corrección
+en3743	schedule	it	l'orario	l'orario, il programma	corrección
+en3743	schedule	de	der Fahrplan	der Fahrplan, der Zeitplan	corrección
+en3814	settled	es	instalarse	instalado, establecido	corrección
+en3814	settled	pt	instalar-se	instalado, estabelecido	corrección
+en3814	settled	fr	s'installer	installé, établi	corrección
+en3814	settled	it	sistemarsi	sistemato, stabilito	corrección
+en3814	settled	de	sich einleben	eingelebt, niedergelassen	corrección
+en3838	shawl	de	die Stola	das Schultertuch, die Stola	corrección
+en3880	shrimp	de	die Krabbe	die Garnele, die Krabbe	corrección
+en3882	shuttle	es	el transfer	el autobús lanzadera, el transfer	corrección
+en3885	sick leave	es	la licencia médica	la baja médica, la licencia médica	corrección
+en3913	sip	es	sorber	beber a sorbos, sorber	corrección
+en4039	soy sauce	es	la salsa de soya	la salsa de soja, la salsa de soya	corrección
+en4040	soya milk	es	la leche de soya	la leche de soja, la leche de soya	corrección
+en4073	spoilt	es	malcriado	mimado, malcriado	corrección
+en4091	stable	es	estable	estable / el establo	corrección
+en4091	stable	pt	estável	estável / o estábulo	corrección
+en4091	stable	fr	stable	stable / l'écurie	corrección
+en4091	stable	it	stabile	stabile / la stalla	corrección
+en4091	stable	de	stabil	stabil / der Stall	corrección
+en4101	stapler	es	la corchetera	la grapadora, la corchetera	corrección
+en4102	staples	es	los corchetes	las grapas, los corchetes	corrección
+en4108	statement	es	la declaración	la declaración, el extracto bancario	corrección
+en4108	statement	pt	a declaração	a declaração, o extrato bancário	corrección
+en4108	statement	fr	la déclaration	la déclaration, le relevé de compte	corrección
+en4108	statement	it	la dichiarazione	la dichiarazione, l'estratto conto	corrección
+en4108	statement	de	die Aussage	die Aussage, der Kontoauszug	corrección
+en4116	stepbrother	pt	o meio-irmão	o irmão postiço, o meio-irmão	corrección
+en4119	stepsister	pt	a meia-irmã	a irmã postiça, a meia-irmã	corrección
+en4141	stove	es	la estufa	la cocina, la estufa	corrección
+en4225	sweet potato	es	el camote	la batata, el camote	corrección
+en4232	swimming trunks	es	el short de baño	el bañador, el short de baño	corrección
+en4244	syrup	es	el almíbar	el sirope, el almíbar	corrección
+en4279	tap water	es	el agua de la llave	el agua del grifo, el agua de la llave	corrección
+en4431	time off	es	el tiempo libre	los días libres, el tiempo libre	corrección
+en4431	time off	de	die Freizeit	die freien Tage, die Freizeit	corrección
+en4474	tough	es	resistente	duro, resistente	corrección
+en4474	tough	pt	resistente	duro, resistente	corrección
+en4474	tough	fr	résistant	dur, résistant	corrección
+en4474	tough	it	resistente	duro, resistente	corrección
+en4511	treadmill	es	la trotadora	la cinta de correr, la trotadora	corrección
+en4553	turtle	es	la tortuga marina	la tortuga, la tortuga marina	corrección
+en4553	turtle	pt	a tartaruga marinha	a tartaruga, a tartaruga marinha	corrección
+en4553	turtle	fr	la tortue de mer	la tortue, la tortue de mer	corrección
+en4553	turtle	it	la tartaruga marina	la tartaruga, la tartaruga marina	corrección
+en4553	turtle	de	die Meeresschildkröte	die Schildkröte, die Meeresschildkröte	corrección
+en4614	unsafe	es	inseguro	inseguro, peligroso	corrección
+en4614	unsafe	pt	inseguro	inseguro, perigoso	corrección
+en4614	unsafe	de	unsicher	unsicher, gefährlich	corrección
+en4649	vegan	es	vegano	vegano / el vegano	corrección
+en4649	vegan	pt	vegano	vegano / o vegano	corrección
+en4649	vegan	fr	végan	végan / le végan	corrección
+en4649	vegan	it	vegano	vegano / il vegano	corrección
+en4649	vegan	de	vegan	vegan / der Veganer	corrección
+en4688	waffle	es	el waffle	el gofre, el waffle	corrección
+en4872	whipped cream	es	la crema batida	la nata montada, la crema batida	corrección
+en4908	wire	es	el cable	el alambre, el cable	corrección
+en4924	wooden	de	hölzern	aus Holz, hölzern	corrección
+en4954	wrestling	es	la lucha libre	la lucha, la lucha libre	corrección
+en4997	zip	es	el cierre	la cremallera, el cierre	corrección
