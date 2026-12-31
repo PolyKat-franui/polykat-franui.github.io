@@ -1,0 +1,174 @@
+id	palabra	idioma	antes	despues	motivo
+en2479	jog	es	trotar	salir a correr, trotar	corrección
+en2480	jogging	es	el trote	el jogging, el trote	corrección
+en2532	kit	es	el equipo	la ropa deportiva, el equipo	corrección
+en2532	kit	de	die Ausrüstung	die Sportkleidung, die Ausrüstung	corrección
+en2540	knock	es	golpear	llamar a la puerta, golpear	corrección
+en2575	laundry	es	la lavandería	la ropa para lavar, la lavandería	corrección
+en2575	laundry	pt	a lavanderia	a roupa para lavar, a lavanderia	corrección
+en2575	laundry	fr	la laverie	le linge, la laverie	corrección
+en2575	laundry	it	la lavanderia	il bucato, la lavanderia	corrección
+en2575	laundry	de	die Wäscherei	die Wäsche, die Wäscherei	corrección
+en2585	lead	es	guiar	guiar, liderar	corrección
+en2585	lead	pt	guiar	guiar, liderar	corrección
+en2588	league	it	il campionato	il campionato, la lega	corrección
+en2591	least	de	geringster / am wenigsten	geringste / am wenigsten	corrección
+en2592	leather	it	la pelle	la pelle, il cuoio	corrección
+en2606	lend	de	leihen	leihen, verleihen	corrección
+en2631	lettuce	de	der Kopfsalat	der Salat, der Kopfsalat	corrección
+en2632	level	it	il livello	il livello, la livella	corrección
+en2632	level	de	das Niveau	das Niveau, die Wasserwaage	corrección
+en2635	licence	es	la licencia	la licencia, el permiso	corrección
+en2635	licence	fr	le permis	le permis, la licence	corrección
+en2635	licence	it	la licenza	la patente, la licenza	corrección
+en2635	licence	de	die Genehmigung	die Lizenz, die Genehmigung	corrección
+en2681	locate	es	ubicar	localizar, ubicar	corrección
+en2684	locker	es	el casillero	la taquilla, el casillero	corrección
+en2689	lonely	es	solitario	solo, solitario	corrección
+en2689	lonely	pt	solitário	sozinho, solitário	corrección
+en2692	long jump	es	el salto largo	el salto de longitud, el salto largo	corrección
+en2699	look forward to	es	tener ganas de	esperar con ganas, tener ganas de	corrección
+en2702	look up	es	buscar	consultar, buscar	corrección
+en2702	look up	pt	procurar	consultar, procurar	corrección
+en2702	look up	fr	chercher	consulter, chercher	corrección
+en2702	look up	it	cercare	consultare, cercare	corrección
+en2704	loose	es	suelto	suelto, holgado	corrección
+en2704	loose	pt	folgado	solto, folgado	corrección
+en2704	loose	fr	ample	ample, desserré	corrección
+en2704	loose	it	largo	largo, allentato	corrección
+en2723	lunchtime	es	la hora de almuerzo	la hora del almuerzo	corrección
+en2730	mad	es	enojado	enojado, loco	corrección
+en2730	mad	pt	furioso	furioso, louco	corrección
+en2730	mad	fr	fou	furieux, fou	corrección
+en2730	mad	it	arrabbiato	arrabbiato, pazzo	corrección
+en2730	mad	de	sauer	sauer, verrückt	corrección
+en2739	main course	it	il secondo piatto	il piatto principale, il secondo	corrección
+en2750	manage	es	lograr	lograr, dirigir	corrección
+en2750	manage	pt	conseguir	conseguir, gerenciar	corrección
+en2750	manage	fr	réussir à	réussir à, gérer	corrección
+en2750	manage	it	riuscire a	riuscire a, gestire	corrección
+en2750	manage	de	schaffen	schaffen, leiten	corrección
+en2773	mate	pt	o parceiro	o amigo, o parceiro	corrección
+en2806	membership	es	la membresía	la afiliación, la membresía	corrección
+en2806	membership	pt	a matrícula	a filiação, a matrícula	corrección
+en2806	membership	fr	l'abonnement	l'adhésion, l'abonnement	corrección
+en2806	membership	it	l'abbonamento	l'iscrizione, l'abbonamento	corrección
+en2807	memory	es	la memoria	la memoria, el recuerdo	corrección
+en2807	memory	pt	a memória	a memória, a lembrança	corrección
+en2807	memory	fr	la mémoire	la mémoire, le souvenir	corrección
+en2807	memory	it	la memoria	la memoria, il ricordo	corrección
+en2807	memory	de	das Gedächtnis	das Gedächtnis, die Erinnerung	corrección
+en2811	menu	es	la carta	el menú, la carta	corrección
+en2831	mild	es	templado	templado, suave	corrección
+en2831	mild	pt	ameno	ameno, suave	corrección
+en2854	mobile phone	es	el teléfono móvil	el teléfono móvil, el celular	corrección
+en2887	mouse mat	es	el mouse pad	la alfombrilla del ratón, el mouse pad	corrección
+en2901	mug	es	el tazón	la taza grande, el tazón	corrección
+en2909	mushroom	es	el champiñón	el champiñón, la seta	corrección
+en2935	nasty	fr	méchant	désagréable, méchant	corrección
+en2935	nasty	it	cattivo	sgradevole, cattivo	corrección
+en2935	nasty	de	gemein	unangenehm, gemein	corrección
+en2957	neighbourhood	de	die Nachbarschaft	das Viertel, die Nachbarschaft	corrección
+en3020	note	pt	a nota / anotar	a anotação, a nota / anotar	corrección
+en3020	note	it	la nota / annotare	l'appunto, la nota / annotare	corrección
+en3020	note	de	die Notiz / notieren	die Notiz, die Note / notieren	corrección
+en3021	notebook	fr	le carnet	le cahier, le carnet	corrección
+en3021	notebook	de	das Notizbuch	das Heft, das Notizbuch	corrección
+en3026	notice board	es	el diario mural	el tablón de anuncios, el diario mural	corrección
+en3058	officer	es	el oficial	el oficial, el agente	corrección
+en3058	officer	pt	o oficial	o oficial, o agente	corrección
+en3058	officer	fr	l'officier	l'officier, l'agent	corrección
+en3058	officer	it	l'ufficiale	l'ufficiale, l'agente	corrección
+en3058	officer	de	der Beamte	der Offizier, der Beamte	corrección
+en3073	omelette	es	la tortilla	la tortilla francesa, el omelette	corrección
+en3081	on request	pt	sob encomenda	a pedido, sob encomenda	corrección
+en3083	on time	es	a tiempo	a la hora, a tiempo	corrección
+en3100	operator	de	der Betreiber	der Telefonist, der Betreiber	corrección
+en3115	original	de	originell	original, originell	corrección
+en3126	out of date	es	vencido	desactualizado, vencido	corrección
+en3126	out of date	pt	vencido	desatualizado, vencido	corrección
+en3126	out of date	fr	périmé	dépassé, périmé	corrección
+en3126	out of date	it	scaduto	superato, scaduto	corrección
+en3126	out of date	de	abgelaufen	veraltet, abgelaufen	corrección
+en3130	outdoor	de	im Freien	Außen-, im Freien	corrección
+en3151	pack	es	empacar	empacar, hacer la maleta	corrección
+en3151	pack	pt	embalar	embalar, fazer as malas	corrección
+en3151	pack	fr	emballer	emballer, faire ses valises	corrección
+en3151	pack	it	imballare	imballare, fare la valigia	corrección
+en3151	pack	de	einpacken	einpacken, packen	corrección
+en3169	pan	es	la cacerola	la cacerola, la sartén	corrección
+en3169	pan	pt	a caçarola	a panela, a frigideira	corrección
+en3169	pan	fr	la casserole	la casserole, la poêle	corrección
+en3169	pan	it	il tegame	il tegame, la padella	corrección
+en3169	pan	de	der Kochtopf	der Kochtopf, die Pfanne	corrección
+en3195	particular	de	besonders	bestimmt, besonderer	corrección
+en3198	partner	es	la pareja	la pareja, el compañero	corrección
+en3198	partner	fr	le partenaire	le conjoint, le partenaire	corrección
+en3211	pattern	es	el estampado	el estampado, el patrón	corrección
+en3211	pattern	pt	a estampa	a estampa, o padrão	corrección
+en3213	pavement	es	la vereda	la acera, la vereda	corrección
+en3221	peach	es	el durazno	el melocotón, el durazno	corrección
+en3224	peanut	es	el maní	el cacahuete, el maní	corrección
+en3224	peanut	it	la nocciolina	l'arachide, la nocciolina	corrección
+en3277	phrase	es	la frase	la expresión, la frase	corrección
+en3277	phrase	pt	a frase	a expressão, a frase	corrección
+en3277	phrase	it	la frase	l'espressione, la frase	corrección
+en3280	pick	es	elegir	elegir, recoger	corrección
+en3280	pick	pt	escolher	escolher, colher	corrección
+en3280	pick	fr	choisir	choisir, cueillir	corrección
+en3280	pick	it	scegliere	scegliere, raccogliere	corrección
+en3280	pick	de	auswählen	auswählen, pflücken	corrección
+en3292	pill	fr	la pilule	le comprimé, la pilule	corrección
+en3295	pin	es	el alfiler / sujetar	el alfiler, el PIN / sujetar	corrección
+en3295	pin	pt	o alfinete / prender	o alfinete, o PIN / prender	corrección
+en3295	pin	fr	l'épingle / épingler	l'épingle, le code PIN / épingler	corrección
+en3295	pin	it	lo spillo / appuntare	lo spillo, il PIN / appuntare	corrección
+en3295	pin	de	die Nadel / anheften	die Nadel, die PIN / anheften	corrección
+en3335	pocket money	es	la mesada	la paga, la mesada	corrección
+en3371	porter	es	el portero	el mozo de equipaje, el portero	corrección
+en3409	prevent	es	prevenir	impedir, prevenir	corrección
+en3409	prevent	pt	evitar	impedir, evitar	corrección
+en3421	prisoner	es	el prisionero	el preso, el prisionero	corrección
+en3421	prisoner	pt	o prisioneiro	o preso, o prisioneiro	corrección
+en3446	property	de	das Eigentum	das Eigentum, die Immobilie	corrección
+en3470	push	de	der Stoß / drücken	der Stoß / drücken, schieben	corrección
+en3481	qualification	es	la calificación	el título, la cualificación	corrección
+en3481	qualification	fr	la qualification	le diplôme, la qualification	corrección
+en3481	qualification	it	la qualifica	il titolo di studio, la qualifica	corrección
+en3481	qualification	de	die Qualifikation	der Abschluss, die Qualifikation	corrección
+en3482	qualified	es	calificado	cualificado, calificado	corrección
+en3489	queue	es	la fila	la fila, la cola	corrección
+en3494	quit	es	renunciar	renunciar, dejar	corrección
+en3494	quit	pt	largar	pedir demissão, largar	corrección
+en3494	quit	fr	démissionner	démissionner, quitter	corrección
+en3494	quit	it	licenziarsi	licenziarsi, smettere	corrección
+en3494	quit	de	kündigen	kündigen, aufhören	corrección
+en3505	rail	it	il binario	la rotaia, il binario	corrección
+en3530	realise	de	erkennen	merken, erkennen	corrección
+en3545	recognise	de	erkennen	wiedererkennen, erkennen	corrección
+en3561	refreshments	pt	os petiscos	os comes e bebes	corrección
+en3562	refrigerator	es	el refrigerador	el refrigerador, la nevera	corrección
+en3567	regards	fr	les amitiés	les salutations, les amitiés	corrección
+en3578	reliable	es	confiable	fiable, confiable	corrección
+en3583	remote control	es	el control remoto	el mando a distancia, el control remoto	corrección
+en3598	require	pt	exigir	requerer, exigir	corrección
+en3598	require	fr	exiger	nécessiter, exiger	corrección
+en3642	road sign	es	la señal de tránsito	la señal de tráfico, la señal de tránsito	corrección
+en3703	sale	es	la venta	la venta, la rebaja	corrección
+en3703	sale	pt	a venda	a venda, a liquidação	corrección
+en3703	sale	fr	la vente	la vente, les soldes	corrección
+en3703	sale	it	la vendita	la vendita, i saldi	corrección
+en3703	sale	de	der Verkauf	der Verkauf, der Schlussverkauf	corrección
+en3767	seaside	it	il mare	la costa, il mare	corrección
+en3775	secondary	de	sekundär	weiterführend, sekundär	corrección
+en3824	sex	de	das Geschlecht	das Geschlecht, der Sex	corrección
+en3825	shade	es	la sombra	la sombra, el tono	corrección
+en3825	shade	pt	a sombra	a sombra, o tom	corrección
+en3825	shade	fr	l'ombre	l'ombre, la nuance	corrección
+en3825	shade	it	l'ombra	l'ombra, la tonalità	corrección
+en3825	shade	de	der Schatten	der Schatten, der Farbton	corrección
+en3853	shock	es	el impacto	la conmoción, el impacto	corrección
+en3889	sight	de	der Anblick	die Sicht, der Anblick	corrección
+en3893	signal	es	la señal / señalar	la señal / hacer señas, señalar	corrección
+en3893	signal	fr	le signal / signaler	le signal / faire signe, signaler	corrección
+en3952	slide	es	el resbalín	el tobogán, el resbalín	corrección

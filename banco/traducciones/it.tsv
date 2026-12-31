@@ -2572,7 +2572,7 @@ en2571	l'America Latina		borrador	ia
 en2572	il caffellatte		borrador	ia
 en2573	la risata / ridere		borrador	ia
 en2574	la lavanderia a gettoni		borrador	ia
-en2575	la lavanderia		borrador	ia
+en2575	il bucato, la lavanderia		borrador	ia
 en2576	il cesto della biancheria		borrador	ia
 en2577	la legge		borrador	ia
 en2578	il tosaerba		borrador	ia
@@ -2585,11 +2585,11 @@ en2584	pigro		borrador	ia
 en2585	guidare		borrador	ia
 en2586	il leader		borrador	ia
 en2587	la foglia		borrador	ia
-en2588	il campionato		borrador	ia
+en2588	il campionato, la lega		borrador	ia
 en2589	magro		borrador	ia
 en2590	imparare		borrador	ia
 en2591	minimo / meno		borrador	ia
-en2592	la pelle		borrador	ia
+en2592	la pelle, il cuoio		borrador	ia
 en2593	partire, lasciare		borrador	ia
 en2594	le foglie		borrador	ia
 en2595	la lezione / fare lezione		borrador	ia
@@ -2629,10 +2629,10 @@ en2628	Facciamoci una foto insieme.		borrador	ia
 en2629	Prima facciamo riscaldamento.		borrador	ia
 en2630	la lettera		borrador	ia
 en2631	la lattuga		borrador	ia
-en2632	il livello		borrador	ia
+en2632	il livello, la livella		borrador	ia
 en2633	il bibliotecario		borrador	ia
 en2634	la biblioteca		borrador	ia
-en2635	la licenza		borrador	ia
+en2635	la patente, la licenza		borrador	ia
 en2636	il coperchio		borrador	ia
 en2637	mentire / la bugia		borrador	ia
 en2638	sdraiarsi		borrador	ia
@@ -2699,9 +2699,9 @@ en2698	cercare		borrador	ia
 en2699	non vedere l'ora di		borrador	ia
 en2700	assomigliare a		borrador	ia
 en2701	stare attento		borrador	ia
-en2702	cercare		borrador	ia
+en2702	consultare, cercare		borrador	ia
 en2703	l'aspetto		borrador	ia
-en2704	largo		borrador	ia
+en2704	largo, allentato		borrador	ia
 en2705	il camion		borrador	ia
 en2706	perdere		borrador	ia
 en2707	perdere peso		borrador	ia
@@ -2727,7 +2727,7 @@ en2726	il lusso		borrador	ia
 en2727	il litchi		borrador	ia
 en2728	il testo		borrador	ia
 en2729	la macchina		borrador	ia
-en2730	arrabbiato		borrador	ia
+en2730	arrabbiato, pazzo		borrador	ia
 en2731	signora		borrador	ia
 en2732	fatto con		borrador	ia
 en2733	fatto di		borrador	ia
@@ -2736,7 +2736,7 @@ en2735	magico / la magia		borrador	ia
 en2736	magnifico		borrador	ia
 en2737	la posta / spedire		borrador	ia
 en2738	principale		borrador	ia
-en2739	il secondo piatto		borrador	ia
+en2739	il piatto principale, il secondo		borrador	ia
 en2740	importante		borrador	ia
 en2741	fare		borrador	ia
 en2742	assicurarsi		borrador	ia
@@ -2747,7 +2747,7 @@ en2746	malese / il malese		borrador	ia
 en2747	maschile		borrador	ia
 en2748	il centro commerciale		borrador	ia
 en2749	l'uomo		borrador	ia
-en2750	riuscire a		borrador	ia
+en2750	riuscire a, gestire		borrador	ia
 en2751	il responsabile, il direttore		borrador	ia
 en2752	il cinese mandarino / il mandarino		borrador	ia
 en2753	il mango		borrador	ia
@@ -2803,8 +2803,8 @@ en2802	la riunione		borrador	ia
 en2803	la melodia		borrador	ia
 en2804	il melone		borrador	ia
 en2805	il membro		borrador	ia
-en2806	l'abbonamento		borrador	ia
-en2807	la memoria		borrador	ia
+en2806	l'iscrizione, l'abbonamento		borrador	ia
+en2807	la memoria, il ricordo		borrador	ia
 en2808	gli uomini		borrador	ia
 en2809	riparare		borrador	ia
 en2810	menzionare		borrador	ia
@@ -2932,7 +2932,7 @@ en2931	le unghie		borrador	ia
 en2932	il nome / chiamare		borrador	ia
 en2933	il tovagliolo		borrador	ia
 en2934	stretto		borrador	ia
-en2935	cattivo		borrador	ia
+en2935	sgradevole, cattivo		borrador	ia
 en2936	la nazione		borrador	ia
 en2937	nazionale		borrador	ia
 en2938	la nazionalità		borrador	ia
@@ -3017,7 +3017,7 @@ en3016	la narice		borrador	ia
 en3017	non		borrador	ia
 en3018	Non male.		borrador	ia
 en3019	Non troppo corti, per favore.		borrador	ia
-en3020	la nota / annotare		borrador	ia
+en3020	l'appunto, la nota / annotare		borrador	ia
 en3021	il quaderno		borrador	ia
 en3022	la carta da lettere		borrador	ia
 en3023	gli appunti		borrador	ia
@@ -3055,7 +3055,7 @@ en3054	certo		borrador	ia
 en3055	spento / giù da		borrador	ia
 en3056	offrire / l'offerta		borrador	ia
 en3057	l'ufficio		borrador	ia
-en3058	l'ufficiale		borrador	ia
+en3058	l'ufficiale, l'agente		borrador	ia
 en3059	ufficiale / il funzionario		borrador	ia
 en3060	offline		borrador	ia
 en3061	spesso		borrador	ia
@@ -3121,7 +3121,7 @@ en3122	noi stessi		borrador	ia
 en3123	fuori		borrador	ia
 en3124	fuori da / rimanere senza		borrador	ia
 en3125	senza fiato		borrador	ia
-en3126	scaduto		borrador	ia
+en3126	superato, scaduto		borrador	ia
 en3127	fuori moda		borrador	ia
 en3128	fuori servizio		borrador	ia
 en3129	senza lavoro		borrador	ia
@@ -3146,7 +3146,7 @@ en3147	l'ossigeno		borrador	ia
 en3148	l'ostrica		borrador	ia
 en3149	lo strato di ozono		borrador	ia
 en3150	del pomeriggio, di sera		borrador	ia
-en3151	imballare		borrador	ia
+en3151	imballare, fare la valigia		borrador	ia
 en3152	il pacco		borrador	ia
 en3153	il pacchetto		borrador	ia
 en3154	la pagina		borrador	ia
@@ -3164,7 +3164,7 @@ en3165	pakistano / il pakistano		borrador	ia
 en3166	il palazzo reale		borrador	ia
 en3167	pallido		borrador	ia
 en3168	il palmo		borrador	ia
-en3169	il tegame		borrador	ia
+en3169	il tegame, la padella		borrador	ia
 en3170	Panama		borrador	ia
 en3171	panamense / il panamense		borrador	ia
 en3172	il pancake		borrador	ia
@@ -3219,7 +3219,7 @@ en3220	tranquillo		borrador	ia
 en3221	la pesca		borrador	ia
 en3222	il pavone		borrador	ia
 en3223	la vetta		borrador	ia
-en3224	la nocciolina		borrador	ia
+en3224	l'arachide, la nocciolina		borrador	ia
 en3225	la pera		borrador	ia
 en3226	i piselli		borrador	ia
 en3227	il pedone		borrador	ia
@@ -3272,10 +3272,10 @@ en3273	la fotocopia		borrador	ia
 en3274	la fotografia		borrador	ia
 en3275	il fotografo		borrador	ia
 en3276	la fotografia		borrador	ia
-en3277	la frase		borrador	ia
+en3277	l'espressione, la frase		borrador	ia
 en3278	la fisica		borrador	ia
 en3279	il pianoforte		borrador	ia
-en3280	scegliere		borrador	ia
+en3280	scegliere, raccogliere		borrador	ia
 en3281	raccogliere, rispondere		borrador	ia
 en3282	schizzinoso		borrador	ia
 en3283	il picnic		borrador	ia
@@ -3290,7 +3290,7 @@ en3291	la pila		borrador	ia
 en3292	la pillola		borrador	ia
 en3293	il cuscino		borrador	ia
 en3294	il pilota		borrador	ia
-en3295	lo spillo / appuntare		borrador	ia
+en3295	lo spillo, il PIN / appuntare		borrador	ia
 en3296	il pizzico		borrador	ia
 en3297	l'ananas		borrador	ia
 en3298	rosa / il rosa		borrador	ia
@@ -3476,7 +3476,7 @@ en3477	spegnere		borrador	ia
 en3478	il puzzle, il rompicapo		borrador	ia
 en3479	il pigiama		borrador	ia
 en3480	la piramide		borrador	ia
-en3481	la qualifica		borrador	ia
+en3481	il titolo di studio, la qualifica		borrador	ia
 en3482	qualificato		borrador	ia
 en3483	la quantità		borrador	ia
 en3484	il quarto		borrador	ia
@@ -3489,7 +3489,7 @@ en3490	veloce		borrador	ia
 en3491	velocemente		borrador	ia
 en3492	silenzioso, tranquillo		borrador	ia
 en3493	in silenzio		borrador	ia
-en3494	licenziarsi		borrador	ia
+en3494	licenziarsi, smettere		borrador	ia
 en3495	abbastanza		borrador	ia
 en3496	il quiz		borrador	ia
 en3497	il coniglio		borrador	ia
@@ -3500,7 +3500,7 @@ en3501	la racchetta		borrador	ia
 en3502	il termosifone		borrador	ia
 en3503	la radio		borrador	ia
 en3504	il ravanello		borrador	ia
-en3505	il binario		borrador	ia
+en3505	la rotaia, il binario		borrador	ia
 en3506	la ferrovia		borrador	ia
 en3507	la ferrovia		borrador	ia
 en3508	la stazione ferroviaria		borrador	ia
@@ -3698,7 +3698,7 @@ en3699	la barca a vela		borrador	ia
 en3700	il marinaio		borrador	ia
 en3701	l'insalata		borrador	ia
 en3702	lo stipendio		borrador	ia
-en3703	la vendita		borrador	ia
+en3703	la vendita, i saldi		borrador	ia
 en3704	il commesso		borrador	ia
 en3705	il venditore		borrador	ia
 en3706	la venditrice		borrador	ia
@@ -3762,7 +3762,7 @@ en3763	il gabbiano		borrador	ia
 en3764	il cavalluccio marino		borrador	ia
 en3765	la foca		borrador	ia
 en3766	la ricerca / cercare		borrador	ia
-en3767	il mare		borrador	ia
+en3767	la costa, il mare		borrador	ia
 en3768	la stagione		borrador	ia
 en3769	il condimento		borrador	ia
 en3770	il posto		borrador	ia
@@ -3820,7 +3820,7 @@ en3821	diversi		borrador	ia
 en3822	cucire		borrador	ia
 en3823	la macchina da cucire		borrador	ia
 en3824	il sesso		borrador	ia
-en3825	l'ombra		borrador	ia
+en3825	l'ombra, la tonalità		borrador	ia
 en3826	l'ombra		borrador	ia
 en3827	scuotere		borrador	ia
 en3828	dovere		borrador	ia

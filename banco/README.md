@@ -58,8 +58,9 @@ el repaso no reemplaza a una persona nativa.
 | 4 (2026-12-26) | Lo que sigue: 29 de A1 y 471 de A2 (hasta el `id` en2830) | `repasos/lote-04.tsv` |
 | 5 (2026-12-29) | Lo que sigue: 271 de A2 y 229 de B1 (hasta el `id` en0648) | `repasos/lote-05.tsv` |
 | 6 (2026-12-29) | Lo que sigue: 500 de B1 (hasta el `id` en2365) | `repasos/lote-06.tsv` |
+| 7 (2026-12-29) | Lo que sigue: 500 de B1 (hasta el `id` en3953) | `repasos/lote-07.tsv` |
 
-El lote 7 sigue desde ahí, con B1 (faltan 777) y luego las que no tienen nivel.
+El lote 8 sigue desde ahí, con B1 (faltan 277) y luego las que no tienen nivel.
 
 - Una misma traducción no se repite por cada tipo gramatical (`dónde / donde`, no 4 veces).
 - «,» separa opciones del mismo uso; « / » separa usos distintos.
