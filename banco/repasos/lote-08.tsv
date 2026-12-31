@@ -1,0 +1,92 @@
+id	palabra	idioma	antes	despues	motivo
+en3967	smoking	es	el tabaquismo	fumar, el tabaquismo	corrección
+en3984	soap opera	es	la teleserie	la telenovela, la teleserie	corrección
+en4047	spare	pt	reserva / dispensar	de reserva / dispensar	corrección
+en4047	spare	fr	de rechange / épargner	de rechange / se passer de	corrección
+en4193	sunbathe	es	tomar sol	tomar el sol	corrección
+en4202	supper	pt	a ceia	o jantar, a ceia	corrección
+en4202	supper	fr	le souper	le dîner, le souper	corrección
+en4202	supper	de	das Abendbrot	das Abendessen, das Abendbrot	corrección
+en4257	take away	es	llevar	llevarse	corrección
+en4257	take away	pt	levar	levar embora	corrección
+en4262	take off	es	quitarse	quitarse, despegar	corrección
+en4262	take off	pt	tirar	tirar, decolar	corrección
+en4262	take off	fr	enlever	enlever, décoller	corrección
+en4262	take off	it	togliersi	togliersi, decollare	corrección
+en4262	take off	de	ausziehen	ausziehen, abheben	corrección
+en4278	tap	es	la llave del agua	el grifo, la llave del agua	corrección
+en4295	technology	de	die Technik	die Technologie, die Technik	corrección
+en4311	term	es	el semestre	el trimestre, el semestre	corrección
+en4311	term	pt	o semestre	o trimestre, o semestre	corrección
+en4311	term	de	das Semester	das Trimester, das Semester	corrección
+en4427	tight	es	ajustado	ajustado, apretado	corrección
+en4429	till	de	bis / bis	bis	repetida
+en4488	tracksuit	es	el conjunto deportivo	el chándal, el conjunto deportivo	corrección
+en4493	traffic jam	es	el taco	el atasco, el taco	corrección
+en4499	training	es	la capacitación	el entrenamiento, la capacitación	corrección
+en4499	training	fr	la formation	l'entraînement, la formation	corrección
+en4499	training	it	la formazione	l'allenamento, la formazione	corrección
+en4499	training	de	die Ausbildung	das Training, die Ausbildung	corrección
+en4501	transfer	de	überweisen	übertragen, überweisen	corrección
+en4505	transport	de	der Verkehr	der Transport, der Verkehr	corrección
+en4506	trash can	es	el basurero	el cubo de basura, el basurero	corrección
+en4549	turn up	es	aparecer	aparecer, subir el volumen	corrección
+en4549	turn up	pt	aparecer	aparecer, aumentar o volume	corrección
+en4549	turn up	fr	se pointer	se présenter, monter le son	corrección
+en4549	turn up	it	presentarsi	presentarsi, alzare il volume	corrección
+en4549	turn up	de	auftauchen	auftauchen, lauter stellen	corrección
+en4550	turning	es	la vuelta	la bocacalle, la vuelta	corrección
+en4591	unfair	de	unfair	unfair, ungerecht	corrección
+en4610	unlucky	de	unglücklich	vom Pech verfolgt, glücklos	corrección
+en4651	vegetarian	es	vegetariano	el vegetariano / vegetariano	corrección
+en4651	vegetarian	pt	vegetariano	o vegetariano / vegetariano	corrección
+en4651	vegetarian	fr	végétarien	le végétarien / végétarien	corrección
+en4651	vegetarian	it	vegetariano	il vegetariano / vegetariano	corrección
+en4651	vegetarian	de	vegetarisch	der Vegetarier / vegetarisch	corrección
+en4676	visa	es	la visa	el visado, la visa	corrección
+en4697	waitress	es	la mesera	la camarera, la mesera	corrección
+en4702	walking	es	el senderismo	la caminata, el senderismo	corrección
+en4702	walking	fr	la marche	la marche, la randonnée	corrección
+en4702	walking	it	il camminare	la camminata, l'escursionismo	corrección
+en4702	walking	de	das Wandern	das Gehen, das Wandern	corrección
+en4705	wallet	es	la billetera	la billetera, la cartera	corrección
+en4708	wardrobe	es	el clóset	el armario, el clóset	corrección
+en4750	web	es	la telaraña	la web, la telaraña	corrección
+en4750	web	pt	a teia	a web, a teia	corrección
+en4750	web	fr	la toile	le web, la toile	corrección
+en4750	web	it	la ragnatela	il web, la ragnatela	corrección
+en4750	web	de	das Netz	das Web, das Spinnennetz	corrección
+en4824	whatever	fr	quoi que / n'importe quel	quoi que ce soit / n'importe quel	corrección
+en4892	wildlife	es	la fauna	la fauna, la vida silvestre	corrección
+en4930	work out	es	entrenar	entrenar, resolver	corrección
+en4930	work out	pt	malhar	malhar, resolver	corrección
+en4930	work out	fr	s'entraîner	s'entraîner, résoudre	corrección
+en4930	work out	it	allenarsi	allenarsi, risolvere	corrección
+en4930	work out	de	trainieren	trainieren, herausfinden	corrección
+en4962	written	de	schriftlich	geschrieben, schriftlich	corrección
+en0162	apricot	es	el albaricoque	el albaricoque, el damasco	corrección
+en0259	bacon	es	el tocino	el beicon, el tocino	corrección
+en0259	bacon	fr	le lard	le bacon, le lard	corrección
+en0261	badge	pt	o broche	o distintivo, o broche	corrección
+en0261	badge	it	la spilla	il distintivo, la spilla	corrección
+en0305	Basque	es	el vasco	el euskera, el vasco	corrección
+en0312	bathrobe	es	la bata de baño	el albornoz, la bata de baño	corrección
+en0326	beans	es	los frijoles	los frijoles, las judías	corrección
+en0378	binder	es	la carpeta	el archivador, la carpeta	corrección
+en0385	birthday cake	es	la torta de cumpleaños	el pastel de cumpleaños, la torta de cumpleaños	corrección
+en0402	blender	es	la licuadora	la licuadora, la batidora	corrección
+en0404	blinds	it	le tapparelle	le veneziane, le tapparelle	corrección
+en0418	blunt	pt	cego	sem corte, cego	corrección
+en0454	bottle opener	es	el destapador	el abrebotellas, el destapador	corrección
+en0458	bow tie	es	la corbata de moño	la pajarita, la corbata de moño	corrección
+en0460	bowling	es	el bowling	los bolos, el bowling	corrección
+en0499	brown eyes	es	los ojos cafés	los ojos marrones, los ojos cafés	corrección
+en0524	bus driver	es	el conductor de bus	el conductor de autobús, el conductor de bus	corrección
+en0635	car rental	es	el arriendo de autos	el alquiler de coches, el arriendo de autos	corrección
+en0637	caravan	es	la casa rodante	la caravana, la casa rodante	corrección
+en0728	check-in desk	es	el mostrador de check-in	el mostrador de facturación, el mostrador de check-in	corrección
+en0756	chimney	it	il camino	il comignolo, il camino	corrección
+en0765	choke	de	ersticken	sich verschlucken, ersticken	corrección
+en0795	clear the table	es	levantar la mesa	recoger la mesa, levantar la mesa	corrección
+en0876	concrete	es	el hormigón	el hormigón, el concreto	corrección
+en0876	concrete	it	il cemento	il calcestruzzo, il cemento	corrección
