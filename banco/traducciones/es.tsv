@@ -909,7 +909,7 @@ en0907	la cocina (el aparato)		borrador	ia
 en0908	la galleta		borrador	ia
 en0909	la cocina		borrador	ia
 en0910	genial, fresco / ¡genial! / enfriar		borrador	ia
-en0911	enfriarse		borrador	ia
+en0911	volver a la calma, enfriarse		borrador	ia
 en0912	el cobre		borrador	ia
 en0913	la copia / copiar		borrador	ia
 en0914	el coral		borrador	ia
@@ -917,7 +917,7 @@ en0915	central / el corazón		borrador	ia
 en0916	el sacacorchos		borrador	ia
 en0917	el maíz		borrador	ia
 en0918	la esquina		borrador	ia
-en0919	el almacén de barrio		borrador	ia
+en0919	la tienda de barrio, el almacén de barrio		borrador	ia
 en0920	correcto		borrador	ia
 en0921	la corrección		borrador	ia
 en0922	el pasillo		borrador	ia
@@ -984,7 +984,7 @@ en0982	el choque / chocar		borrador	ia
 en0983	el lápiz de cera		borrador	ia
 en0984	loco		borrador	ia
 en0985	color crema / la crema		borrador	ia
-en0986	la torta de crema		borrador	ia
+en0986	el pastel de crema, la torta de crema		borrador	ia
 en0987	cremoso		borrador	ia
 en0988	crear		borrador	ia
 en0989	creativo		borrador	ia
@@ -1105,7 +1105,7 @@ en1103	encantado		borrador	ia
 en1104	entregar		borrador	ia
 en1105	la entrega		borrador	ia
 en1106	la demanda / exigir		borrador	ia
-en1107	la mezclilla		borrador	ia
+en1107	la tela vaquera, la mezclilla		borrador	ia
 en1108	Dinamarca		borrador	ia
 en1109	el dentista		borrador	ia
 en1110	el desodorante		borrador	ia
@@ -1251,7 +1251,7 @@ en1249	el contrabajo		borrador	ia
 en1250	la habitación doble		borrador	ia
 en1251	la duda		borrador	ia
 en1252	la masa		borrador	ia
-en1253	la dona		borrador	ia
+en1253	el dónut, la dona		borrador	ia
 en1254	abajo / por		borrador	ia
 en1255	la descarga / descargar		borrador	ia
 en1256	abajo		borrador	ia
@@ -1314,9 +1314,9 @@ en1312	la oreja, el oído		borrador	ia
 en1313	el dolor de oído		borrador	ia
 en1314	temprano		borrador	ia
 en1315	ganar		borrador	ia
-en1316	los audífonos		borrador	ia
+en1316	los auriculares, los audífonos		borrador	ia
 en1317	el pendiente, el arete		borrador	ia
-en1318	los aretes		borrador	ia
+en1318	los pendientes, los aretes		borrador	ia
 en1319	las orejas		borrador	ia
 en1320	la tierra		borrador	ia
 en1321	el terremoto		borrador	ia
@@ -1467,15 +1467,15 @@ en1465	la experiencia		borrador	ia
 en1466	con experiencia		borrador	ia
 en1467	el experimento		borrador	ia
 en1468	el experto		borrador	ia
-en1469	vencer		borrador	ia
-en1470	vencido		borrador	ia
+en1469	caducar, vencer		borrador	ia
+en1470	caducado, vencido		borrador	ia
 en1471	explicar		borrador	ia
 en1472	la explicación		borrador	ia
 en1473	explorar		borrador	ia
 en1474	el explorador		borrador	ia
 en1475	expresar		borrador	ia
 en1476	la expresión		borrador	ia
-en1477	la extensión eléctrica		borrador	ia
+en1477	el alargador, la extensión eléctrica		borrador	ia
 en1478	extinto		borrador	ia
 en1479	extra / más / el extra		borrador	ia
 en1480	extragrande		borrador	ia
@@ -1537,7 +1537,7 @@ en1535	tener ganas de		borrador	ia
 en1536	el sentimiento		borrador	ia
 en1537	los pies		borrador	ia
 en1538	femenino		borrador	ia
-en1539	la cerca		borrador	ia
+en1539	la valla, la cerca		borrador	ia
 en1540	la esgrima		borrador	ia
 en1541	el ferry		borrador	ia
 en1542	el festival		borrador	ia
@@ -1590,7 +1590,7 @@ en1588	los primeros auxilios		borrador	ia
 en1589	el nombre de pila		borrador	ia
 en1590	el primer año		borrador	ia
 en1591	el pescado, el pez / pescar		borrador	ia
-en1592	la tienda de pescado frito con papas		borrador	ia
+en1592	la freiduría, la tienda de pescado frito con papas		borrador	ia
 en1593	el pescador		borrador	ia
 en1594	la pesca		borrador	ia
 en1595	la caña de pescar		borrador	ia
@@ -1613,14 +1613,14 @@ en1611	las chanclas		borrador	ia
 en1612	flotar		borrador	ia
 en1613	la inundación / inundar		borrador	ia
 en1614	el suelo / el piso		borrador	ia
-en1615	la florería		borrador	ia
+en1615	la floristería, la florería		borrador	ia
 en1616	la harina		borrador	ia
 en1617	fluir		borrador	ia
 en1618	la flor		borrador	ia
 en1619	la gripe		borrador	ia
 en1620	fluido		borrador	ia
 en1621	esponjoso		borrador	ia
-en1622	tirar la cadena		borrador	ia
+en1622	tirar de la cadena, tirar la cadena		borrador	ia
 en1623	la flauta		borrador	ia
 en1624	volar / la mosca		borrador	ia
 en1625	el potro		borrador	ia
@@ -1716,7 +1716,7 @@ en1714	el pelaje		borrador	ia
 en1715	furioso		borrador	ia
 en1716	amueblado		borrador	ia
 en1717	los muebles		borrador	ia
-en1718	la mueblería		borrador	ia
+en1718	la tienda de muebles, la mueblería		borrador	ia
 en1719	peludo		borrador	ia
 en1720	más lejos / adicional		borrador	ia
 en1721	el más lejano		borrador	ia
@@ -1844,7 +1844,7 @@ en1842	el saltamontes		borrador	ia
 en1843	agradecido		borrador	ia
 en1844	el rallador		borrador	ia
 en1845	gris		borrador	ia
-en1846	grasoso		borrador	ia
+en1846	grasiento, grasoso		borrador	ia
 en1847	genial / ¡genial!		borrador	ia
 en1848	Grecia		borrador	ia
 en1849	griego / el griego		borrador	ia
@@ -1879,7 +1879,7 @@ en1877	la casa de huéspedes		borrador	ia
 en1878	el guía / guiar		borrador	ia
 en1879	la guía de viaje		borrador	ia
 en1880	culpable		borrador	ia
-en1881	el cuy		borrador	ia
+en1881	la cobaya, el cuy		borrador	ia
 en1882	la guitarra		borrador	ia
 en1883	el guitarrista		borrador	ia
 en1884	el chicle / la encía		borrador	ia
@@ -1890,7 +1890,7 @@ en1888	la gimnasia		borrador	ia
 en1889	el hábito		borrador	ia
 en1890	el hábitat		borrador	ia
 en1891	el pelo		borrador	ia
-en1892	el cintillo		borrador	ia
+en1892	la diadema, el cintillo		borrador	ia
 en1893	el corte de pelo		borrador	ia
 en1894	el peluquero		borrador	ia
 en1895	la peluquería		borrador	ia
@@ -1953,7 +1953,7 @@ en1951	Es mi amigo del colegio.		borrador	ia
 en1952	Es muy divertido.		borrador	ia
 en1953	la cabeza		borrador	ia
 en1954	el dolor de cabeza		borrador	ia
-en1955	la vincha		borrador	ia
+en1955	la cinta para el pelo, la vincha		borrador	ia
 en1956	el titular		borrador	ia
 en1957	los auriculares		borrador	ia
 en1958	el director del colegio		borrador	ia
@@ -2002,10 +2002,10 @@ en2000	Hola.		borrador	ia
 en2001	escondido		borrador	ia
 en2002	esconder		borrador	ia
 en2003	alto		borrador	ia
-en2004	la silla para bebé		borrador	ia
+en2004	la trona, la silla para bebé		borrador	ia
 en2005	los tacones altos		borrador	ia
 en2006	el salto alto		borrador	ia
-en2007	el destacador		borrador	ia
+en2007	el subrayador, el destacador		borrador	ia
 en2008	las mechas		borrador	ia
 en2009	la colina		borrador	ia
 en2010	lo, le		borrador	ia
@@ -2272,7 +2272,7 @@ en2271	el hielo		borrador	ia
 en2272	el helado		borrador	ia
 en2273	la heladería		borrador	ia
 en2274	el hockey sobre hielo		borrador	ia
-en2275	la paleta helada		borrador	ia
+en2275	el polo, la paleta helada		borrador	ia
 en2276	los patines de hielo		borrador	ia
 en2277	el patinaje sobre hielo		borrador	ia
 en2278	el té helado		borrador	ia
@@ -2282,7 +2282,7 @@ en2281	helado		borrador	ia
 en2282	el documento de identidad, el carnet		borrador	ia
 en2283	el carnet de identidad		borrador	ia
 en2284	la idea		borrador	ia
-en2285	la cédula de identidad		borrador	ia
+en2285	el carné de identidad, la cédula de identidad		borrador	ia
 en2286	si		borrador	ia
 en2287	enfermo		borrador	ia
 en2288	ilegal		borrador	ia
@@ -2340,7 +2340,7 @@ en2339	el ingrediente		borrador	ia
 en2340	los ingredientes		borrador	ia
 en2341	herir		borrador	ia
 en2342	herido		borrador	ia
-en2343	la lesión		borrador	ia
+en2343	la lesión, la herida		borrador	ia
 en2344	la tinta		borrador	ia
 en2345	la consulta		borrador	ia
 en2346	el insecto		borrador	ia
@@ -2469,7 +2469,7 @@ en2468	celoso		borrador	ia
 en2469	los jeans		borrador	ia
 en2470	el jeep		borrador	ia
 en2471	la medusa		borrador	ia
-en2472	el suéter		borrador	ia
+en2472	el jersey, el suéter		borrador	ia
 en2473	el avión a reacción		borrador	ia
 en2474	el desfase horario		borrador	ia
 en2475	la joyería		borrador	ia
@@ -2551,13 +2551,13 @@ en2550	la lactosa		borrador	ia
 en2551	la escalera de mano		borrador	ia
 en2552	el cucharón		borrador	ia
 en2553	la señora		borrador	ia
-en2554	la chinita		borrador	ia
+en2554	la mariquita, la chinita		borrador	ia
 en2555	el lago		borrador	ia
 en2556	el cordero		borrador	ia
 en2557	la lámpara		borrador	ia
 en2558	aterrizar / la tierra		borrador	ia
 en2559	el teléfono fijo		borrador	ia
-en2560	el propietario		borrador	ia
+en2560	el casero, el propietario		borrador	ia
 en2561	el paisaje		borrador	ia
 en2562	el idioma		borrador	ia
 en2563	la computadora portátil		borrador	ia
@@ -2639,7 +2639,7 @@ en2638	acostarse		borrador	ia
 en2639	la vida		borrador	ia
 en2640	el ascensor / levantar		borrador	ia
 en2641	ligero / la luz / encender		borrador	ia
-en2642	celeste		borrador	ia
+en2642	celeste, azul claro		borrador	ia
 en2643	la bombilla		borrador	ia
 en2644	verde claro		borrador	ia
 en2645	el encendedor		borrador	ia
@@ -2700,7 +2700,7 @@ en2699	esperar con ganas, tener ganas de		borrador	ia
 en2700	parecerse a		borrador	ia
 en2701	tener cuidado		borrador	ia
 en2702	consultar, buscar		borrador	ia
-en2703	el físico		borrador	ia
+en2703	el aspecto, el físico		borrador	ia
 en2704	suelto, holgado		borrador	ia
 en2705	el camión		borrador	ia
 en2706	perder		borrador	ia
@@ -2758,7 +2758,7 @@ en2757	el maratón		borrador	ia
 en2758	marzo		borrador	ia
 en2759	la margarina		borrador	ia
 en2760	la nota		borrador	ia
-en2761	el plumón		borrador	ia
+en2761	el rotulador, el plumón		borrador	ia
 en2762	el mercado		borrador	ia
 en2763	el puesto del mercado		borrador	ia
 en2764	la mermelada de naranja		borrador	ia
@@ -2833,7 +2833,7 @@ en2832	la milla		borrador	ia
 en2833	la leche		borrador	ia
 en2834	el batido		borrador	ia
 en2835	el millón / un millón		borrador	ia
-en2836	la carne molida		borrador	ia
+en2836	la carne picada, la carne molida		borrador	ia
 en2837	importar / la mente		borrador	ia
 en2838	mío, mía		borrador	ia
 en2839	el agua mineral		borrador	ia

@@ -2,7 +2,7 @@
 
 | Archivo | Qué es |
 |---|---|
-| `banco_palabras_ingles.tsv` | Banco original de Francisca (4.996 filas, **cerrado**: no agregar ni quitar; el 2026-10-31 Francisca quitó 4 expresiones universales: *oh, oh dear, wow, hooray*). |
+| `banco_palabras_ingles.tsv` | Banco original de Francisca (4.996 filas, **cerrado**: no agregar ni quitar; el 2026-10-31 Francisca quitó 4 expresiones universales: *oh, oh dear, wow, hooray*; el 2026-12-31 aprobó corregir la escritura de en4609: *unlikey* → *unlikely*). |
 | `conceptos.tsv` | El mismo banco con un `id` estable por fila (`en0001` … `en5000`, con 4 ids sin usar: en2043, en3062, en3063, en4952). |
 | `traducciones/<idioma>.tsv` | Una fila por concepto traducido: `id, texto, ipa, estado, fuente`. |
 
@@ -60,8 +60,9 @@ el repaso no reemplaza a una persona nativa.
 | 6 (2026-12-29) | Lo que sigue: 500 de B1 (hasta el `id` en2365) | `repasos/lote-06.tsv` |
 | 7 (2026-12-29) | Lo que sigue: 500 de B1 (hasta el `id` en3953) | `repasos/lote-07.tsv` |
 | 8 (2026-12-31) | Lo que sigue: 277 de B1 (con eso B1 queda completo) y 223 sin nivel (hasta el `id` en0906) | `repasos/lote-08.tsv` |
+| 9 (2026-12-31) | Lo que sigue: 500 sin nivel (hasta el `id` en3039) | `repasos/lote-09.tsv` |
 
-El lote 9 sigue desde ahí, con las que no tienen nivel (faltan 998).
+El lote 10 es el último: las 498 que quedan sin nivel.
 
 - Una misma traducción no se repite por cada tipo gramatical (`dónde / donde`, no 4 veces).
 - «,» separa opciones del mismo uso; « / » separa usos distintos.
