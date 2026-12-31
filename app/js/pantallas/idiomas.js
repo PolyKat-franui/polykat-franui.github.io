@@ -1,7 +1,7 @@
 // ---------- Idiomas ----------
 import { t, nombreIdioma } from '../i18n.js';
 import { sonido } from '../sonido.js';
-import { $$, esc, vista, toast, ir } from '../ui.js';
+import { $$, esc, vista, toast, ir, vigencia } from '../ui.js';
 import { S, guardar } from '../estado.js';
 import { htmlArana } from '../marco.js';
 
@@ -12,7 +12,9 @@ async function cargarIdiomas() {
 }
 
 export async function vistaIdiomas() {
+  const vigente = vigencia();
   await cargarIdiomas();
+  if (!vigente()) return;
   const nativo = S.ajustes.nativo;
   const nodos = idiomas.filter((i) => i.code !== nativo).map((i) => {
     const pronto = i.estado === 'proximamente';

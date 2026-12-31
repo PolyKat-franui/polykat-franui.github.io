@@ -1,7 +1,7 @@
 // ---------- Buzón de sugerencias ----------
 import { t, tn } from '../i18n.js';
 import * as nube from '../nube.js';
-import { $, $$, esc, vista, toast, modal, htmlCargando, htmlVacio } from '../ui.js';
+import { $, $$, esc, vista, toast, modal, htmlCargando, htmlVacio, vigencia } from '../ui.js';
 import { S, guardarYa, conCuenta } from '../estado.js';
 import { ultimaVersion } from '../marco.js';
 import { resumenRetorno } from '../medicion.js';
@@ -52,11 +52,14 @@ async function pintarRetorno() {
 
 export async function vistaBuzon() {
   if (!esCreadora()) { location.hash = '#/ajustes'; return; }
+  const vigente = vigencia();
   vista.innerHTML = `<section class="pagina angosta"><h1 class="display">${t('buzon_titulo')}</h1>${htmlCargando()}</section>`;
   let lista;
   try { lista = await nube.leerSugerencias(); } catch {
+    if (!vigente()) return;
     vista.innerHTML = `<section class="pagina angosta"><h1 class="display">${t('buzon_titulo')}</h1><p class="aviso">${t('buzon_error')}</p></section>`; return;
   }
+  if (!vigente()) return;
   const fecha = (ms) => new Date(ms).toLocaleString(S.ajustes.nativo || 'es', { day: 'numeric', month: 'short', year: 'numeric', hour: '2-digit', minute: '2-digit' });
   const sinLeer = lista.filter((x) => !x.leida).length;
   vista.innerHTML = `
@@ -92,6 +95,7 @@ export async function vistaBuzon() {
         toast(err?.code === 'permission-denied' ? t('buzon_sin_permiso') : t('buzon_error'));
       }
       b.disabled = false;
+      if (!vigente()) return;
       $('.buzon .suave').textContent = tn('buzon_nuevas_n', lista.filter((y) => !y.leida).length);
     });
     $('[data-borrar]', li).addEventListener('click', () => {
@@ -99,7 +103,7 @@ export async function vistaBuzon() {
       $('#buzon-borrar-si').addEventListener('click', async () => {
         $('#modal').close();
         await nube.borrarSugerencia(x.id).then(() => toast(t('buzon_borrar_ok'))).catch(() => toast(t('buzon_error')));
-        vistaBuzon();
+        if (vigente()) vistaBuzon();
       });
     });
   });

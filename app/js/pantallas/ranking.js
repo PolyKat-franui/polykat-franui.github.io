@@ -3,7 +3,7 @@ import { t } from '../i18n.js';
 import * as store from '../store.js';
 import { ICON } from '../iconos.js';
 import * as nube from '../nube.js';
-import { $, $$, esc, vista, htmlCargando, htmlVacio } from '../ui.js';
+import { $, $$, esc, vista, htmlCargando, htmlVacio, vigencia } from '../ui.js';
 import { S, conCuenta, filaRanking, conectarGoogle } from '../estado.js';
 
 let campoRanking = 'racha';
@@ -27,6 +27,8 @@ function cabeceraLiga() {
 
 export async function vistaRanking() {
   const campo = campoRanking;
+  const vigente = vigencia();
+  const sigueAqui = () => vigente() && campoRanking === campo; // misma pantalla y misma pestaña
   const yo = filaRanking();
   const uid = S.perfil.cuenta?.uid;
   const ayer = store.diaLocal(Date.now() - 864e5);
@@ -62,7 +64,7 @@ export async function vistaRanking() {
   try {
     if (S.ajustes.ranking !== false) await nube.publicarRanking(uid, yo);
     let filas = (await nube.leerRanking(campo)).filter(deMiLiga);
-    if (campoRanking !== campo) return; // cambió de pestaña mientras cargaba
+    if (!sigueAqui()) return; // cambió de pestaña o de pantalla mientras cargaba
     if (S.ajustes.ranking !== false && !filas.some((f) => f.uid === uid)) filas.push({ ...yo, uid });
     filas = filas.map((f) => (f.uid === uid ? { ...f, ...yo, uid } : f)).sort((x, y) => valor(y) - valor(x));
     const mio = filas.findIndex((f) => f.uid === uid);
@@ -71,6 +73,7 @@ export async function vistaRanking() {
       ${filas.length <= 1 ? htmlVacio(t(campo === 'xp' ? 'liga_solo' : 'rank_vacio'), campo === 'xp' ? 'guino' : 'pensando', 'aviso') : ''}
       ${S.ajustes.ranking === false ? `<p class="aviso">${t('rank_oculto')}</p>` : mio >= 0 ? `<p class="suave centro">${t('rank_puesto', { n: mio + 1 })}</p>` : ''}`);
   } catch {
+    if (!sigueAqui()) return;
     marco(`<ol class="ranking">${fila({ ...yo, uid }, 1)}</ol><p class="aviso">${t('rank_error')}</p>`);
   }
 }

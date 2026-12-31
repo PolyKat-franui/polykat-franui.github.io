@@ -3,7 +3,7 @@
 //      (o instala playwright en el proyecto: npm i -D playwright)
 import { createRequire } from 'node:module';
 import assert from 'node:assert/strict';
-import { mkdirSync } from 'node:fs';
+import { mkdirSync, readFileSync } from 'node:fs';
 import { servir } from '../scripts/servir.mjs';
 
 const require = createRequire(import.meta.url);
@@ -661,6 +661,37 @@ try {
     await foto(p, `15-${nombre}-tarjeta`);
     await c.close();
     paso(`Formato ${nombre} (${viewport.width}×${viewport.height}), francés`);
+  }
+
+  // ---------------- Conexión lenta: una pantalla que termina tarde no tapa a la nueva ----------------
+  {
+    const unId = JSON.parse(readFileSync(new URL('../app/data/banco/conceptos.json', import.meta.url), 'utf8'))[0][0];
+    const estado = JSON.stringify({ perfil: { elegido: true }, aprendiendo: 'en', ajustes: { nativo: 'es' }, favoritos: { en: [unId] }, tutorialVisto: true });
+    const lentas = ['aprender', `tema/${encodeURIComponent('Comida y bebida')}`, 'estudiar', 'libre', 'palabra', 'favoritos', 'idiomas', 'novedades'];
+    const tapadas = [];
+    for (const ruta of lentas) {
+      const c = await nuevaPagina({ width: 390, height: 844 }, { serviceWorkers: 'block' });
+      await c.ctx.addInitScript((e) => localStorage.setItem('franui:v1', e), estado);
+      let soltar; const puerta = new Promise((r) => { soltar = r; });
+      await c.ctx.route('**/data/**', async (r) => { await puerta; await r.continue(); });
+      const enCurso = new Set();
+      c.page.on('request', (r) => { if (r.url().includes('/data/')) enCurso.add(r); });
+      for (const fin of ['requestfinished', 'requestfailed']) c.page.on(fin, (r) => enCurso.delete(r));
+      await c.page.goto(`${URL_APP}#/${ruta}`);
+      await c.page.waitForFunction((n) => document.body.dataset.ruta === n, ruta.split('/')[0]);
+      await c.page.evaluate(() => { location.hash = '#/ajustes'; });
+      await c.page.locator('#aj-ipa').waitFor();
+      soltar();
+      // Se espera a que lleguen todos los datos (una pantalla puede pedir más al recibir los primeros)
+      for (let vuelta = 0; vuelta < 3; vuelta++) {
+        while (enCurso.size) await c.page.waitForTimeout(50);
+        await c.page.waitForTimeout(300);
+      }
+      if (!(await c.page.locator('#aj-ipa').count())) tapadas.push(ruta);
+      await c.ctx.close();
+    }
+    assert.deepEqual(tapadas, [], 'pantallas lentas que taparon a la nueva');
+    paso('Conexión lenta: salir de una pantalla antes de que cargue no la dibuja encima');
   }
 
   assert.deepEqual(errores, [], 'errores en la consola');

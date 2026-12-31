@@ -7,7 +7,7 @@ import { hablar } from '../voz.js';
 import { ICON } from '../iconos.js';
 import { sonido } from '../sonido.js';
 import * as PD from '../palabra-dia.js';
-import { $, $$, esc, vista, cara, toast, htmlVacio, cargando, marcar, estallarCorazones } from '../ui.js';
+import { $, $$, esc, vista, cara, toast, htmlVacio, cargando, marcar, estallarCorazones, vigencia } from '../ui.js';
 import { S, guardar } from '../estado.js';
 import { EMOJI_MEGA } from '../marco.js';
 
@@ -31,10 +31,12 @@ export async function pintarPalabraMenu() {
 }
 
 export async function vistaPalabra() {
+  const vigente = vigencia();
   cargando();
   const meta = idiomaPrincipal(), nativo = S.ajustes.nativo;
   const id = await idPalabraDia();
   await Promise.all([...PD.IDIOMAS_PALABRA.map((l) => banco.cargarIdioma(l)), banco.cargarEjemplos(meta), banco.cargarEjemplos(nativo)]);
+  if (!vigente()) return;
   const c = id && banco.concepto(id), a = id && banco.texto(meta, id);
   if (!c || !a) {
     vista.innerHTML = `<section class="pagina angosta centro">${htmlVacio(t('pd_sin'))}</section>`;

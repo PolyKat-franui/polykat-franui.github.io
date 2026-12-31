@@ -5,7 +5,7 @@ import { dificultad } from '../srs.js';
 import { ordenar, grupoDificultad, bloques, bloqueActual } from '../sesion.js';
 import * as banco from '../banco.js';
 import { ICON } from '../iconos.js';
-import { $, $$, esc, vista, toast, cargando } from '../ui.js';
+import { $, $$, esc, vista, toast, cargando, vigencia } from '../ui.js';
 import { S } from '../estado.js';
 import { vistaIdiomas } from './idiomas.js';
 
@@ -23,8 +23,10 @@ function resumenMega(lista, mega, prog) {
 export async function vistaAprender() {
   if (!S.aprendiendo) return vistaIdiomas();
   const meta = S.aprendiendo, nativo = S.ajustes.nativo;
+  const vigente = vigencia();
   cargando();
   await banco.prepararPar(meta, nativo);
+  if (!vigente()) return;
   const lista = banco.disponibles(meta, nativo);
   const prog = store.progresoDe(S, meta);
   const nodos = MEGA_TEMAS.map((m, i) => {
@@ -92,8 +94,10 @@ export async function vistaTema(r) {
   const mega = r.args[0];
   if (!S.aprendiendo || !MEGA_TEMAS.includes(mega)) return void (location.hash = '#/aprender');
   const meta = S.aprendiendo, nativo = S.ajustes.nativo;
+  const vigente = vigencia();
   cargando();
   await banco.prepararPar(meta, nativo);
+  if (!vigente()) return;
   const lista = banco.disponibles(meta, nativo);
   const base = lista.filter((c) => c.megas.includes(mega));
   const prog = store.progresoDe(S, meta);

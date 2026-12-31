@@ -7,7 +7,7 @@ import { sonido, activarSonido } from '../sonido.js';
 import { musica } from '../musica.js';
 import * as nube from '../nube.js';
 import * as rec from '../recordatorio.js';
-import { $, $$, esc, vista, toast, modal, router } from '../ui.js';
+import { $, $$, esc, vista, toast, modal, router, vigencia } from '../ui.js';
 import { S, setS, guardar, guardarYa, conCuenta, publicarMiRanking, conectarGoogle, salirDeGoogle, aplicarAjustes } from '../estado.js';
 import { pintarMarco, cambiarNativo, srcFlor } from '../marco.js';
 import { instalada, iconoApp, botonInstalar } from '../instalacion.js';
@@ -153,7 +153,8 @@ export function vistaAjustes() {
     e.preventDefault();
     if (!store.agregarSugerencia(S, $('#aj-sug').value)) return;
     guardarYa();
-    enviarSugerenciasPendientes().then((n) => { toast(t(n ? 'sug_enviada' : 'sug_pendiente')); vistaAjustes(); });
+    const vigente = vigencia();
+    enviarSugerenciasPendientes().then((n) => { toast(t(n ? 'sug_enviada' : 'sug_pendiente')); if (vigente()) vistaAjustes(); });
   });
   $$('[data-modal]').forEach((b) => b.addEventListener('click', () => {
     const m = b.dataset.modal;

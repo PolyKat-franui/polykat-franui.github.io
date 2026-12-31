@@ -10,7 +10,7 @@ import { ICON } from '../iconos.js';
 import { sonido } from '../sonido.js';
 import { lluvia } from '../adornos.js';
 import * as J from '../jardin.js';
-import { $, $$, esc, vista, cara, toast, modal, router, cargando, marcar, sinMovimiento, estallarCorazones } from '../ui.js';
+import { $, $$, esc, vista, cara, toast, modal, router, cargando, marcar, sinMovimiento, estallarCorazones, vigencia } from '../ui.js';
 import { S, sesion, setSesion, guardar } from '../estado.js';
 import { kittyAbrir } from '../kitty-chat.js';
 import { actualizarChips, insignia, EMOJI_MEGA, hoyRevisadas, etapaHoy, srcFlor } from '../marco.js';
@@ -41,8 +41,10 @@ function idsParaEstudiar(q, meta, nativo) {
 export async function vistaEstudiar(r) {
   if (!S.aprendiendo) return void (location.hash = '#/idiomas');
   const meta = S.aprendiendo, nativo = S.ajustes.nativo;
+  const vigente = vigencia();
   cargando();
   await banco.prepararPar(meta, nativo);
+  if (!vigente()) return;
   const ids = idsParaEstudiar(r.q, meta, nativo);
   const prog = store.progresoDe(S, meta);
   const libre = r.q.get('libre') === '1' || r.q.get('fav') === '1' || !!r.q.get('ids');
