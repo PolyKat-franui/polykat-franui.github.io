@@ -4,7 +4,7 @@ import * as store from '../store.js';
 import { dificultad } from '../srs.js';
 import { filtrarLibre, ordenar } from '../sesion.js';
 import * as banco from '../banco.js';
-import { $, $$, esc, vista, htmlVacio, cargando } from '../ui.js';
+import { $, $$, esc, vista, htmlVacio, cargando, vigencia } from '../ui.js';
 import { S } from '../estado.js';
 import { insignia } from '../marco.js';
 
@@ -13,8 +13,10 @@ const MAX_LIBRE_LISTA = 120, MAX_LIBRE_SESION = 40;
 export async function vistaLibre() {
   if (!S.aprendiendo) return void (location.hash = '#/idiomas');
   const meta = S.aprendiendo, nativo = S.ajustes.nativo;
+  const vigente = vigencia();
   cargando();
   await banco.prepararPar(meta, nativo);
+  if (!vigente()) return;
   const prog = store.progresoDe(S, meta);
   const todos = ordenar(banco.disponibles(meta, nativo));
   const nivelDe = (id) => dificultad(prog[id]);

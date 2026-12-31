@@ -37,6 +37,7 @@ const FAKE = {
     export const limit = (n) => ({ n });
     export const query = (col, ...ops) => ({ col, ops });
     export const getDocs = async (q) => {
+      await globalThis.__puertaDocs; // las pruebas pueden retener la respuesta (conexión lenta)
       const { col, ops } = typeof q === 'string' ? { col: q, ops: [] } : q;
       const campo = ops.find((o) => o.campo)?.campo, n = ops.find((o) => o.n)?.n ?? 99;
       const filas = Object.entries(leer()).filter(([k]) => k.startsWith(col + '/')).map(([k, v]) => ({ id: k.slice(col.length + 1), data: () => v }));
@@ -112,8 +113,9 @@ await page.evaluate(() => {
 });
 await page.goto(`${U}#/ranking`);
 await page.locator('.ranking li.yo').waitFor();
-const nombres = await page.locator('.ranking li strong').allInnerTexts();
-assert.equal(nombres[0], 'Ana', `la racha vencida de Beto cuenta 0 (${nombres})`);
+// La vista se puede volver a dibujar: se espera a que el primer nombre sea Ana en vez de leer la lista una sola vez
+await page.waitForFunction(() => document.querySelector('.ranking li strong')?.textContent === 'Ana', null, { timeout: 10000 })
+  .catch(async () => assert.fail(`la racha vencida de Beto cuenta 0 (${await page.locator('.ranking li strong').allInnerTexts()})`));
 const miFila = await page.evaluate(() => JSON.parse(localStorage.getItem('__sim_docs'))['ranking/u1']);
 assert.ok(miFila && miFila.nombre && !JSON.stringify(miFila).includes('@'), 'mi fila se publica sin el correo');
 await page.locator('[data-campo=palabras]').click();
@@ -149,6 +151,18 @@ const miXP = await page.evaluate(() => JSON.parse(localStorage.getItem('__sim_do
 assert.ok(Number.isInteger(miXP.xp) && miXP.liga === 0 && /^\d{4}-W\d{2}$/.test(miXP.semana), 'mi fila publica liga, semana y XP');
 await page.waitForTimeout(300); await page.screenshot({ path: 'capturas-e2e/nube-liga.png' });
 console.log('✓ Liga semanal: solo mi liga y esta semana, por XP');
+// Salir del ranking antes de que responda la nube: la lista no debe aparecer encima de la pantalla nueva
+await page.evaluate(() => { globalThis.__puertaDocs = new Promise((r) => { globalThis.__soltarDocs = r; }); location.hash = '#/menu'; });
+await page.locator('#menu-jardin').waitFor();
+await page.evaluate(() => { location.hash = '#/ranking'; });
+await page.locator('.ranking-tabs').waitFor();
+await page.locator('#vista .cargando').waitFor();
+await page.evaluate(() => { location.hash = '#/ajustes'; });
+await page.locator('#aj-ranking').waitFor();
+await page.evaluate(() => { globalThis.__soltarDocs(); delete globalThis.__puertaDocs; });
+await page.waitForTimeout(500);
+assert.equal(await page.locator('.ranking-tabs').count(), 0, 'el ranking que llega tarde no tapa Ajustes');
+console.log('✓ Conexión lenta: el ranking que llega tarde no tapa la pantalla nueva');
 await page.goto(`${U}#/ajustes`);
 await page.locator('#aj-ranking').uncheck();
 await page.waitForFunction(() => !JSON.parse(localStorage.getItem('__sim_docs'))['ranking/u1']);

@@ -6,7 +6,7 @@ import * as store from './store.js';
 import { sonido } from './sonido.js';
 import { musica } from './musica.js';
 import { sembrarAdornos, sembrarVisitantes, estallido } from './adornos.js';
-import { $, vista, toast, registrarRouter } from './ui.js';
+import { $, vista, toast, registrarRouter, nuevaVisita, vigencia } from './ui.js';
 import { S, sincronizarAlAbrir, aplicarAjustes, nativoInicial } from './estado.js';
 import { pintarMarco, setUltimaVersion, marcarAvisoNovedades } from './marco.js';
 import { avisoDescarga } from './instalacion.js';
@@ -59,13 +59,16 @@ async function router() {
   const r = leerRuta();
   if (!S.perfil.elegido && !['inicio', 'conservar', 'instalar'].includes(r.nombre)) return void location.replace('#/inicio');
   if (!RUTAS[r.nombre]) return void location.replace('#/menu');
+  nuevaVisita();
+  const vigente = vigencia(), enfocar = !primeraCarga;
+  primeraCarga = false;
   cerrarSesion();
   document.body.dataset.ruta = r.nombre;
   pintarMarco(r.nombre);
   await RUTAS[r.nombre](r);
+  if (!vigente()) return; // mientras cargaba se abrió otra pantalla: esa se encarga
   avisoDescarga(r.nombre);
-  if (!primeraCarga) vista.focus({ preventScroll: true });
-  primeraCarga = false;
+  if (enfocar) vista.focus({ preventScroll: true });
   if (r.nombre !== 'estudiar') scrollTo(0, 0);
 }
 addEventListener('hashchange', router);

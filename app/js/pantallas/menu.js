@@ -8,7 +8,7 @@ import { sonido } from '../sonido.js';
 import { estallido } from '../adornos.js';
 import * as J from '../jardin.js';
 import * as PD from '../palabra-dia.js';
-import { $, $$, esc, vista, cara, toast, estallarCorazones } from '../ui.js';
+import { $, $$, esc, vista, cara, toast, estallarCorazones, vigencia } from '../ui.js';
 import { S, guardar } from '../estado.js';
 import { marcarAvisoNovedades, hoyRevisadas, etapaHoy, srcFlor } from '../marco.js';
 import { botonInstalar } from '../instalacion.js';
@@ -19,7 +19,9 @@ import { nombreEtapa, srcArbol } from './pantalla-jardin.js';
 async function abrirHistoria() {
   const meta = S.aprendiendo, nativo = S.ajustes.nativo;
   if (!meta) { location.hash = '#/idiomas'; return; }
+  const vigente = vigencia();
   await banco.prepararPar(meta, nativo);
+  if (!vigente()) return; // ya salió del menú: no abrir la historia encima de otra pantalla
   const frases = banco.disponibles(meta, nativo).filter((c) => c.tipos.includes('frase'));
   if (!frases.length) { toast(t('hist_sin')); return; }
   const c = frases[store.indiceDelDia(store.diaLocal(Date.now()), frases.length)];

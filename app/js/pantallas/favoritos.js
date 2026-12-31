@@ -5,7 +5,7 @@ import { dificultad } from '../srs.js';
 import * as banco from '../banco.js';
 import { hablar } from '../voz.js';
 import { ICON } from '../iconos.js';
-import { $, $$, esc, vista, cara, toast, cargando } from '../ui.js';
+import { $, $$, esc, vista, cara, toast, cargando, vigencia } from '../ui.js';
 import { S, guardar } from '../estado.js';
 import { insignia } from '../marco.js';
 
@@ -22,8 +22,10 @@ export async function vistaFavoritos(r) {
       </section>`;
     return;
   }
+  const vigente = vigencia();
   cargando();
   await banco.prepararPar(meta, nativo);
+  if (!vigente()) return;
   const ids = (S.favoritos[meta] ?? []).filter((id) => banco.texto(meta, id) && banco.texto(nativo, id));
   const prog = store.progresoDe(S, meta);
   const pestanas = conFavs.map((l) => `<a class="pestana-idioma" href="#/favoritos?l=${l}" ${l === meta ? 'aria-current="page"' : ''}>

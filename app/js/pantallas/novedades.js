@@ -2,12 +2,14 @@
 import { t } from '../i18n.js';
 import { ICON } from '../iconos.js';
 import { sonido } from '../sonido.js';
-import { esc, vista } from '../ui.js';
+import { esc, vista, vigencia } from '../ui.js';
 import { S, guardar } from '../estado.js';
 import { setUltimaVersion, marcarAvisoNovedades } from '../marco.js';
 
 export async function vistaNovedades() {
+  const vigente = vigencia();
   const data = await (await fetch('data/novedades.json')).json();
+  if (!vigente()) return;
   const [ultima, ...resto] = data.novedades;
   const fecha = (f) => new Date(f + 'T12:00').toLocaleDateString(S.ajustes.nativo, { day: 'numeric', month: 'long', year: 'numeric' });
   setUltimaVersion(ultima.version);

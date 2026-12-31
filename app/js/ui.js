@@ -34,6 +34,16 @@ let enrutar = () => {};
 export const registrarRouter = (fn) => { enrutar = fn; };
 export const router = () => enrutar();
 
+// Con conexión lenta, una pantalla puede terminar de cargar cuando la persona ya está en otra.
+// El router cuenta cada visita y la pantalla que esperó datos comprueba que la suya siga vigente.
+let visita = 0;
+export const nuevaVisita = () => { visita += 1; };
+/** Se pide antes de un await; la función que devuelve dice si todavía estamos en esa visita. */
+export function vigencia() {
+  const mia = visita;
+  return () => mia === visita;
+}
+
 /** Navega; si ya estamos en esa dirección, vuelve a dibujar la vista. */
 export function ir(hash) {
   if (location.hash === hash) router();
